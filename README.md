@@ -1,12 +1,16 @@
-# Kids Events NY — Queens・Brooklyn・Nassau 子どもイベント
+# New York Kids Activity Planner — Manhattan・Queens・Brooklyn・Bronx・Nassau 子どもイベント
 
-Queens・Brooklyn・Nassau の子ども向けイベントだけを集めたサイトです。
-日本語が基本で、英語・スペイン語・中国語（簡体字）・フランス語に切り替えられます。
-地域・対象年齢・無料／有料・ジャンル・日付・キーワードで絞り込み、日付順・料金順・タイトル順に並べ替えられます。
+Manhattan・Queens・Brooklyn・Bronx・Nassau の子ども向けイベントだけを集めたサイトです。
+日本語が基本で、英語・スペイン語・中国語（簡体字）・フランス語・韓国語に切り替えられます（🌐 Language）。
+地域は複数選択でき（Manhattan が最初）、時期は「すべて／今日／今週末／毎週末のみ／今後7日間／日付を指定」が常に表示されます。
+対象年齢・無料／有料・ジャンル・日付・キーワードで絞り込み、日付順・料金順・タイトル順に並べ替えられます。
+一覧／地図の切り替えがあり、地図のピンはフィルターに連動し、各イベントには Google Maps へのリンクがあります。
 
 ## 情報源について
 
-情報源は一次情報のみです。美術館・図書館・商業施設・公園・政府機関などの公式サイト（例：bklynlibrary.org、nycgovparks.org、bbg.org、nyc.gov）だけを使い、まとめサイトやアグリゲーターは含みません。各イベントには出典へのリンクがあります。
+情報源は一次情報のみです。美術館・図書館・商業施設・公園・政府機関などの公式サイト（例：bklynlibrary.org、nycgovparks.org、metmuseum.org、nypl.org、nyc.gov、bbg.org）だけを使い、まとめサイトやアグリゲーターは含みません。各イベントには出典へのリンクがあります。
+
+ヒーロー写真：Sebastian Blume「New York City skyline with Statue of Liberty at dusk aerial 2018」（Wikimedia Commons、CC BY-SA 4.0）。
 
 ## 見る方法（GitHub Pages）
 
@@ -17,10 +21,10 @@ Queens・Brooklyn・Nassau の子ども向けイベントだけを集めたサ�
 
 ## 注意：このリポジトリはスナップショットです
 
-`index.html` と `events.json` は、2026-12-08 時点のイベント14件のスナップショットです。
-自動では更新されません。最新版は、毎日自動更新される Muse のライブサイトをご利用ください。
+`index.html` と `events.json` は、最終更新 2026-12-08T04:25:47Z 時点のイベント31件（Brooklyn 14、Manhattan 10、Queens 7、Bronx 0、Nassau 0）のスナップショットです。
+自動では更新されません。「最新情報に更新」ボタンはありません。更新は管理者が新しいスナップショットを push したときだけ反映されます。
 イベントの詳細や料金の変更は、必ず各イベントの出典（公式サイト）でご確認ください。
 
 ---
 
-Kids events in Queens, Brooklyn and Nassau only. Japanese-first, with English, Spanish, Simplified Chinese and French. Primary sources only (official museum / library / facility / park / government sites) — no aggregators. This repo is a static snapshot; it does not auto-refresh.
+New York Kids Activity Planner — kids events in Manhattan, Queens, Brooklyn, Bronx and Nassau only. Japanese-first, with English, Spanish, Simplified Chinese, French and Korean (🌐 Language). Primary sources only (official museum / library / facility / park / government sites) — no aggregators. This repo is a static snapshot; it does not auto-refresh and has no refresh button.

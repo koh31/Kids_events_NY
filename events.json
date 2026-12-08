@@ -1,1 +1,1586 @@
-{"count":14,"events":[{"address":null,"ageLabel":{"en":"Not specified","es":"No especificado","fr":"Non spécifié","ja":"指定なし","zh":"未注明"},"ageMax":null,"ageMin":null,"area":"Brooklyn","description":{"en":"Storytime takes place on Monday, December 7 at 10:30am in the Youth Wing at Central Library.","es":"La hora del cuento se celebra el lunes 7 de diciembre a las 10:30 a. m. en el Youth Wing de la Biblioteca Central.","fr":"L'heure du conte a lieu le lundi 7 décembre à 10 h 30 dans l'aile jeunesse de la Bibliothèque centrale.","ja":"ストーリータイムは12月7日月曜日午前10時30分にセントラル・ライブラリーのユース・ウィングで開催されます。","zh":"故事时间将于12月7日星期一上午10:30在中央图书馆的青年翼举行。"},"endDate":null,"genre":"storytime","id":55,"neighborhood":null,"priceAmount":null,"priceText":{"en":"Not specified","es":"No especificado","fr":"Non spécifié","ja":"不明","zh":"未注明"},"priceType":"unknown","sourceName":"www.bklynlibrary.org","sourceUrl":"https://www.bklynlibrary.org/locations/central","startDate":"2026-12-07","startTime":"10:30 AM","title":{"en":"Storytime","es":"Hora del cuento","fr":"Heure du conte","ja":"ストーリータイム","zh":"故事时间"},"venue":"Brooklyn Public Library - Central Library"},{"address":null,"ageLabel":{"en":"Not specified","es":"No especificado","fr":"Non spécifié","ja":"指定なし","zh":"未注明"},"ageMax":null,"ageMin":null,"area":"Brooklyn","description":{"en":"Kids Create takes place on Monday, December 7 at 4:00pm in the Large Meeting Room at Flatlands Library.","es":"Kids Create se celebra el lunes 7 de diciembre a las 4:00 p. m. en la sala de reuniones grande de la Biblioteca de Flatlands.","fr":"Kids Create a lieu le lundi 7 décembre à 16 h dans la grande salle de réunion de la bibliothèque de Flatlands.","ja":"キッズ・クリエイトは12月7日月曜日午後4時にフラットランズ図書館の大会議室で開催されます。","zh":"儿童创意活动将于12月7日星期一下午4:00在弗拉特兰兹图书馆的大会议室举行。"},"endDate":null,"genre":"arts","id":56,"neighborhood":null,"priceAmount":null,"priceText":{"en":"Not specified","es":"No especificado","fr":"Non spécifié","ja":"不明","zh":"未注明"},"priceType":"unknown","sourceName":"www.bklynlibrary.org","sourceUrl":"https://www.bklynlibrary.org/locations/flatlands","startDate":"2026-12-07","startTime":"4:00 PM","title":{"en":"Kids Create","es":"Creación para niños","fr":"Création pour enfants","ja":"キッズ・クリエイト","zh":"儿童创意活动"},"venue":"Brooklyn Public Library - Flatlands Library"},{"address":null,"ageLabel":{"en":"Ages 18 months–3 years","es":"De 18 meses a 3 años","fr":"De 18 mois à 3 ans","ja":"生後18か月〜3歳","zh":"18个月至3岁"},"ageMax":3,"ageMin":2,"area":"Queens","description":{"en":"Tiny Tots is an energetic indoor learning and play session for children ages 18 months to 3 years, run by NYC Parks at the Bowne Park Field House in Flushing.","es":"Tiny Tots es una sesión energética de aprendizaje y juego en interiores para niños de 18 meses a 3 años, organizada por NYC Parks en Bowne Park Field House en Flushing.","fr":"Tiny Tots est une séance énergique d'apprentissage et de jeu en intérieur pour les enfants de 18 mois à 3 ans, organisée par NYC Parks au Bowne Park Field House à Flushing.","ja":"タイニー・トッツは、NYC Parksがフラッシングのバウン・パーク・フィールドハウスで開催する、生後18か月から3歳の子ども向けの活気ある屋内学習・遊びセッションです。","zh":"Tiny Tots是由纽约市公园局在法拉盛鲍恩公园活动中心为18个月至3岁儿童举办的充满活力的室内学习与游戏活动。"},"endDate":null,"genre":"workshop","id":7,"neighborhood":"Flushing","priceAmount":0,"priceText":{"en":"Free","es":"Gratis","fr":"Gratuit","ja":"無料","zh":"免费"},"priceType":"free","sourceName":"www.nycgovparks.org","sourceUrl":"https://www.nycgovparks.org/events/arts-and-crafts/ajax/aggregate/adler32/p1","startDate":"2026-12-08","startTime":"10:30 AM","title":{"en":"Tiny Tots: Session 1","es":"Tiny Tots: Sesión 1","fr":"Tiny Tots : Session 1","ja":"タイニー・トッツ：セッション1","zh":"Tiny Tots：第1场"},"venue":"Bowne Park Field House"},{"address":null,"ageLabel":{"en":"Ages 18 months–3 years","es":"De 18 meses a 3 años","fr":"De 18 mois à 3 ans","ja":"生後18か月〜3歳","zh":"18个月至3岁"},"ageMax":3,"ageMin":2,"area":"Queens","description":{"en":"Tiny Tots is an energetic learning experience for children ages 18 months to 3 years old at Bowne Park Field House.","es":"Tiny Tots es una experiencia de aprendizaje enérgica para niños de 18 meses a 3 años en Bowne Park Field House.","fr":"Tiny Tots est une expérience d'apprentissage énergique pour les enfants de 18 mois à 3 ans au Bowne Park Field House.","ja":"タイニー・トッツは、ボウン・パーク・フィールドハウスで生後18か月から3歳の子ども向けの活気ある学びの体験です。","zh":"小小宝贝是在鲍恩公园活动室为18个月至3岁儿童举办的充满活力的学习体验。"},"endDate":null,"genre":"workshop","id":8,"neighborhood":null,"priceAmount":null,"priceText":{"en":"Free","es":"Gratis","fr":"Gratuit","ja":"無料","zh":"免费"},"priceType":"free","sourceName":"www.nycgovparks.org","sourceUrl":"https://www.nycgovparks.org/events/arts-and-crafts/ajax/aggregate/adler32/p1","startDate":"2026-12-08","startTime":"12:00 PM","title":{"en":"Tiny Tots: Session 2","es":"Tiny Tots: Sesión 2","fr":"Tiny Tots : Session 2","ja":"タイニー・トッツ：セッション2","zh":"小小宝贝：第二节"},"venue":"Bowne Park Field House"},{"address":null,"ageLabel":{"en":"Ages 18 months–3 years","es":"De 18 meses a 3 años","fr":"De 18 mois à 3 ans","ja":"生後18か月〜3歳","zh":"18个月至3岁"},"ageMax":3,"ageMin":2,"area":"Queens","description":{"en":"Tiny Tots is an energetic learning experience fit for children ages 18 months to 3 years old.","es":"Tiny Tots es una experiencia de aprendizaje enérgica adecuada para niños de 18 meses a 3 años.","fr":"Tiny Tots est une expérience d'apprentissage énergique adaptée aux enfants de 18 mois à 3 ans.","ja":"タイニー・トッツは、生後18か月から3歳までの子どもに適した、活気あふれる学習体験です。","zh":"Tiny Tots 是一项充满活力的学习体验，适合 18 个月至 3 岁的儿童。"},"endDate":null,"genre":"workshop","id":16,"neighborhood":null,"priceAmount":null,"priceText":{"en":"Free","es":"Gratis","fr":"Gratuit","ja":"無料","zh":"免费"},"priceType":"free","sourceName":"www.nycgovparks.org","sourceUrl":"https://www.nycgovparks.org/events/arts-and-crafts/ajax/aggregate/adler32/p1","startDate":"2026-12-08","startTime":"10:30 AM","title":{"en":"Tiny Tots: Session 1","es":"Tiny Tots: Sesión 1","fr":"Tiny Tots : séance 1","ja":"タイニー・トッツ：セッション1","zh":"小小宝贝：第一节"},"venue":"Bowne Park Field House (in Bowne Park)"},{"address":null,"ageLabel":{"en":"Ages 18 months–3 years","es":"De 18 meses a 3 años","fr":"De 18 mois à 3 ans","ja":"生後18か月〜3歳","zh":"18个月至3岁"},"ageMax":3,"ageMin":2,"area":"Queens","description":{"en":"Tiny Tots is an energetic learning experience fit for children ages 18 months to 3 years old.","es":"Tiny Tots es una experiencia de aprendizaje enérgica adecuada para niños de 18 meses a 3 años.","fr":"Tiny Tots est une expérience d'apprentissage énergique adaptée aux enfants de 18 mois à 3 ans.","ja":"タイニー・トッツは、生後18か月から3歳までの子どもに適した、活気あふれる学習体験です。","zh":"Tiny Tots 是一项充满活力的学习体验，适合 18 个月至 3 岁的儿童。"},"endDate":null,"genre":"workshop","id":17,"neighborhood":null,"priceAmount":null,"priceText":{"en":"Free","es":"Gratis","fr":"Gratuit","ja":"無料","zh":"免费"},"priceType":"free","sourceName":"www.nycgovparks.org","sourceUrl":"https://www.nycgovparks.org/events/arts-and-crafts/ajax/aggregate/adler32/p1","startDate":"2026-12-08","startTime":"12:00 PM","title":{"en":"Tiny Tots: Session 2","es":"Tiny Tots: Sesión 2","fr":"Tiny Tots : séance 2","ja":"タイニー・トッツ：セッション2","zh":"小小宝贝：第二节"},"venue":"Bowne Park Field House (in Bowne Park)"},{"address":"1000 Washington Avenue, Brooklyn, NY 11225","ageLabel":{"en":"All ages","es":"Todas las edades","fr":"Tous âges","ja":"全年齢","zh":"全年龄"},"ageMax":null,"ageMin":null,"area":"Brooklyn","description":{"en":"Brooklyn Botanic Garden invites you to an exclusive Lightscape experience at BBG’s Family Benefit, the annual fundraiser that’s fun for kids and their families.","es":"El Jardín Botánico de Brooklyn te invita a una experiencia exclusiva de Lightscape en el Beneficio Familiar de BBG, la recaudación de fondos anual que es divertida para los niños y sus familias.","fr":"Le Jardin botanique de Brooklyn vous invite à une expérience exclusive de Lightscape lors du bénéfice familial de BBG, la collecte de fonds annuelle amusante pour les enfants et leurs familles.","ja":"ブルックリン植物園が、子どもとその家族が楽しめる年次募金イベント「BBGファミリー・ベネフィット」で、特別なライトスケープ体験へご招待します。","zh":"布鲁克林植物园邀请您参加 BBG 家庭慈善活动的独家 Lightscape 体验，这是为孩子及其家人带来乐趣的年度筹款活动。"},"endDate":null,"genre":"holiday","id":63,"neighborhood":null,"priceAmount":null,"priceText":{"en":"Unknown","es":"Desconocido","fr":"Inconnu","ja":"不明","zh":"未知"},"priceType":"unknown","sourceName":"www.bbg.org","sourceUrl":"https://www.bbg.org/support/benefit_events","startDate":"2026-12-08","startTime":"4:30 PM","title":{"en":"Lightscape Family Benefit","es":"Beneficio Familiar Lightscape","fr":"Soirée-bénéfice familiale Lightscape","ja":"ライトスケープ・ファミリー・ベネフィット","zh":"Lightscape 家庭慈善活动"},"venue":"Brooklyn Botanic Garden"},{"address":null,"ageLabel":{"en":"Not specified","es":"No especificado","fr":"Non spécifié","ja":"指定なし","zh":"未注明"},"ageMax":null,"ageMin":null,"area":"Brooklyn","description":{"en":"Storytime takes place on Wednesday, December 9 at 11:00am at Flatlands Library.","es":"La hora del cuento se celebra el miércoles 9 de diciembre a las 11:00 a. m. en la Biblioteca de Flatlands.","fr":"L'heure du conte a lieu le mercredi 9 décembre à 11 h à la bibliothèque de Flatlands.","ja":"ストーリータイムは12月9日水曜日午前11時にフラットランズ図書館で開催されます。","zh":"故事时间将于12月9日星期三上午11:00在弗拉特兰兹图书馆举行。"},"endDate":null,"genre":"storytime","id":57,"neighborhood":null,"priceAmount":null,"priceText":{"en":"Not specified","es":"No especificado","fr":"Non spécifié","ja":"不明","zh":"未注明"},"priceType":"unknown","sourceName":"www.bklynlibrary.org","sourceUrl":"https://www.bklynlibrary.org/locations/flatlands","startDate":"2026-12-09","startTime":"11:00 AM","title":{"en":"Storytime","es":"Hora del cuento","fr":"Heure du conte","ja":"ストーリータイム","zh":"故事时间"},"venue":"Brooklyn Public Library - Flatlands Library"},{"address":null,"ageLabel":{"en":"Ages 18 months–3 years","es":"De 18 meses a 3 años","fr":"De 18 mois à 3 ans","ja":"生後18か月〜3歳","zh":"18个月至3岁"},"ageMax":3,"ageMin":2,"area":"Queens","description":{"en":"Tiny Tots is an energetic learning experience fit for children ages 18 months to 3 years old.","es":"Tiny Tots es una experiencia de aprendizaje enérgica adecuada para niños de 18 meses a 3 años.","fr":"Tiny Tots est une expérience d'apprentissage énergique adaptée aux enfants de 18 mois à 3 ans.","ja":"タイニー・トッツは、生後18か月から3歳までの子どもに適した、活気あふれる学習体験です。","zh":"Tiny Tots 是一项充满活力的学习体验，适合 18 个月至 3 岁的儿童。"},"endDate":null,"genre":"workshop","id":18,"neighborhood":null,"priceAmount":null,"priceText":{"en":"Free","es":"Gratis","fr":"Gratuit","ja":"無料","zh":"免费"},"priceType":"free","sourceName":"www.nycgovparks.org","sourceUrl":"https://www.nycgovparks.org/events/arts-and-crafts/ajax/aggregate/adler32/p1","startDate":"2026-12-10","startTime":"10:30 AM","title":{"en":"Tiny Tots: Session 1","es":"Tiny Tots: Sesión 1","fr":"Tiny Tots : séance 1","ja":"タイニー・トッツ：セッション1","zh":"小小宝贝：第一节"},"venue":"Bowne Park Field House (in Bowne Park)"},{"address":null,"ageLabel":{"en":"Ages 6–13","es":"De 6 a 13 años","fr":"6 à 13 ans","ja":"6〜13歳","zh":"6–13岁"},"ageMax":13,"ageMin":6,"area":"Queens","description":{"en":"On Sunday, Dec. 13, children ages 6 to 13 can enjoy an evening of supervised games, sports, and arts and crafts at NYC Parks recreation centers, with dinner provided, while parents and caregivers take a free night off.","es":"El domingo 13 de diciembre, los niños de 6 a 13 años podrán disfrutar de una tarde de juegos supervisados, deportes y manualidades en los centros recreativos de NYC Parks, con cena incluida, mientras los padres y cuidadores disfrutan de una noche libre gratuita.","fr":"Le dimanche 13 décembre, les enfants de 6 à 13 ans pourront profiter d'une soirée de jeux encadrés, de sports et d'arts et d'artisanat dans les centres récréatifs de NYC Parks, avec dîner fourni, pendant que les parents et aidants profitent d'une soirée gratuite.","ja":"12月13日（日）、6〜13歳の子どもたちは、NYC Parksのレクリエーションセンターで、監督のもとでのゲーム、スポーツ、アート＆クラフトと夕食を楽しむことができ、保護者は無料で夜の時間を過ごせます。","zh":"12月13日星期日，6至13岁的儿童可以在NYC Parks娱乐中心参加有专人看护的游戏、运动和手工活动，并享用晚餐，家长和看护者则可免费享受一晚休息。"},"endDate":null,"genre":"holiday","id":62,"neighborhood":null,"priceAmount":null,"priceText":{"en":"Free","es":"Gratis","fr":"Gratuit","ja":"無料","zh":"免费"},"priceType":"free","sourceName":"www.nyc.gov","sourceUrl":"https://www.nyc.gov/mayors-office/news/2026/11/mayor-mamdani-brings-back--parents--night-out--for-the-holidays-","startDate":"2026-12-13","startTime":"3:00 PM","title":{"en":"Parents' Night Out for the Holidays","es":"Noche libre para padres por las fiestas","fr":"Soirée des parents pour les fêtes","ja":"ホリデー・ペアレンツ・ナイト・アウト","zh":"节日家长之夜"},"venue":"NYC Parks Recreation Center (Queens)"},{"address":null,"ageLabel":{"en":"Ages 1–4","es":"De 1 a 4 años","fr":"De 1 à 4 ans","ja":"1〜4歳","zh":"1至4岁"},"ageMax":4,"ageMin":1,"area":"Brooklyn","description":{"en":"Toddler Time takes place on Monday, December 14 at 1:00pm in the Small Meeting Room at Flatlands Library.","es":"La hora para niños pequeños se celebra el lunes 14 de diciembre a la 1:00 p. m. en la sala de reuniones pequeña de la Biblioteca de Flatlands.","fr":"Le temps des tout-petits a lieu le lundi 14 décembre à 13 h dans la petite salle de réunion de la bibliothèque de Flatlands.","ja":"トドラー・タイムは12月14日月曜日午後1時にフラットランズ図書館の小会議室で開催されます。","zh":"幼儿时间将于12月14日星期一下午1:00在弗拉特兰兹图书馆的小会议室举行。"},"endDate":null,"genre":"storytime","id":58,"neighborhood":null,"priceAmount":null,"priceText":{"en":"Not specified","es":"No especificado","fr":"Non spécifié","ja":"不明","zh":"未注明"},"priceType":"unknown","sourceName":"www.bklynlibrary.org","sourceUrl":"https://www.bklynlibrary.org/locations/flatlands","startDate":"2026-12-14","startTime":"1:00 PM","title":{"en":"Toddler Time","es":"Hora para niños pequeños","fr":"Temps des tout-petits","ja":"トドラー・タイム","zh":"幼儿时间"},"venue":"Brooklyn Public Library - Flatlands Library"},{"address":null,"ageLabel":{"en":"Not specified","es":"No especificado","fr":"Non spécifié","ja":"指定なし","zh":"未注明"},"ageMax":null,"ageMin":null,"area":"Brooklyn","description":{"en":"Kids Create takes place on Monday, December 14 at 4:00pm in the Large Meeting Room at Flatlands Library.","es":"Kids Create se celebra el lunes 14 de diciembre a las 4:00 p. m. en la sala de reuniones pequeña de la Biblioteca de Flatlands.","fr":"Kids Create a lieu le lundi 14 décembre à 16 h dans la grande salle de réunion de la bibliothèque de Flatlands.","ja":"キッズ・クリエイトは12月14日月曜日午後4時にフラットランズ図書館の大会議室で開催されます。","zh":"儿童创意活动将于12月14日星期一下午4:00在弗拉特兰兹图书馆的大会议室举行。"},"endDate":null,"genre":"arts","id":59,"neighborhood":null,"priceAmount":null,"priceText":{"en":"Not specified","es":"No especificado","fr":"Non spécifié","ja":"不明","zh":"未注明"},"priceType":"unknown","sourceName":"www.bklynlibrary.org","sourceUrl":"https://www.bklynlibrary.org/locations/flatlands","startDate":"2026-12-14","startTime":"4:00 PM","title":{"en":"Kids Create","es":"Creación para niños","fr":"Création pour enfants","ja":"キッズ・クリエイト","zh":"儿童创意活动"},"venue":"Brooklyn Public Library - Flatlands Library"},{"address":null,"ageLabel":{"en":"Not specified","es":"No especificado","fr":"Non spécifié","ja":"指定なし","zh":"未注明"},"ageMax":null,"ageMin":null,"area":"Brooklyn","description":{"en":"Storytime takes place on Wednesday, December 16 at 11:00am at Flatlands Library.","es":"La hora del cuento se celebra el miércoles 16 de diciembre a las 11:00 a. m. en la Biblioteca de Flatlands.","fr":"L'heure du conte a lieu le mercredi 16 décembre à 11 h à la bibliothèque de Flatlands.","ja":"ストーリータイムは12月16日水曜日午前11時にフラットランズ図書館で開催されます。","zh":"故事时间将于12月16日星期三上午11:00在弗拉特兰兹图书馆举行。"},"endDate":null,"genre":"storytime","id":60,"neighborhood":null,"priceAmount":null,"priceText":{"en":"Not specified","es":"No especificado","fr":"Non spécifié","ja":"不明","zh":"未注明"},"priceType":"unknown","sourceName":"www.bklynlibrary.org","sourceUrl":"https://www.bklynlibrary.org/locations/flatlands","startDate":"2026-12-16","startTime":"11:00 AM","title":{"en":"Storytime","es":"Hora del cuento","fr":"Heure du conte","ja":"ストーリータイム","zh":"故事时间"},"venue":"Brooklyn Public Library - Flatlands Library"},{"address":null,"ageLabel":{"en":"Birth to 18 months","es":"Del nacimiento a los 18 meses","fr":"De la naissance à 18 mois","ja":"生後0か月〜18か月","zh":"出生至18个月"},"ageMax":2,"ageMin":0,"area":"Brooklyn","description":{"en":"Join us for stories, songs, and rhymes at the Carroll Gardens Library. This program is for little ones, birth to 18 months, and their caregivers.","es":"Acompáñenos a disfrutar de cuentos, canciones y rimas en la Biblioteca de Carroll Gardens. Este programa es para los más pequeños, desde el nacimiento hasta los 18 meses, y sus cuidadores.","fr":"Rejoignez-nous pour des histoires, des chansons et des comptines à la bibliothèque de Carroll Gardens. Ce programme s'adresse aux tout-petits, de la naissance à 18 mois, et à leurs accompagnants.","ja":"キャロル・ガーデンズ図書館で、お話、歌、韻文を楽しみましょう。このプログラムは、生後0か月から18か月までのお子さんとその保護者を対象としています。","zh":"欢迎来到卡罗尔花园图书馆，一起听故事、唱歌、念儿歌。本活动面向出生至18个月的幼儿及其照护者。"},"endDate":null,"genre":"storytime","id":61,"neighborhood":null,"priceAmount":null,"priceText":{"en":"Not specified","es":"No especificado","fr":"Non spécifié","ja":"不明","zh":"未注明"},"priceType":"unknown","sourceName":"www.bklynlibrary.org","sourceUrl":"https://www.bklynlibrary.org/calendar/babies-books-carroll-gardens-library-20261217-1115am","startDate":"2026-12-17","startTime":"11:15 AM","title":{"en":"Babies & Books","es":"Bebés y libros","fr":"Bébés et livres","ja":"ベイビーズ＆ブックス","zh":"宝宝与图书"},"venue":"Brooklyn Public Library - Carroll Gardens Library"}],"lastRefreshAt":"2026-12-08T04:10:58.865Z"}
+{
+  "events": [
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages not stated",
+        "es": "Edad no especificada",
+        "fr": "Âge non précisé",
+        "ja": "年齢不特定",
+        "ko": "Ages not stated",
+        "zh": "年龄未说明"
+      },
+      "ageMax": null,
+      "ageMin": null,
+      "area": "Brooklyn",
+      "description": {
+        "en": "Storytime is scheduled at Central Library in the Youth Wing on Monday, December 7 at 10:30am.",
+        "es": "La hora del cuento está programada en la Biblioteca Central, en el Ala Juvenil, el lunes 7 de diciembre a las 10:30 a. m.",
+        "fr": "L’heure du conte est prévue à la Bibliothèque centrale, dans l’aile jeunesse, le lundi 7 décembre à 10 h 30.",
+        "ja": "ストーリータイムは、12月7日月曜日午前10時30分にセントラル・ライブラリーのユース・ウィングで開催されます。",
+        "ko": "Storytime is scheduled at Central Library in the Youth Wing on Monday, December 7 at 10:30am.",
+        "zh": "故事时间定于12月7日星期一上午10:30在中央图书馆青少年区举行。"
+      },
+      "endDate": null,
+      "genre": "storytime",
+      "id": 55,
+      "lat": 40.67245,
+      "lng": -73.96829,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Not stated",
+        "es": "No indicado",
+        "fr": "Non indiqué",
+        "ja": "記載なし",
+        "ko": "Not stated",
+        "zh": "未说明"
+      },
+      "priceType": "unknown",
+      "sourceName": "www.bklynlibrary.org",
+      "sourceUrl": "https://www.bklynlibrary.org/locations/central",
+      "startDate": "2026-12-07",
+      "startTime": "10:30 AM",
+      "title": {
+        "en": "Storytime",
+        "es": "Hora del cuento",
+        "fr": "Heure du conte",
+        "ja": "ストーリータイム",
+        "ko": "Storytime",
+        "zh": "故事时间"
+      },
+      "venue": "Brooklyn Public Library - Central Library"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages not stated",
+        "es": "Edad no especificada",
+        "fr": "Âge non précisé",
+        "ja": "年齢不特定",
+        "ko": "Ages not stated",
+        "zh": "年龄未说明"
+      },
+      "ageMax": null,
+      "ageMin": null,
+      "area": "Brooklyn",
+      "description": {
+        "en": "Kids Create is scheduled at Flatlands Library in the Large Meeting Room on Monday, December 7 at 4:00pm.",
+        "es": "Kids Create está programado en la Biblioteca Flatlands, en la Sala de Reuniones Grande, el lunes 7 de diciembre a las 4:00 p. m.",
+        "fr": "Kids Create est prévu à la bibliothèque Flatlands, dans la grande salle de réunion, le lundi 7 décembre à 16 h.",
+        "ja": "キッズ・クリエイトは、12月7日月曜日午後4時にフラットランズ・ライブラリーの大集会室で開催されます。",
+        "ko": "Kids Create is scheduled at Flatlands Library in the Large Meeting Room on Monday, December 7 at 4:00pm.",
+        "zh": "儿童创意活动定于12月7日星期一下午4:00在弗拉特兰兹图书馆大会议室举行。"
+      },
+      "endDate": null,
+      "genre": "arts",
+      "id": 56,
+      "lat": 40.67245,
+      "lng": -73.96829,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Not stated",
+        "es": "No indicado",
+        "fr": "Non indiqué",
+        "ja": "記載なし",
+        "ko": "Not stated",
+        "zh": "未说明"
+      },
+      "priceType": "unknown",
+      "sourceName": "www.bklynlibrary.org",
+      "sourceUrl": "https://www.bklynlibrary.org/locations/flatlands",
+      "startDate": "2026-12-07",
+      "startTime": "4:00 PM",
+      "title": {
+        "en": "Kids Create",
+        "es": "Creatividad para niños",
+        "fr": "Création pour enfants",
+        "ja": "キッズ・クリエイト",
+        "ko": "Kids Create",
+        "zh": "儿童创意活动"
+      },
+      "venue": "Brooklyn Public Library - Flatlands Library"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Age not stated",
+        "es": "Edad no indicada",
+        "fr": "Âge non indiqué",
+        "ja": "年齢不記載",
+        "ko": "Age not stated",
+        "zh": "年龄未说明"
+      },
+      "ageMax": null,
+      "ageMin": null,
+      "area": "Brooklyn",
+      "description": {
+        "en": "Kids Create is scheduled at Flatlands Library on Monday, December 7 at 4:00 PM in the Large Meeting Room.",
+        "es": "Kids Create está programado en la Biblioteca Flatlands el lunes 7 de diciembre a las 4:00 p. m. en la Sala de Reuniones Grande.",
+        "fr": "Kids Create est prévu à la bibliothèque de Flatlands le lundi 7 décembre à 16 h 00 dans la grande salle de réunion.",
+        "ja": "キッズ・クリエイトは、12月7日月曜日午後4時にフラットランズ図書館の大会議室で開催されます。",
+        "ko": "Kids Create is scheduled at Flatlands Library on Monday, December 7 at 4:00 PM in the Large Meeting Room.",
+        "zh": "儿童创意活动定于12月7日星期一下午4点在弗拉特兰兹图书馆的大会议室举行。"
+      },
+      "endDate": null,
+      "genre": "arts",
+      "id": 65,
+      "lat": null,
+      "lng": null,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Price not stated",
+        "es": "Precio no indicado",
+        "fr": "Prix non indiqué",
+        "ja": "料金不明",
+        "ko": "Price not stated",
+        "zh": "价格未说明"
+      },
+      "priceType": "unknown",
+      "sourceName": "www.bklynlibrary.org",
+      "sourceUrl": "https://www.bklynlibrary.org/locations/flatlands",
+      "startDate": "2026-12-07",
+      "startTime": "4:00 PM",
+      "title": {
+        "en": "Kids Create",
+        "es": "Creación infantil",
+        "fr": "Création pour enfants",
+        "ja": "キッズ・クリエイト",
+        "ko": "Kids Create",
+        "zh": "儿童创意活动"
+      },
+      "venue": "Flatlands Library"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages 0–5",
+        "es": "De 0 a 5 años",
+        "fr": "De 0 à 5 ans",
+        "ja": "0〜5歳",
+        "ko": "Ages 0–5",
+        "zh": "0–5岁"
+      },
+      "ageMax": 5,
+      "ageMin": 0,
+      "area": "Manhattan",
+      "description": {
+        "en": "Join an inclusive and interactive storytime that encourages movement, promotes literacy, and offers safe sensory input. Space is available for up to ten families.",
+        "es": "Participa en una hora del cuento inclusiva e interactiva que fomenta el movimiento, promueve la alfabetización y ofrece estímulos sensoriales seguros. Hay espacio para hasta diez familias.",
+        "fr": "Participez à une heure du conte inclusive et interactive qui encourage le mouvement, favorise l'alphabétisation et offre des stimulations sensorielles sûres. Il y a de la place pour dix familles maximum.",
+        "ja": "動きを促し、リテラシーを育み、安全な感覚刺激を提供する、インクルーシブでインタラクティブなおはなし会に参加しましょう。最大10家族まで参加できます。",
+        "ko": "Join an inclusive and interactive storytime that encourages movement, promotes literacy, and offers safe sensory input. Space is available for up to ten families.",
+        "zh": "参加包容互动的故事会，鼓励活动、促进读写能力，并提供安全的感官刺激。最多可容纳十个家庭。"
+      },
+      "endDate": null,
+      "genre": "storytime",
+      "id": 81,
+      "lat": 40.75325,
+      "lng": -73.98075,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Unknown",
+        "es": "Desconocido",
+        "fr": "Inconnu",
+        "ja": "不明",
+        "ko": "Unknown",
+        "zh": "未知"
+      },
+      "priceType": "unknown",
+      "sourceName": "www.nypl.org",
+      "sourceUrl": "https://www.nypl.org/events/programs/2026/12/07/sensory-storytime",
+      "startDate": "2026-12-07",
+      "startTime": "11:00 AM",
+      "title": {
+        "en": "Sensory Storytime",
+        "es": "Hora del cuento sensorial",
+        "fr": "Heure du conte sensorielle",
+        "ja": "センサリー・ストーリータイム",
+        "ko": "Sensory Storytime",
+        "zh": "感官故事会"
+      },
+      "venue": "The New York Public Library"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages 0–5",
+        "es": "De 0 a 5 años",
+        "fr": "De 0 à 5 ans",
+        "ja": "0〜5歳",
+        "ko": "Ages 0–5",
+        "zh": "0–5岁"
+      },
+      "ageMax": 5,
+      "ageMin": 0,
+      "area": "Manhattan",
+      "description": {
+        "en": "Join a bilingual storytime in English and Spanish. Sing songs, share books, and learn some Spanish words and phrases.",
+        "es": "Participa en una hora del cuento bilingüe en inglés y español. Canta canciones, comparte libros y aprende algunas palabras y frases en español.",
+        "fr": "Participez à une heure du conte bilingue en anglais et en espagnol. Chantez des chansons, partagez des livres et apprenez quelques mots et expressions en espagnol.",
+        "ja": "英語とスペイン語のバイリンガルおはなし会に参加しましょう。歌を歌い、本を共有し、スペイン語の単語やフレーズを学びます。",
+        "ko": "Join a bilingual storytime in English and Spanish. Sing songs, share books, and learn some Spanish words and phrases.",
+        "zh": "参加英语和西班牙语双语故事会。唱歌、分享图书，并学习一些西班牙语单词和短语。"
+      },
+      "endDate": null,
+      "genre": "storytime",
+      "id": 82,
+      "lat": 40.75325,
+      "lng": -73.98075,
+      "neighborhood": null,
+      "priceAmount": 0,
+      "priceText": {
+        "en": "Free",
+        "es": "Gratis",
+        "fr": "Gratuit",
+        "ja": "無料",
+        "ko": "Free",
+        "zh": "免费"
+      },
+      "priceType": "free",
+      "sourceName": "www.nypl.org",
+      "sourceUrl": "https://www.nypl.org/events/programs/2026/12/07/bilingual-storytime-englishspanish-0?ref=nyckidsweek",
+      "startDate": "2026-12-07",
+      "startTime": "11:00 AM",
+      "title": {
+        "en": "Bilingual Storytime: English/Spanish",
+        "es": "Hora del cuento bilingüe: inglés/español",
+        "fr": "Heure du conte bilingue : anglais/espagnol",
+        "ja": "バイリンガル・ストーリータイム：英語／スペイン語",
+        "ko": "Bilingual Storytime: English/Spanish",
+        "zh": "双语故事会：英语/西班牙语"
+      },
+      "venue": "The New York Public Library"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages 18 months–3 years",
+        "es": "De 18 meses a 3 años",
+        "fr": "De 18 mois à 3 ans",
+        "ja": "生後18か月〜3歳",
+        "ko": "Ages 18 months–3 years",
+        "zh": "18个月至3岁"
+      },
+      "ageMax": 3,
+      "ageMin": 2,
+      "area": "Queens",
+      "description": {
+        "en": "Tiny Tots is an energetic indoor learning and play session for children ages 18 months to 3 years, run by NYC Parks at the Bowne Park Field House in Flushing.",
+        "es": "Tiny Tots es una sesión energética de aprendizaje y juego en interiores para niños de 18 meses a 3 años, organizada por NYC Parks en Bowne Park Field House en Flushing.",
+        "fr": "Tiny Tots est une séance énergique d'apprentissage et de jeu en intérieur pour les enfants de 18 mois à 3 ans, organisée par NYC Parks au Bowne Park Field House à Flushing.",
+        "ja": "タイニー・トッツは、NYC Parksがフラッシングのバウン・パーク・フィールドハウスで開催する、生後18か月から3歳の子ども向けの活気ある屋内学習・遊びセッションです。",
+        "ko": "Tiny Tots is an energetic indoor learning and play session for children ages 18 months to 3 years, run by NYC Parks at the Bowne Park Field House in Flushing.",
+        "zh": "Tiny Tots是由纽约市公园局在法拉盛鲍恩公园活动中心为18个月至3岁儿童举办的充满活力的室内学习与游戏活动。"
+      },
+      "endDate": null,
+      "genre": "workshop",
+      "id": 7,
+      "lat": null,
+      "lng": null,
+      "neighborhood": "Flushing",
+      "priceAmount": 0,
+      "priceText": {
+        "en": "Free",
+        "es": "Gratis",
+        "fr": "Gratuit",
+        "ja": "無料",
+        "ko": "Free",
+        "zh": "免费"
+      },
+      "priceType": "free",
+      "sourceName": "www.nycgovparks.org",
+      "sourceUrl": "https://www.nycgovparks.org/events/arts-and-crafts/ajax/aggregate/adler32/p1",
+      "startDate": "2026-12-08",
+      "startTime": "10:30 AM",
+      "title": {
+        "en": "Tiny Tots: Session 1",
+        "es": "Tiny Tots: Sesión 1",
+        "fr": "Tiny Tots : Session 1",
+        "ja": "タイニー・トッツ：セッション1",
+        "ko": "Tiny Tots: Session 1",
+        "zh": "Tiny Tots：第1场"
+      },
+      "venue": "Bowne Park Field House"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages 18 months–3 years",
+        "es": "De 18 meses a 3 años",
+        "fr": "De 18 mois à 3 ans",
+        "ja": "生後18か月〜3歳",
+        "ko": "Ages 18 months–3 years",
+        "zh": "18个月至3岁"
+      },
+      "ageMax": 3,
+      "ageMin": 2,
+      "area": "Queens",
+      "description": {
+        "en": "Tiny Tots is an energetic learning experience for children ages 18 months to 3 years old at Bowne Park Field House.",
+        "es": "Tiny Tots es una experiencia de aprendizaje enérgica para niños de 18 meses a 3 años en Bowne Park Field House.",
+        "fr": "Tiny Tots est une expérience d'apprentissage énergique pour les enfants de 18 mois à 3 ans au Bowne Park Field House.",
+        "ja": "タイニー・トッツは、ボウン・パーク・フィールドハウスで生後18か月から3歳の子ども向けの活気ある学びの体験です。",
+        "ko": "Tiny Tots is an energetic learning experience for children ages 18 months to 3 years old at Bowne Park Field House.",
+        "zh": "小小宝贝是在鲍恩公园活动室为18个月至3岁儿童举办的充满活力的学习体验。"
+      },
+      "endDate": null,
+      "genre": "workshop",
+      "id": 8,
+      "lat": null,
+      "lng": null,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Free",
+        "es": "Gratis",
+        "fr": "Gratuit",
+        "ja": "無料",
+        "ko": "Free",
+        "zh": "免费"
+      },
+      "priceType": "free",
+      "sourceName": "www.nycgovparks.org",
+      "sourceUrl": "https://www.nycgovparks.org/events/arts-and-crafts/ajax/aggregate/adler32/p1",
+      "startDate": "2026-12-08",
+      "startTime": "12:00 PM",
+      "title": {
+        "en": "Tiny Tots: Session 2",
+        "es": "Tiny Tots: Sesión 2",
+        "fr": "Tiny Tots : Session 2",
+        "ja": "タイニー・トッツ：セッション2",
+        "ko": "Tiny Tots: Session 2",
+        "zh": "小小宝贝：第二节"
+      },
+      "venue": "Bowne Park Field House"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages 18 months–3 years",
+        "es": "De 18 meses a 3 años",
+        "fr": "De 18 mois à 3 ans",
+        "ja": "生後18か月〜3歳",
+        "ko": "Ages 18 months–3 years",
+        "zh": "18个月至3岁"
+      },
+      "ageMax": 3,
+      "ageMin": 2,
+      "area": "Queens",
+      "description": {
+        "en": "Tiny Tots is an energetic learning experience fit for children ages 18 months to 3 years old.",
+        "es": "Tiny Tots es una experiencia de aprendizaje enérgica adecuada para niños de 18 meses a 3 años.",
+        "fr": "Tiny Tots est une expérience d'apprentissage énergique adaptée aux enfants de 18 mois à 3 ans.",
+        "ja": "タイニー・トッツは、生後18か月から3歳までの子どもに適した、活気あふれる学習体験です。",
+        "ko": "Tiny Tots is an energetic learning experience fit for children ages 18 months to 3 years old.",
+        "zh": "Tiny Tots 是一项充满活力的学习体验，适合 18 个月至 3 岁的儿童。"
+      },
+      "endDate": null,
+      "genre": "workshop",
+      "id": 16,
+      "lat": null,
+      "lng": null,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Free",
+        "es": "Gratis",
+        "fr": "Gratuit",
+        "ja": "無料",
+        "ko": "Free",
+        "zh": "免费"
+      },
+      "priceType": "free",
+      "sourceName": "www.nycgovparks.org",
+      "sourceUrl": "https://www.nycgovparks.org/events/arts-and-crafts/ajax/aggregate/adler32/p1",
+      "startDate": "2026-12-08",
+      "startTime": "10:30 AM",
+      "title": {
+        "en": "Tiny Tots: Session 1",
+        "es": "Tiny Tots: Sesión 1",
+        "fr": "Tiny Tots : séance 1",
+        "ja": "タイニー・トッツ：セッション1",
+        "ko": "Tiny Tots: Session 1",
+        "zh": "小小宝贝：第一节"
+      },
+      "venue": "Bowne Park Field House (in Bowne Park)"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages 18 months–3 years",
+        "es": "De 18 meses a 3 años",
+        "fr": "De 18 mois à 3 ans",
+        "ja": "生後18か月〜3歳",
+        "ko": "Ages 18 months–3 years",
+        "zh": "18个月至3岁"
+      },
+      "ageMax": 3,
+      "ageMin": 2,
+      "area": "Queens",
+      "description": {
+        "en": "Tiny Tots is an energetic learning experience fit for children ages 18 months to 3 years old.",
+        "es": "Tiny Tots es una experiencia de aprendizaje enérgica adecuada para niños de 18 meses a 3 años.",
+        "fr": "Tiny Tots est une expérience d'apprentissage énergique adaptée aux enfants de 18 mois à 3 ans.",
+        "ja": "タイニー・トッツは、生後18か月から3歳までの子どもに適した、活気あふれる学習体験です。",
+        "ko": "Tiny Tots is an energetic learning experience fit for children ages 18 months to 3 years old.",
+        "zh": "Tiny Tots 是一项充满活力的学习体验，适合 18 个月至 3 岁的儿童。"
+      },
+      "endDate": null,
+      "genre": "workshop",
+      "id": 17,
+      "lat": null,
+      "lng": null,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Free",
+        "es": "Gratis",
+        "fr": "Gratuit",
+        "ja": "無料",
+        "ko": "Free",
+        "zh": "免费"
+      },
+      "priceType": "free",
+      "sourceName": "www.nycgovparks.org",
+      "sourceUrl": "https://www.nycgovparks.org/events/arts-and-crafts/ajax/aggregate/adler32/p1",
+      "startDate": "2026-12-08",
+      "startTime": "12:00 PM",
+      "title": {
+        "en": "Tiny Tots: Session 2",
+        "es": "Tiny Tots: Sesión 2",
+        "fr": "Tiny Tots : séance 2",
+        "ja": "タイニー・トッツ：セッション2",
+        "ko": "Tiny Tots: Session 2",
+        "zh": "小小宝贝：第二节"
+      },
+      "venue": "Bowne Park Field House (in Bowne Park)"
+    },
+    {
+      "address": "1000 Washington Avenue, Brooklyn, NY 11225",
+      "ageLabel": {
+        "en": "Kids and families",
+        "es": "Niños y familias",
+        "fr": "Enfants et familles",
+        "ja": "子どもと家族向け",
+        "ko": "Kids and families",
+        "zh": "儿童与家庭"
+      },
+      "ageMax": null,
+      "ageMin": null,
+      "area": "Brooklyn",
+      "description": {
+        "en": "Brooklyn Botanic Garden invites you to an exclusive Lightscape experience at BBG’s Family Benefit, the annual fundraiser that’s fun for kids and their families.",
+        "es": "El Jardín Botánico de Brooklyn te invita a una experiencia exclusiva de Lightscape en el Beneficio Familiar de BBG, la recaudación de fondos anual divertida para niños y sus familias.",
+        "fr": "Le Jardin botanique de Brooklyn vous invite à une expérience exclusive de Lightscape lors du bénéfice familial de BBG, la collecte de fonds annuelle amusante pour les enfants et leurs familles.",
+        "ja": "ブルックリン植物園が、子どもとその家族が楽しめる年次募金イベント「BBGファミリー・ベネフィット」で、特別なライトスケープ体験へご招待します。",
+        "ko": "Brooklyn Botanic Garden invites you to an exclusive Lightscape experience at BBG’s Family Benefit, the annual fundraiser that’s fun for kids and their families.",
+        "zh": "布鲁克林植物园邀请您参加 BBG 家庭慈善活动的独家 Lightscape 体验，这是为孩子及其家庭举办的年度趣味筹款活动。"
+      },
+      "endDate": null,
+      "genre": "holiday",
+      "id": 63,
+      "lat": 40.66943,
+      "lng": -73.96283,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Price not stated",
+        "es": "Precio no indicado",
+        "fr": "Prix non indiqué",
+        "ja": "料金不明",
+        "ko": "Price not stated",
+        "zh": "价格未注明"
+      },
+      "priceType": "unknown",
+      "sourceName": "www.bbg.org",
+      "sourceUrl": "https://www.bbg.org/support/benefit_events",
+      "startDate": "2026-12-08",
+      "startTime": "4:30 PM",
+      "title": {
+        "en": "Lightscape Family Benefit",
+        "es": "Beneficio Familiar Lightscape",
+        "fr": "Bénéfice familial Lightscape",
+        "ja": "ライトスケープ ファミリー ベネフィット",
+        "ko": "Lightscape Family Benefit",
+        "zh": "Lightscape 家庭慈善活动"
+      },
+      "venue": "Brooklyn Botanic Garden"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages 0–5",
+        "es": "De 0 a 5 años",
+        "fr": "De 0 à 5 ans",
+        "ja": "0〜5歳",
+        "ko": "Ages 0–5",
+        "zh": "0–5岁"
+      },
+      "ageMax": 5,
+      "ageMin": 0,
+      "area": "Manhattan",
+      "description": {
+        "en": "Join a special storytime with Sophia Haas and Daniel Salmieri, author and illustrator of Next to Me. Enjoy a morning of reading, drawing, and imagination, and meet the creators behind the story.",
+        "es": "Participa en una hora del cuento especial con Sophia Haas y Daniel Salmieri, autora e ilustrador de Next to Me. Disfruta de una mañana de lectura, dibujo e imaginación y conoce a los creadores de la historia.",
+        "fr": "Participez à une heure du conte spéciale avec Sophia Haas et Daniel Salmieri, autrice et illustrateur de Next to Me. Profitez d'une matinée de lecture, de dessin et d'imagination, et rencontrez les créateurs de l'histoire.",
+        "ja": "『Next to Me』の著者ソフィア・ハースとイラストレーターのダニエル・サルミエリとともに、特別なおはなし会に参加しましょう。読書、絵を描くこと、想像力を楽しむ朝を過ごし、物語の生みの親に会いましょう。",
+        "ko": "Join a special storytime with Sophia Haas and Daniel Salmieri, author and illustrator of Next to Me. Enjoy a morning of reading, drawing, and imagination, and meet the creators behind the story.",
+        "zh": "与《Next to Me》的作者索菲亚·哈斯和插画家丹尼尔·萨尔米耶里一起参加特别故事会。享受阅读、绘画和想象的早晨，并与故事的创作者见面。"
+      },
+      "endDate": null,
+      "genre": "storytime",
+      "id": 83,
+      "lat": 40.75325,
+      "lng": -73.98075,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Unknown",
+        "es": "Desconocido",
+        "fr": "Inconnu",
+        "ja": "不明",
+        "ko": "Unknown",
+        "zh": "未知"
+      },
+      "priceType": "unknown",
+      "sourceName": "drupal.nypl.org",
+      "sourceUrl": "https://drupal.nypl.org/events/programs/2026/12/08/meet-story-makers-daniel-salmieri-sophia-haas-next-me",
+      "startDate": "2026-12-08",
+      "startTime": "11:00 AM",
+      "title": {
+        "en": "Meet the Story Makers: Daniel Salmieri & Sophia Haas of Next to Me",
+        "es": "Conoce a los creadores de historias: Daniel Salmieri y Sophia Haas de Next to Me",
+        "fr": "Rencontrez les créateurs d'histoires : Daniel Salmieri et Sophia Haas de Next to Me",
+        "ja": "ストーリーメーカーに会おう：『Next to Me』のダニエル・サルミエリとソフィア・ハース",
+        "ko": "Meet the Story Makers: Daniel Salmieri & Sophia Haas of Next to Me",
+        "zh": "认识故事创作者：《Next to Me》的丹尼尔·萨尔米耶里与索菲亚·哈斯"
+      },
+      "venue": "The New York Public Library"
+    },
+    {
+      "address": "1000 Fifth Avenue, 82nd Street, New York",
+      "ageLabel": {
+        "en": "Ages 18 months–6 years",
+        "es": "De 18 meses a 6 años",
+        "fr": "De 18 mois à 6 ans",
+        "ja": "18か月〜6歳",
+        "ko": "Ages 18 months–6 years",
+        "zh": "18个月至6岁"
+      },
+      "ageMax": 6,
+      "ageMin": 2,
+      "area": "Manhattan",
+      "description": {
+        "en": "A fun, interactive storytime at The Met Fifth Avenue for children ages 18 months–6 years and their families, themed Winter Joy.",
+        "es": "Una divertida hora del cuento interactiva en The Met Fifth Avenue para niños de 18 meses a 6 años y sus familias, con el tema Alegría invernal.",
+        "fr": "Une heure du conte amusante et interactive au Met Fifth Avenue pour les enfants de 18 mois à 6 ans et leurs familles, sur le thème Joie d'hiver.",
+        "ja": "ザ・メット・フィフス・アベニューで開催される、18か月〜6歳の子どもとその家族向けの楽しいインタラクティブなストーリータイムで、テーマはウィンター・ジョイです。",
+        "ko": "A fun, interactive storytime at The Met Fifth Avenue for children ages 18 months–6 years and their families, themed Winter Joy.",
+        "zh": "在大都会艺术博物馆第五大道馆为18个月至6岁儿童及其家庭举办的趣味互动故事会，主题为冬日欢乐。"
+      },
+      "endDate": null,
+      "genre": "storytime",
+      "id": 86,
+      "lat": 40.77945,
+      "lng": -73.96344,
+      "neighborhood": null,
+      "priceAmount": 0,
+      "priceText": {
+        "en": "Free",
+        "es": "Gratis",
+        "fr": "Gratuit",
+        "ja": "無料",
+        "ko": "Free",
+        "zh": "免费"
+      },
+      "priceType": "free",
+      "sourceName": "www.metmuseum.org",
+      "sourceUrl": "https://www.metmuseum.org/visit-guides/families/programs-and-resources",
+      "startDate": "2026-12-08",
+      "startTime": "10:15 AM",
+      "title": {
+        "en": "Storytime at The Met—Winter Joy!",
+        "es": "Hora del cuento en The Met: ¡Alegría invernal!",
+        "fr": "Heure du conte au Met — Joie d'hiver !",
+        "ja": "ザ・メットでのストーリータイム—ウィンター・ジョイ！",
+        "ko": "Storytime at The Met—Winter Joy!",
+        "zh": "大都会艺术博物馆故事会——冬日欢乐！"
+      },
+      "venue": "The Met Fifth Avenue"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages not stated",
+        "es": "Edad no especificada",
+        "fr": "Âge non précisé",
+        "ja": "年齢不特定",
+        "ko": "Ages not stated",
+        "zh": "年龄未说明"
+      },
+      "ageMax": null,
+      "ageMin": null,
+      "area": "Brooklyn",
+      "description": {
+        "en": "Storytime is scheduled at Flatlands Library on Wednesday, December 9 at 11:00am.",
+        "es": "La hora del cuento está programada en la Biblioteca Flatlands el miércoles 9 de diciembre a las 11:00 a. m.",
+        "fr": "L’heure du conte est prévue à la bibliothèque Flatlands le mercredi 9 décembre à 11 h.",
+        "ja": "ストーリータイムは、12月9日水曜日午前11時にフラットランズ・ライブラリーで開催されます。",
+        "ko": "Storytime is scheduled at Flatlands Library on Wednesday, December 9 at 11:00am.",
+        "zh": "故事时间定于12月9日星期三上午11:00在弗拉特兰兹图书馆举行。"
+      },
+      "endDate": null,
+      "genre": "storytime",
+      "id": 57,
+      "lat": 40.67245,
+      "lng": -73.96829,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Not stated",
+        "es": "No indicado",
+        "fr": "Non indiqué",
+        "ja": "記載なし",
+        "ko": "Not stated",
+        "zh": "未说明"
+      },
+      "priceType": "unknown",
+      "sourceName": "www.bklynlibrary.org",
+      "sourceUrl": "https://www.bklynlibrary.org/locations/flatlands",
+      "startDate": "2026-12-09",
+      "startTime": "11:00 AM",
+      "title": {
+        "en": "Storytime",
+        "es": "Hora del cuento",
+        "fr": "Heure du conte",
+        "ja": "ストーリータイム",
+        "ko": "Storytime",
+        "zh": "故事时间"
+      },
+      "venue": "Brooklyn Public Library - Flatlands Library"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Age not stated",
+        "es": "Edad no indicada",
+        "fr": "Âge non indiqué",
+        "ja": "年齢不記載",
+        "ko": "Age not stated",
+        "zh": "年龄未说明"
+      },
+      "ageMax": null,
+      "ageMin": null,
+      "area": "Brooklyn",
+      "description": {
+        "en": "Storytime is scheduled at Flatlands Library on Wednesday, December 9 at 11:00 AM.",
+        "es": "La hora del cuento está programada en la Biblioteca Flatlands el miércoles 9 de diciembre a las 11:00 a. m.",
+        "fr": "L’heure du conte est prévue à la bibliothèque de Flatlands le mercredi 9 décembre à 11 h 00.",
+        "ja": "ストーリータイムは、12月9日水曜日午前11時にフラットランズ図書館で開催されます。",
+        "ko": "Storytime is scheduled at Flatlands Library on Wednesday, December 9 at 11:00 AM.",
+        "zh": "故事时间定于12月9日星期三上午11点在弗拉特兰兹图书馆举行。"
+      },
+      "endDate": null,
+      "genre": "storytime",
+      "id": 66,
+      "lat": null,
+      "lng": null,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Price not stated",
+        "es": "Precio no indicado",
+        "fr": "Prix non indiqué",
+        "ja": "料金不明",
+        "ko": "Price not stated",
+        "zh": "价格未说明"
+      },
+      "priceType": "unknown",
+      "sourceName": "www.bklynlibrary.org",
+      "sourceUrl": "https://www.bklynlibrary.org/locations/flatlands",
+      "startDate": "2026-12-09",
+      "startTime": "11:00 AM",
+      "title": {
+        "en": "Storytime",
+        "es": "Hora del cuento",
+        "fr": "Heure du conte",
+        "ja": "ストーリータイム",
+        "ko": "Storytime",
+        "zh": "故事时间"
+      },
+      "venue": "Flatlands Library"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages 18 months–3 years",
+        "es": "De 18 meses a 3 años",
+        "fr": "De 18 mois à 3 ans",
+        "ja": "1歳6か月〜3歳",
+        "ko": "Ages 18 months–3 years",
+        "zh": "18个月至3岁"
+      },
+      "ageMax": 3,
+      "ageMin": 2,
+      "area": "Brooklyn",
+      "description": {
+        "en": "Join us for stories, songs, and rhymes for toddlers. This program is for walking children, 18 months to 3 years, and their caregivers.",
+        "es": "Acompáñenos con cuentos, canciones y rimas para niños pequeños. Este programa es para niños que ya caminan, de 18 meses a 3 años, y sus cuidadores.",
+        "fr": "Rejoignez-nous pour des histoires, des chansons et des comptines pour les tout-petits. Ce programme s’adresse aux enfants qui marchent, de 18 mois à 3 ans, et à leurs accompagnants.",
+        "ja": "幼児向けの物語、歌、ライムを一緒に楽しみましょう。このプログラムは、歩ける18か月から3歳までのお子さんとその保護者を対象としています。",
+        "ko": "Join us for stories, songs, and rhymes for toddlers. This program is for walking children, 18 months to 3 years, and their caregivers.",
+        "zh": "欢迎参加为幼儿准备的故事、歌曲和儿歌活动。本活动面向会走路的18个月至3岁儿童及其照护者。"
+      },
+      "endDate": null,
+      "genre": "storytime",
+      "id": 75,
+      "lat": 40.67245,
+      "lng": -73.96829,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Not stated",
+        "es": "No indicado",
+        "fr": "Non indiqué",
+        "ja": "記載なし",
+        "ko": "Not stated",
+        "zh": "未说明"
+      },
+      "priceType": "unknown",
+      "sourceName": "www.bklynlibrary.org",
+      "sourceUrl": "https://www.bklynlibrary.org/calendar/toddler-time-carroll-gardens-library-20261209-1030am",
+      "startDate": "2026-12-09",
+      "startTime": "10:30 AM",
+      "title": {
+        "en": "Toddler Time",
+        "es": "Hora para niños pequeños",
+        "fr": "Temps des tout-petits",
+        "ja": "トドラー・タイム",
+        "ko": "Toddler Time",
+        "zh": "幼儿时间"
+      },
+      "venue": "Brooklyn Public Library - Carroll Gardens Library"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages 18 months–3 years",
+        "es": "De 18 meses a 3 años",
+        "fr": "De 18 mois à 3 ans",
+        "ja": "生後18か月〜3歳",
+        "ko": "Ages 18 months–3 years",
+        "zh": "18个月至3岁"
+      },
+      "ageMax": 3,
+      "ageMin": 2,
+      "area": "Queens",
+      "description": {
+        "en": "Tiny Tots is an energetic learning experience fit for children ages 18 months to 3 years old.",
+        "es": "Tiny Tots es una experiencia de aprendizaje enérgica adecuada para niños de 18 meses a 3 años.",
+        "fr": "Tiny Tots est une expérience d'apprentissage énergique adaptée aux enfants de 18 mois à 3 ans.",
+        "ja": "タイニー・トッツは、生後18か月から3歳までの子どもに適した、活気あふれる学習体験です。",
+        "ko": "Tiny Tots is an energetic learning experience fit for children ages 18 months to 3 years old.",
+        "zh": "Tiny Tots 是一项充满活力的学习体验，适合 18 个月至 3 岁的儿童。"
+      },
+      "endDate": null,
+      "genre": "workshop",
+      "id": 18,
+      "lat": null,
+      "lng": null,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Free",
+        "es": "Gratis",
+        "fr": "Gratuit",
+        "ja": "無料",
+        "ko": "Free",
+        "zh": "免费"
+      },
+      "priceType": "free",
+      "sourceName": "www.nycgovparks.org",
+      "sourceUrl": "https://www.nycgovparks.org/events/arts-and-crafts/ajax/aggregate/adler32/p1",
+      "startDate": "2026-12-10",
+      "startTime": "10:30 AM",
+      "title": {
+        "en": "Tiny Tots: Session 1",
+        "es": "Tiny Tots: Sesión 1",
+        "fr": "Tiny Tots : séance 1",
+        "ja": "タイニー・トッツ：セッション1",
+        "ko": "Tiny Tots: Session 1",
+        "zh": "小小宝贝：第一节"
+      },
+      "venue": "Bowne Park Field House (in Bowne Park)"
+    },
+    {
+      "address": "1000 Fifth Avenue, 82nd Street, New York",
+      "ageLabel": {
+        "en": "Ages 18 months–6 years",
+        "es": "De 18 meses a 6 años",
+        "fr": "De 18 mois à 6 ans",
+        "ja": "18か月〜6歳",
+        "ko": "Ages 18 months–6 years",
+        "zh": "18个月至6岁"
+      },
+      "ageMax": 6,
+      "ageMin": 2,
+      "area": "Manhattan",
+      "description": {
+        "en": "A fun, interactive storytime at The Met Fifth Avenue for children ages 18 months–6 years and their families, themed Winter Joy.",
+        "es": "Una divertida hora del cuento interactiva en The Met Fifth Avenue para niños de 18 meses a 6 años y sus familias, con el tema Alegría invernal.",
+        "fr": "Une heure du conte amusante et interactive au Met Fifth Avenue pour les enfants de 18 mois à 6 ans et leurs familles, sur le thème Joie d'hiver.",
+        "ja": "ザ・メット・フィフス・アベニューで開催される、18か月〜6歳の子どもとその家族向けの楽しいインタラクティブなストーリータイムで、テーマはウィンター・ジョイです。",
+        "ko": "A fun, interactive storytime at The Met Fifth Avenue for children ages 18 months–6 years and their families, themed Winter Joy.",
+        "zh": "在大都会艺术博物馆第五大道馆为18个月至6岁儿童及其家庭举办的趣味互动故事会，主题为冬日欢乐。"
+      },
+      "endDate": null,
+      "genre": "storytime",
+      "id": 87,
+      "lat": 40.77945,
+      "lng": -73.96344,
+      "neighborhood": null,
+      "priceAmount": 0,
+      "priceText": {
+        "en": "Free",
+        "es": "Gratis",
+        "fr": "Gratuit",
+        "ja": "無料",
+        "ko": "Free",
+        "zh": "免费"
+      },
+      "priceType": "free",
+      "sourceName": "www.metmuseum.org",
+      "sourceUrl": "https://www.metmuseum.org/visit-guides/families/programs-and-resources",
+      "startDate": "2026-12-10",
+      "startTime": "10:15 AM",
+      "title": {
+        "en": "Storytime at The Met—Winter Joy!",
+        "es": "Hora del cuento en The Met: ¡Alegría invernal!",
+        "fr": "Heure du conte au Met — Joie d'hiver !",
+        "ja": "ザ・メットでのストーリータイム—ウィンター・ジョイ！",
+        "ko": "Storytime at The Met—Winter Joy!",
+        "zh": "大都会艺术博物馆故事会——冬日欢乐！"
+      },
+      "venue": "The Met Fifth Avenue"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages 6–13",
+        "es": "De 6 a 13 años",
+        "fr": "6 à 13 ans",
+        "ja": "6〜13歳",
+        "ko": "Ages 6–13",
+        "zh": "6–13岁"
+      },
+      "ageMax": 13,
+      "ageMin": 6,
+      "area": "Queens",
+      "description": {
+        "en": "On Sunday, Dec. 13, children ages 6 to 13 can enjoy an evening of supervised games, sports, and arts and crafts at NYC Parks recreation centers, with dinner provided, while parents and caregivers take a free night off.",
+        "es": "El domingo 13 de diciembre, los niños de 6 a 13 años podrán disfrutar de una tarde de juegos supervisados, deportes y manualidades en los centros recreativos de NYC Parks, con cena incluida, mientras los padres y cuidadores disfrutan de una noche libre gratuita.",
+        "fr": "Le dimanche 13 décembre, les enfants de 6 à 13 ans pourront profiter d'une soirée de jeux encadrés, de sports et d'arts et d'artisanat dans les centres récréatifs de NYC Parks, avec dîner fourni, pendant que les parents et aidants profitent d'une soirée gratuite.",
+        "ja": "12月13日（日）、6〜13歳の子どもたちは、NYC Parksのレクリエーションセンターで、監督のもとでのゲーム、スポーツ、アート＆クラフトと夕食を楽しむことができ、保護者は無料で夜の時間を過ごせます。",
+        "ko": "On Sunday, Dec. 13, children ages 6 to 13 can enjoy an evening of supervised games, sports, and arts and crafts at NYC Parks recreation centers, with dinner provided, while parents and caregivers take a free night off.",
+        "zh": "12月13日星期日，6至13岁的儿童可以在NYC Parks娱乐中心参加有专人看护的游戏、运动和手工活动，并享用晚餐，家长和看护者则可免费享受一晚休息。"
+      },
+      "endDate": null,
+      "genre": "holiday",
+      "id": 62,
+      "lat": null,
+      "lng": null,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Free",
+        "es": "Gratis",
+        "fr": "Gratuit",
+        "ja": "無料",
+        "ko": "Free",
+        "zh": "免费"
+      },
+      "priceType": "free",
+      "sourceName": "www.nyc.gov",
+      "sourceUrl": "https://www.nyc.gov/mayors-office/news/2026/11/mayor-mamdani-brings-back--parents--night-out--for-the-holidays-",
+      "startDate": "2026-12-13",
+      "startTime": "3:00 PM",
+      "title": {
+        "en": "Parents' Night Out for the Holidays",
+        "es": "Noche libre para padres por las fiestas",
+        "fr": "Soirée des parents pour les fêtes",
+        "ja": "ホリデー・ペアレンツ・ナイト・アウト",
+        "ko": "Parents' Night Out for the Holidays",
+        "zh": "节日家长之夜"
+      },
+      "venue": "NYC Parks Recreation Center (Queens)"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages 6–13",
+        "es": "De 6 a 13 años",
+        "fr": "6 à 13 ans",
+        "ja": "6〜13歳",
+        "ko": "Ages 6–13",
+        "zh": "6至13岁"
+      },
+      "ageMax": 13,
+      "ageMin": 6,
+      "area": "Queens",
+      "description": {
+        "en": "On Sunday, December 13, children ages 6 to 13 can enjoy an evening of activities at NYC Parks recreation centers while their parents and caregivers take a break. Dinner will be provided, with supervised games, sports, and arts and crafts led by trained NYC Parks staff.",
+        "es": "El domingo 13 de diciembre, los niños de 6 a 13 años podrán disfrutar de una velada de actividades en los centros recreativos de NYC Parks mientras sus padres y cuidadores se toman un descanso. Se servirá cena, con juegos supervisados, deportes y manualidades dirigidos por personal capacitado de NYC Parks.",
+        "fr": "Le dimanche 13 décembre, les enfants de 6 à 13 ans pourront profiter d'une soirée d'activités dans les centres récréatifs de NYC Parks pendant que leurs parents et aidants font une pause. Le dîner sera fourni, avec des jeux encadrés, des sports et des arts et métiers animés par le personnel formé de NYC Parks.",
+        "ja": "2026年12月13日（日）、6〜13歳の子どもたちは、保護者や介護者が休憩する間、NYC Parksのレクリエーションセンターで夜のアクティビティを楽しむことができます。訓練を受けたNYC Parksのスタッフによる監督のもと、ゲーム、スポーツ、アート＆クラフトが行われ、夕食も提供されます。",
+        "ko": "On Sunday, December 13, children ages 6 to 13 can enjoy an evening of activities at NYC Parks recreation centers while their parents and caregivers take a break. Dinner will be provided, with supervised games, sports, and arts and crafts led by trained NYC Parks staff.",
+        "zh": "12月13日星期日，6至13岁的儿童可以在NYC Parks娱乐中心参加晚间活动，而家长和看护者则可以休息。活动由训练有素的NYC Parks工作人员带领，包括有监督的游戏、运动和手工，并提供晚餐。"
+      },
+      "endDate": null,
+      "genre": "holiday",
+      "id": 71,
+      "lat": null,
+      "lng": null,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Free",
+        "es": "Gratis",
+        "fr": "Gratuit",
+        "ja": "無料",
+        "ko": "Free",
+        "zh": "免费"
+      },
+      "priceType": "free",
+      "sourceName": "www.nyc.gov",
+      "sourceUrl": "https://www.nyc.gov/mayors-office/news/2026/11/mayor-mamdani-brings-back--parents--night-out--for-the-holidays-",
+      "startDate": "2026-12-13",
+      "startTime": "3:00 PM",
+      "title": {
+        "en": "Parents' Night Out",
+        "es": "Noche libre para padres",
+        "fr": "Soirée des parents",
+        "ja": "ペアレンツ・ナイト・アウト",
+        "ko": "Parents' Night Out",
+        "zh": "家长之夜"
+      },
+      "venue": "NYC Parks recreation centers"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages 0–5",
+        "es": "De 0 a 5 años",
+        "fr": "De 0 à 5 ans",
+        "ja": "0〜5歳",
+        "ko": "Ages 0–5",
+        "zh": "0–5岁"
+      },
+      "ageMax": 5,
+      "ageMin": 0,
+      "area": "Manhattan",
+      "description": {
+        "en": "Families can enjoy interactive stories, action songs, and fingerplays, and spend time with other toddlers in the neighborhood. This in-person event is limited to 10 children and their caregivers.",
+        "es": "Las familias pueden disfrutar de cuentos interactivos, canciones de acción y juegos con los dedos, y pasar tiempo con otros niños pequeños del vecindario. Este evento presencial está limitado a 10 niños y sus cuidadores.",
+        "fr": "Les familles peuvent profiter d'histoires interactives, de chansons à gestes et de jeux de doigts, et passer du temps avec d'autres tout-petits du quartier. Cet événement en personne est limité à 10 enfants et à leurs accompagnants.",
+        "ja": "家族でインタラクティブなお話、アクションソング、指遊びを楽しみ、近所の幼児たちと一緒に過ごすことができます。この対面イベントは、子ども10人とその保護者に限られています。",
+        "ko": "Families can enjoy interactive stories, action songs, and fingerplays, and spend time with other toddlers in the neighborhood. This in-person event is limited to 10 children and their caregivers.",
+        "zh": "家庭可以欣赏互动故事、动作歌曲和手指游戏，并与附近的其他幼儿共度时光。本次线下活动限10名儿童及其看护者参加。"
+      },
+      "endDate": null,
+      "genre": "storytime",
+      "id": 84,
+      "lat": 40.75325,
+      "lng": -73.98075,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Unknown",
+        "es": "Desconocido",
+        "fr": "Inconnu",
+        "ja": "不明",
+        "ko": "Unknown",
+        "zh": "未知"
+      },
+      "priceType": "unknown",
+      "sourceName": "www.nypl.org",
+      "sourceUrl": "https://www.nypl.org/events/programs/2026/12/13/sunday-family-storytime?ref=nyckidsweek",
+      "startDate": "2026-12-13",
+      "startTime": "2:30 PM",
+      "title": {
+        "en": "Sunday Family Storytime",
+        "es": "Hora del cuento familiar del domingo",
+        "fr": "Heure du conte familiale du dimanche",
+        "ja": "日曜ファミリー・ストーリータイム",
+        "ko": "Sunday Family Storytime",
+        "zh": "周日家庭故事会"
+      },
+      "venue": "The New York Public Library"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages 1–4",
+        "es": "De 1 a 4 años",
+        "fr": "De 1 à 4 ans",
+        "ja": "1〜4歳",
+        "ko": "Ages 1–4",
+        "zh": "1至4岁"
+      },
+      "ageMax": 4,
+      "ageMin": 1,
+      "area": "Brooklyn",
+      "description": {
+        "en": "Toddler Time is scheduled at Flatlands Library in the Small Meeting Room on Monday, December 14 at 1:00pm.",
+        "es": "La hora para niños pequeños está programada en la Biblioteca Flatlands, en la Sala de Reuniones Pequeña, el lunes 14 de diciembre a la 1:00 p. m.",
+        "fr": "Le temps des tout-petits est prévu à la bibliothèque Flatlands, dans la petite salle de réunion, le lundi 14 décembre à 13 h.",
+        "ja": "トドラー・タイムは、12月14日月曜日午後1時にフラットランズ・ライブラリーの小集会室で開催されます。",
+        "ko": "Toddler Time is scheduled at Flatlands Library in the Small Meeting Room on Monday, December 14 at 1:00pm.",
+        "zh": "幼儿时间定于12月14日星期一下午1:00在弗拉特兰兹图书馆小会议室举行。"
+      },
+      "endDate": null,
+      "genre": "storytime",
+      "id": 58,
+      "lat": 40.67245,
+      "lng": -73.96829,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Not stated",
+        "es": "No indicado",
+        "fr": "Non indiqué",
+        "ja": "記載なし",
+        "ko": "Not stated",
+        "zh": "未说明"
+      },
+      "priceType": "unknown",
+      "sourceName": "www.bklynlibrary.org",
+      "sourceUrl": "https://www.bklynlibrary.org/locations/flatlands",
+      "startDate": "2026-12-14",
+      "startTime": "1:00 PM",
+      "title": {
+        "en": "Toddler Time",
+        "es": "Hora para niños pequeños",
+        "fr": "Temps des tout-petits",
+        "ja": "トドラー・タイム",
+        "ko": "Toddler Time",
+        "zh": "幼儿时间"
+      },
+      "venue": "Brooklyn Public Library - Flatlands Library"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages not stated",
+        "es": "Edad no especificada",
+        "fr": "Âge non précisé",
+        "ja": "年齢不特定",
+        "ko": "Ages not stated",
+        "zh": "年龄未说明"
+      },
+      "ageMax": null,
+      "ageMin": null,
+      "area": "Brooklyn",
+      "description": {
+        "en": "Kids Create is scheduled at Flatlands Library in the Large Meeting Room on Monday, December 14 at 4:00pm.",
+        "es": "Kids Create está programado en la Biblioteca Flatlands, en la Sala de Reuniones Grande, el lunes 14 de diciembre a las 4:00 p. m.",
+        "fr": "Kids Create est prévu à la bibliothèque Flatlands, dans la grande salle de réunion, le lundi 14 décembre à 16 h.",
+        "ja": "キッズ・クリエイトは、12月14日月曜日午後4時にフラットランズ・ライブラリーの大集会室で開催されます。",
+        "ko": "Kids Create is scheduled at Flatlands Library in the Large Meeting Room on Monday, December 14 at 4:00pm.",
+        "zh": "儿童创意活动定于12月14日星期一下午4:00在弗拉特兰兹图书馆大会议室举行。"
+      },
+      "endDate": null,
+      "genre": "arts",
+      "id": 59,
+      "lat": 40.67245,
+      "lng": -73.96829,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Not stated",
+        "es": "No indicado",
+        "fr": "Non indiqué",
+        "ja": "記載なし",
+        "ko": "Not stated",
+        "zh": "未说明"
+      },
+      "priceType": "unknown",
+      "sourceName": "www.bklynlibrary.org",
+      "sourceUrl": "https://www.bklynlibrary.org/locations/flatlands",
+      "startDate": "2026-12-14",
+      "startTime": "4:00 PM",
+      "title": {
+        "en": "Kids Create",
+        "es": "Creatividad para niños",
+        "fr": "Création pour enfants",
+        "ja": "キッズ・クリエイト",
+        "ko": "Kids Create",
+        "zh": "儿童创意活动"
+      },
+      "venue": "Brooklyn Public Library - Flatlands Library"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Toddlers (ages 1–4)",
+        "es": "Niños pequeños (de 1 a 4 años)",
+        "fr": "Tout-petits (de 1 à 4 ans)",
+        "ja": "幼児（1〜4歳）",
+        "ko": "Toddlers (ages 1–4)",
+        "zh": "幼儿（1至4岁）"
+      },
+      "ageMax": 4,
+      "ageMin": 1,
+      "area": "Brooklyn",
+      "description": {
+        "en": "Toddler Time is scheduled at Flatlands Library on Monday, December 14 at 1:00 PM in the Small Meeting Room.",
+        "es": "La hora para niños pequeños está programada en la Biblioteca Flatlands el lunes 14 de diciembre a la 1:00 p. m. en la Sala de Reuniones Pequeña.",
+        "fr": "L’heure des tout-petits est prévue à la bibliothèque de Flatlands le lundi 14 décembre à 13 h 00 dans la petite salle de réunion.",
+        "ja": "トドラー・タイムは、12月14日月曜日午後1時にフラットランズ図書館の小会議室で開催されます。",
+        "ko": "Toddler Time is scheduled at Flatlands Library on Monday, December 14 at 1:00 PM in the Small Meeting Room.",
+        "zh": "幼儿时光定于12月14日星期一下午1点在弗拉特兰兹图书馆的小会议室举行。"
+      },
+      "endDate": null,
+      "genre": "storytime",
+      "id": 67,
+      "lat": null,
+      "lng": null,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Price not stated",
+        "es": "Precio no indicado",
+        "fr": "Prix non indiqué",
+        "ja": "料金不明",
+        "ko": "Price not stated",
+        "zh": "价格未说明"
+      },
+      "priceType": "unknown",
+      "sourceName": "www.bklynlibrary.org",
+      "sourceUrl": "https://www.bklynlibrary.org/locations/flatlands",
+      "startDate": "2026-12-14",
+      "startTime": "1:00 PM",
+      "title": {
+        "en": "Toddler Time",
+        "es": "Hora para niños pequeños",
+        "fr": "Heure des tout-petits",
+        "ja": "トドラー・タイム",
+        "ko": "Toddler Time",
+        "zh": "幼儿时光"
+      },
+      "venue": "Flatlands Library"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Age not stated",
+        "es": "Edad no indicada",
+        "fr": "Âge non indiqué",
+        "ja": "年齢不記載",
+        "ko": "Age not stated",
+        "zh": "年龄未说明"
+      },
+      "ageMax": null,
+      "ageMin": null,
+      "area": "Brooklyn",
+      "description": {
+        "en": "Kids Create is scheduled at Flatlands Library on Monday, December 14 at 4:00 PM in the Large Meeting Room.",
+        "es": "Kids Create está programado en la Biblioteca Flatlands el lunes 14 de diciembre a las 4:00 p. m. en la Sala de Reuniones Grande.",
+        "fr": "Kids Create est prévu à la bibliothèque de Flatlands le lundi 14 décembre à 16 h 00 dans la grande salle de réunion.",
+        "ja": "キッズ・クリエイトは、12月14日月曜日午後4時にフラットランズ図書館の大会議室で開催されます。",
+        "ko": "Kids Create is scheduled at Flatlands Library on Monday, December 14 at 4:00 PM in the Large Meeting Room.",
+        "zh": "儿童创意活动定于12月14日星期一下午4点在弗拉特兰兹图书馆的大会议室举行。"
+      },
+      "endDate": null,
+      "genre": "arts",
+      "id": 68,
+      "lat": null,
+      "lng": null,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Price not stated",
+        "es": "Precio no indicado",
+        "fr": "Prix non indiqué",
+        "ja": "料金不明",
+        "ko": "Price not stated",
+        "zh": "价格未说明"
+      },
+      "priceType": "unknown",
+      "sourceName": "www.bklynlibrary.org",
+      "sourceUrl": "https://www.bklynlibrary.org/locations/flatlands",
+      "startDate": "2026-12-14",
+      "startTime": "4:00 PM",
+      "title": {
+        "en": "Kids Create",
+        "es": "Creación infantil",
+        "fr": "Création pour enfants",
+        "ja": "キッズ・クリエイト",
+        "ko": "Kids Create",
+        "zh": "儿童创意活动"
+      },
+      "venue": "Flatlands Library"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages not stated",
+        "es": "Edad no especificada",
+        "fr": "Âge non précisé",
+        "ja": "年齢不特定",
+        "ko": "Ages not stated",
+        "zh": "年龄未说明"
+      },
+      "ageMax": null,
+      "ageMin": null,
+      "area": "Brooklyn",
+      "description": {
+        "en": "Storytime is scheduled at Flatlands Library on Wednesday, December 16 at 11:00am.",
+        "es": "La hora del cuento está programada en la Biblioteca Flatlands el miércoles 16 de diciembre a las 11:00 a. m.",
+        "fr": "L’heure du conte est prévue à la bibliothèque Flatlands le mercredi 16 décembre à 11 h.",
+        "ja": "ストーリータイムは、12月16日水曜日午前11時にフラットランズ・ライブラリーで開催されます。",
+        "ko": "Storytime is scheduled at Flatlands Library on Wednesday, December 16 at 11:00am.",
+        "zh": "故事时间定于12月16日星期三上午11:00在弗拉特兰兹图书馆举行。"
+      },
+      "endDate": null,
+      "genre": "storytime",
+      "id": 60,
+      "lat": 40.67245,
+      "lng": -73.96829,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Not stated",
+        "es": "No indicado",
+        "fr": "Non indiqué",
+        "ja": "記載なし",
+        "ko": "Not stated",
+        "zh": "未说明"
+      },
+      "priceType": "unknown",
+      "sourceName": "www.bklynlibrary.org",
+      "sourceUrl": "https://www.bklynlibrary.org/locations/flatlands",
+      "startDate": "2026-12-16",
+      "startTime": "11:00 AM",
+      "title": {
+        "en": "Storytime",
+        "es": "Hora del cuento",
+        "fr": "Heure du conte",
+        "ja": "ストーリータイム",
+        "ko": "Storytime",
+        "zh": "故事时间"
+      },
+      "venue": "Brooklyn Public Library - Flatlands Library"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Age not stated",
+        "es": "Edad no indicada",
+        "fr": "Âge non indiqué",
+        "ja": "年齢不記載",
+        "ko": "Age not stated",
+        "zh": "年龄未说明"
+      },
+      "ageMax": null,
+      "ageMin": null,
+      "area": "Brooklyn",
+      "description": {
+        "en": "Storytime is scheduled at Flatlands Library on Wednesday, December 16 at 11:00 AM.",
+        "es": "La hora del cuento está programada en la Biblioteca Flatlands el miércoles 16 de diciembre a las 11:00 a. m.",
+        "fr": "L’heure du conte est prévue à la bibliothèque de Flatlands le mercredi 16 décembre à 11 h 00.",
+        "ja": "ストーリータイムは、12月16日水曜日午前11時にフラットランズ図書館で開催されます。",
+        "ko": "Storytime is scheduled at Flatlands Library on Wednesday, December 16 at 11:00 AM.",
+        "zh": "故事时间定于12月16日星期三上午11点在弗拉特兰兹图书馆举行。"
+      },
+      "endDate": null,
+      "genre": "storytime",
+      "id": 69,
+      "lat": null,
+      "lng": null,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Price not stated",
+        "es": "Precio no indicado",
+        "fr": "Prix non indiqué",
+        "ja": "料金不明",
+        "ko": "Price not stated",
+        "zh": "价格未说明"
+      },
+      "priceType": "unknown",
+      "sourceName": "www.bklynlibrary.org",
+      "sourceUrl": "https://www.bklynlibrary.org/locations/flatlands",
+      "startDate": "2026-12-16",
+      "startTime": "11:00 AM",
+      "title": {
+        "en": "Storytime",
+        "es": "Hora del cuento",
+        "fr": "Heure du conte",
+        "ja": "ストーリータイム",
+        "ko": "Storytime",
+        "zh": "故事时间"
+      },
+      "venue": "Flatlands Library"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Ages 0–5",
+        "es": "De 0 a 5 años",
+        "fr": "De 0 à 5 ans",
+        "ja": "0〜5歳",
+        "ko": "Ages 0–5",
+        "zh": "0–5岁"
+      },
+      "ageMax": 5,
+      "ageMin": 0,
+      "area": "Manhattan",
+      "description": {
+        "en": "Join a bedtime-themed storytime to hear stories and do crafts. Come dressed in your comfiest pajamas or bring a stuffed animal friend for the pajama party spirit.",
+        "es": "Participa en una hora del cuento con temática de hora de dormir para escuchar cuentos y hacer manualidades. Ven con tu pijama más cómodo o trae un peluche para entrar en el espíritu de la fiesta de pijamas.",
+        "fr": "Participez à une heure du conte sur le thème du coucher pour écouter des histoires et faire des bricolages. Venez dans votre pyjama le plus confortable ou apportez un animal en peluche pour vous mettre dans l'ambiance de la soirée pyjama.",
+        "ja": "寝る前をテーマにしたおはなし会に参加して、お話を聞いたり工作をしたりしましょう。一番心地よいパジャマを着てくるか、ぬいぐるみの友達を持ってきて、パジャマパーティーの気分を楽しみましょう。",
+        "ko": "Join a bedtime-themed storytime to hear stories and do crafts. Come dressed in your comfiest pajamas or bring a stuffed animal friend for the pajama party spirit.",
+        "zh": "参加以睡前为主题的故事会，听故事、做手工。穿上最舒适的睡衣，或带上毛绒玩具朋友，感受睡衣派对的氛围。"
+      },
+      "endDate": null,
+      "genre": "storytime",
+      "id": 85,
+      "lat": 40.75325,
+      "lng": -73.98075,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Unknown",
+        "es": "Desconocido",
+        "fr": "Inconnu",
+        "ja": "不明",
+        "ko": "Unknown",
+        "zh": "未知"
+      },
+      "priceType": "unknown",
+      "sourceName": "www.nypl.org",
+      "sourceUrl": "https://www.nypl.org/events/programs/2026/12/16/pajama-storytime?ref=nyckidsweek",
+      "startDate": "2026-12-16",
+      "startTime": "4:00 PM",
+      "title": {
+        "en": "Pajama Storytime",
+        "es": "Hora del cuento en pijama",
+        "fr": "Heure du conte en pyjama",
+        "ja": "パジャマ・ストーリータイム",
+        "ko": "Pajama Storytime",
+        "zh": "睡衣故事会"
+      },
+      "venue": "The New York Public Library"
+    },
+    {
+      "address": null,
+      "ageLabel": {
+        "en": "Birth to 18 months",
+        "es": "Desde el nacimiento hasta los 18 meses",
+        "fr": "De la naissance à 18 mois",
+        "ja": "出生〜18か月",
+        "ko": "Birth to 18 months",
+        "zh": "出生至18个月"
+      },
+      "ageMax": 2,
+      "ageMin": 0,
+      "area": "Brooklyn",
+      "description": {
+        "en": "Join us for stories, songs, and rhymes at the Carroll Gardens Library. This program is for little ones, birth to 18 months, and their caregivers.",
+        "es": "Acompáñenos para disfrutar de cuentos, canciones y rimas en la Biblioteca Carroll Gardens. Este programa es para los más pequeños, desde el nacimiento hasta los 18 meses, y sus cuidadores.",
+        "fr": "Rejoignez-nous pour des histoires, des chansons et des comptines à la bibliothèque de Carroll Gardens. Ce programme s’adresse aux tout-petits, de la naissance à 18 mois, et à leurs accompagnants.",
+        "ja": "キャロル・ガーデンズ図書館で、お話、歌、韻を楽しみましょう。このプログラムは、生後から18か月までの乳幼児とその保護者を対象としています。",
+        "ko": "Join us for stories, songs, and rhymes at the Carroll Gardens Library. This program is for little ones, birth to 18 months, and their caregivers.",
+        "zh": "欢迎来到卡罗尔花园图书馆，一起听故事、唱歌和念儿歌。本活动面向出生至18个月的婴幼儿及其看护人。"
+      },
+      "endDate": null,
+      "genre": "storytime",
+      "id": 61,
+      "lat": 40.67245,
+      "lng": -73.96829,
+      "neighborhood": null,
+      "priceAmount": null,
+      "priceText": {
+        "en": "Price not stated",
+        "es": "Precio no indicado",
+        "fr": "Prix non indiqué",
+        "ja": "料金不明",
+        "ko": "Price not stated",
+        "zh": "价格未说明"
+      },
+      "priceType": "unknown",
+      "sourceName": "www.bklynlibrary.org",
+      "sourceUrl": "https://www.bklynlibrary.org/calendar/babies-books-carroll-gardens-library-20261217-1115am",
+      "startDate": "2026-12-17",
+      "startTime": "11:15 AM",
+      "title": {
+        "en": "Babies & Books",
+        "es": "Bebés y libros",
+        "fr": "Bébés et livres",
+        "ja": "ベイビーズ＆ブックス",
+        "ko": "Babies & Books",
+        "zh": "宝宝与图书"
+      },
+      "venue": "Brooklyn Public Library - Carroll Gardens Library"
+    },
+    {
+      "address": "1000 Fifth Avenue, 82nd Street, New York",
+      "ageLabel": {
+        "en": "Ages 3–11",
+        "es": "De 3 a 11 años",
+        "fr": "De 3 à 11 ans",
+        "ja": "3〜11歳",
+        "ko": "Ages 3–11",
+        "zh": "3至11岁"
+      },
+      "ageMax": 11,
+      "ageMin": 3,
+      "area": "Manhattan",
+      "description": {
+        "en": "A school break program at The Met Fifth Avenue for children ages 3–11 and their families, focused on Decorative Bodies.",
+        "es": "Un programa de vacaciones escolares en The Met Fifth Avenue para niños de 3 a 11 años y sus familias, centrado en Cuerpos decorativos.",
+        "fr": "Un programme de vacances scolaires au Met Fifth Avenue pour les enfants de 3 à 11 ans et leurs familles, consacré aux Corps décoratifs.",
+        "ja": "ザ・メット・フィフス・アベニューで開催される、3〜11歳の子どもとその家族向けの学校休暇プログラムで、テーマはデコラティブ・ボディーズです。",
+        "ko": "A school break program at The Met Fifth Avenue for children ages 3–11 and their families, focused on Decorative Bodies.",
+        "zh": "在大都会艺术博物馆第五大道馆为3至11岁儿童及其家庭举办的学校假期项目，主题为装饰之躯。"
+      },
+      "endDate": null,
+      "genre": "museum",
+      "id": 88,
+      "lat": 40.77945,
+      "lng": -73.96344,
+      "neighborhood": null,
+      "priceAmount": 0,
+      "priceText": {
+        "en": "Free",
+        "es": "Gratis",
+        "fr": "Gratuit",
+        "ja": "無料",
+        "ko": "Free",
+        "zh": "免费"
+      },
+      "priceType": "free",
+      "sourceName": "www.metmuseum.org",
+      "sourceUrl": "https://www.metmuseum.org/visit-guides/families/programs-and-resources",
+      "startDate": "2026-12-28",
+      "startTime": "1:00 PM",
+      "title": {
+        "en": "School Break Program—Decorative Bodies",
+        "es": "Programa de vacaciones escolares: Cuerpos decorativos",
+        "fr": "Programme de vacances scolaires — Corps décoratifs",
+        "ja": "スクールブレイク・プログラム—デコラティブ・ボディーズ",
+        "ko": "School Break Program—Decorative Bodies",
+        "zh": "学校假期项目——装饰之躯"
+      },
+      "venue": "The Met Fifth Avenue"
+    },
+    {
+      "address": "1000 Fifth Avenue, 82nd Street, New York",
+      "ageLabel": {
+        "en": "Ages 3–11",
+        "es": "De 3 a 11 años",
+        "fr": "De 3 à 11 ans",
+        "ja": "3〜11歳",
+        "ko": "Ages 3–11",
+        "zh": "3至11岁"
+      },
+      "ageMax": 11,
+      "ageMin": 3,
+      "area": "Manhattan",
+      "description": {
+        "en": "A school break program at The Met Fifth Avenue for children ages 3–11 and their families, focused on Krasner and Pollock.",
+        "es": "Un programa de vacaciones escolares en The Met Fifth Avenue para niños de 3 a 11 años y sus familias, centrado en Krasner y Pollock.",
+        "fr": "Un programme de vacances scolaires au Met Fifth Avenue pour les enfants de 3 à 11 ans et leurs familles, consacré à Krasner et Pollock.",
+        "ja": "ザ・メット・フィフス・アベニューで開催される、3〜11歳の子どもとその家族向けの学校休暇プログラムで、テーマはクラスナーとポロックです。",
+        "ko": "A school break program at The Met Fifth Avenue for children ages 3–11 and their families, focused on Krasner and Pollock.",
+        "zh": "在大都会艺术博物馆第五大道馆为3至11岁儿童及其家庭举办的学校假期项目，主题为克拉斯纳与波洛克。"
+      },
+      "endDate": null,
+      "genre": "museum",
+      "id": 89,
+      "lat": 40.77945,
+      "lng": -73.96344,
+      "neighborhood": null,
+      "priceAmount": 0,
+      "priceText": {
+        "en": "Free",
+        "es": "Gratis",
+        "fr": "Gratuit",
+        "ja": "無料",
+        "ko": "Free",
+        "zh": "免费"
+      },
+      "priceType": "free",
+      "sourceName": "www.metmuseum.org",
+      "sourceUrl": "https://www.metmuseum.org/visit-guides/families/programs-and-resources",
+      "startDate": "2026-12-29",
+      "startTime": "1:00 PM",
+      "title": {
+        "en": "School Break Program—Krasner and Pollock",
+        "es": "Programa de vacaciones escolares: Krasner y Pollock",
+        "fr": "Programme de vacances scolaires — Krasner et Pollock",
+        "ja": "スクールブレイク・プログラム—クラスナーとポロック",
+        "ko": "School Break Program—Krasner and Pollock",
+        "zh": "学校假期项目——克拉斯纳与波洛克"
+      },
+      "venue": "The Met Fifth Avenue"
+    },
+    {
+      "address": "1000 Fifth Avenue, 82nd Street, New York",
+      "ageLabel": {
+        "en": "Ages 3–11",
+        "es": "De 3 a 11 años",
+        "fr": "De 3 à 11 ans",
+        "ja": "3〜11歳",
+        "ko": "Ages 3–11",
+        "zh": "3至11岁"
+      },
+      "ageMax": 11,
+      "ageMin": 3,
+      "area": "Manhattan",
+      "description": {
+        "en": "A family afternoon at The Met Fifth Avenue for children ages 3–11 and their families, titled Once Upon a Dark Sea.",
+        "es": "Una tarde en familia en The Met Fifth Avenue para niños de 3 a 11 años y sus familias, titulada Érase una vez un mar oscuro.",
+        "fr": "Un après-midi en famille au Met Fifth Avenue pour les enfants de 3 à 11 ans et leurs familles, intitulé Il était une fois une mer sombre.",
+        "ja": "ザ・メット・フィフス・アベニューで開催される、3〜11歳の子どもとその家族向けのファミリー・アフタヌーンで、タイトルは『暗い海のむかし話』です。",
+        "ko": "A family afternoon at The Met Fifth Avenue for children ages 3–11 and their families, titled Once Upon a Dark Sea.",
+        "zh": "在大都会艺术博物馆第五大道馆为3至11岁儿童及其家庭举办的家庭下午活动，名为《黑暗之海的故事》。"
+      },
+      "endDate": null,
+      "genre": "museum",
+      "id": 90,
+      "lat": 40.77945,
+      "lng": -73.96344,
+      "neighborhood": null,
+      "priceAmount": 0,
+      "priceText": {
+        "en": "Free",
+        "es": "Gratis",
+        "fr": "Gratuit",
+        "ja": "無料",
+        "ko": "Free",
+        "zh": "免费"
+      },
+      "priceType": "free",
+      "sourceName": "www.metmuseum.org",
+      "sourceUrl": "https://www.metmuseum.org/visit-guides/families/programs-and-resources",
+      "startDate": "2027-01-10",
+      "startTime": "1:00 PM",
+      "title": {
+        "en": "Family Afternoon—Once Upon a Dark Sea",
+        "es": "Tarde en familia: Érase una vez un mar oscuro",
+        "fr": "Après-midi en famille — Il était une fois une mer sombre",
+        "ja": "ファミリー・アフタヌーン—暗い海のむかし話",
+        "ko": "Family Afternoon—Once Upon a Dark Sea",
+        "zh": "家庭下午活动——黑暗之海的故事"
+      },
+      "venue": "The Met Fifth Avenue"
+    }
+  ],
+  "lastRefreshAt": "2026-12-08T04:25:47.781Z"
+}
