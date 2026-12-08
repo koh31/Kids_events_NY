@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今週末、子どもとどこ行く？ — Queens・Brooklyn・Nassau 子どもイベント</title>
+<meta name="description" content="Queens・Brooklyn・Nassauの子ども向けイベントを、年齢・無料／有料・ジャンルで探せるサイト。一次情報（公式サイト）のみ。">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP","Segoe UI",Arial,sans-serif;background:#fff8f0;color:#222;line-height:1.6}
+header{background:#ff6b35;color:#fff;padding:28px 16px 20px;text-align:center}
+header h1{margin:0 0 8px;font-size:clamp(24px,5vw,38px);line-height:1.3}
+header p{margin:0 auto;max-width:720px;font-size:clamp(14px,2.6vw,17px)}
+.langs{margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.langs button{border:2px solid #fff;background:transparent;color:#fff;border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer}
+.langs button.active{background:#fff;color:#ff6b35;font-weight:700}
+main{max-width:960px;margin:0 auto;padding:20px 16px 48px}
+.filters{background:#fff;border:1px solid #f0d9c8;border-radius:14px;padding:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.filters label{display:block;font-size:13px;font-weight:700;margin-bottom:4px}
+.filters select,.filters input{width:100%;padding:9px 10px;border:1px solid #ccc;border-radius:8px;font-size:15px;background:#fff}
+.filters .full{grid-column:1/-1}
+button.reset{padding:9px 14px;border:1px solid #ff6b35;background:#fff;color:#ff6b35;border-radius:8px;font-size:14px;cursor:pointer}
+.meta{margin:16px 2px;color:#555;font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #eee;border-radius:14px;padding:16px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.card h2{margin:0 0 6px;font-size:19px;line-height:1.4}
+.card .when{font-weight:700;color:#c2410c}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.badge{display:inline-block;background:#ffe8d6;color:#7c2d12;border-radius:999px;padding:2px 10px;font-size:12px}
+.badge.free{background:#dcfce7;color:#166534}
+.badge.paid{background:#dbeafe;color:#1e40af}
+.card p.desc{margin:8px 0}
+.card .venue{font-size:14px;color:#444}
+.card a.src{color:#c2410c;font-weight:700}
+.empty{background:#fff;border:1px dashed #ccc;border-radius:14px;padding:28px;text-align:center}
+footer{max-width:960px;margin:0 auto;padding:0 16px 40px;color:#555;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <h1 id="headline"></h1>
+  <p id="subhead"></p>
+  <div class="langs" id="langs" role="group" aria-label="Language"></div>
+</header>
+<main>
+  <section class="filters" aria-label="filters">
+    <div><label for="fRegion" id="lRegion"></label><select id="fRegion"></select></div>
+    <div><label for="fAge" id="lAge"></label><select id="fAge"></select></div>
+    <div><label for="fPrice" id="lPrice"></label><select id="fPrice"></select></div>
+    <div><label for="fGenre" id="lGenre"></label><select id="fGenre"></select></div>
+    <div><label for="fDate" id="lDate"></label><input type="date" id="fDate"></div>
+    <div><label for="fSort" id="lSort"></label><select id="fSort"></select></div>
+    <div class="full"><label for="fKeyword" id="lKeyword"></label><input type="search" id="fKeyword" placeholder=""></div>
+    <div class="full"><button class="reset" id="resetBtn" type="button"></button></div>
+  </section>
+  <p class="meta" id="meta"></p>
+  <section class="cards" id="cards"></section>
+  <p class="meta" id="empty" hidden></p>
+  <div class="empty" id="emptyBox" hidden></div>
+</main>
+<footer id="footer"></footer>
+<script>
+const EVENTS = [{"address": null, "ageLabel": {"en": "Not specified", "es": "No especificado", "fr": "Non spécifié", "ja": "指定なし", "zh": "未注明"}, "ageMax": null, "ageMin": null, "area": "Brooklyn", "description": {"en": "Storytime takes place on Monday, December 7 at 10:30am in the Youth Wing at Central Library.", "es": "La hora del cuento se celebra el lunes 7 de diciembre a las 10:30 a. m. en el Youth Wing de la Biblioteca Central.", "fr": "L'heure du conte a lieu le lundi 7 décembre à 10 h 30 dans l'aile jeunesse de la Bibliothèque centrale.", "ja": "ストーリータイムは12月7日月曜日午前10時30分にセントラル・ライブラリーのユース・ウィングで開催されます。", "zh": "故事时间将于12月7日星期一上午10:30在中央图书馆的青年翼举行。"}, "endDate": null, "genre": "storytime", "id": 55, "neighborhood": null, "priceAmount": null, "priceText": {"en": "Not specified", "es": "No especificado", "fr": "Non spécifié", "ja": "不明", "zh": "未注明"}, "priceType": "unknown", "sourceName": "www.bklynlibrary.org", "sourceUrl": "https://www.bklynlibrary.org/locations/central", "startDate": "2026-12-07", "startTime": "10:30 AM", "title": {"en": "Storytime", "es": "Hora del cuento", "fr": "Heure du conte", "ja": "ストーリータイム", "zh": "故事时间"}, "venue": "Brooklyn Public Library - Central Library"}, {"address": null, "ageLabel": {"en": "Not specified", "es": "No especificado", "fr": "Non spécifié", "ja": "指定なし", "zh": "未注明"}, "ageMax": null, "ageMin": null, "area": "Brooklyn", "description": {"en": "Kids Create takes place on Monday, December 7 at 4:00pm in the Large Meeting Room at Flatlands Library.", "es": "Kids Create se celebra el lunes 7 de diciembre a las 4:00 p. m. en la sala de reuniones grande de la Biblioteca de Flatlands.", "fr": "Kids Create a lieu le lundi 7 décembre à 16 h dans la grande salle de réunion de la bibliothèque de Flatlands.", "ja": "キッズ・クリエイトは12月7日月曜日午後4時にフラットランズ図書館の大会議室で開催されます。", "zh": "儿童创意活动将于12月7日星期一下午4:00在弗拉特兰兹图书馆的大会议室举行。"}, "endDate": null, "genre": "arts", "id": 56, "neighborhood": null, "priceAmount": null, "priceText": {"en": "Not specified", "es": "No especificado", "fr": "Non spécifié", "ja": "不明", "zh": "未注明"}, "priceType": "unknown", "sourceName": "www.bklynlibrary.org", "sourceUrl": "https://www.bklynlibrary.org/locations/flatlands", "startDate": "2026-12-07", "startTime": "4:00 PM", "title": {"en": "Kids Create", "es": "Creación para niños", "fr": "Création pour enfants", "ja": "キッズ・クリエイト", "zh": "儿童创意活动"}, "venue": "Brooklyn Public Library - Flatlands Library"}, {"address": null, "ageLabel": {"en": "Ages 18 months–3 years", "es": "De 18 meses a 3 años", "fr": "De 18 mois à 3 ans", "ja": "生後18か月〜3歳", "zh": "18个月至3岁"}, "ageMax": 3, "ageMin": 2, "area": "Queens", "description": {"en": "Tiny Tots is an energetic indoor learning and play session for children ages 18 months to 3 years, run by NYC Parks at the Bowne Park Field House in Flushing.", "es": "Tiny Tots es una sesión energética de aprendizaje y juego en interiores para niños de 18 meses a 3 años, organizada por NYC Parks en Bowne Park Field House en Flushing.", "fr": "Tiny Tots est une séance énergique d'apprentissage et de jeu en intérieur pour les enfants de 18 mois à 3 ans, organisée par NYC Parks au Bowne Park Field House à Flushing.", "ja": "タイニー・トッツは、NYC Parksがフラッシングのバウン・パーク・フィールドハウスで開催する、生後18か月から3歳の子ども向けの活気ある屋内学習・遊びセッションです。", "zh": "Tiny Tots是由纽约市公园局在法拉盛鲍恩公园活动中心为18个月至3岁儿童举办的充满活力的室内学习与游戏活动。"}, "endDate": null, "genre": "workshop", "id": 7, "neighborhood": "Flushing", "priceAmount": 0, "priceText": {"en": "Free", "es": "Gratis", "fr": "Gratuit", "ja": "無料", "zh": "免费"}, "priceType": "free", "sourceName": "www.nycgovparks.org", "sourceUrl": "https://www.nycgovparks.org/events/arts-and-crafts/ajax/aggregate/adler32/p1", "startDate": "2026-12-08", "startTime": "10:30 AM", "title": {"en": "Tiny Tots: Session 1", "es": "Tiny Tots: Sesión 1", "fr": "Tiny Tots : Session 1", "ja": "タイニー・トッツ：セッション1", "zh": "Tiny Tots：第1场"}, "venue": "Bowne Park Field House"}, {"address": null, "ageLabel": {"en": "Ages 18 months–3 years", "es": "De 18 meses a 3 años", "fr": "De 18 mois à 3 ans", "ja": "生後18か月〜3歳", "zh": "18个月至3岁"}, "ageMax": 3, "ageMin": 2, "area": "Queens", "description": {"en": "Tiny Tots is an energetic learning experience for children ages 18 months to 3 years old at Bowne Park Field House.", "es": "Tiny Tots es una experiencia de aprendizaje enérgica para niños de 18 meses a 3 años en Bowne Park Field House.", "fr": "Tiny Tots est une expérience d'apprentissage énergique pour les enfants de 18 mois à 3 ans au Bowne Park Field House.", "ja": "タイニー・トッツは、ボウン・パーク・フィールドハウスで生後18か月から3歳の子ども向けの活気ある学びの体験です。", "zh": "小小宝贝是在鲍恩公园活动室为18个月至3岁儿童举办的充满活力的学习体验。"}, "endDate": null, "genre": "workshop", "id": 8, "neighborhood": null, "priceAmount": null, "priceText": {"en": "Free", "es": "Gratis", "fr": "Gratuit", "ja": "無料", "zh": "免费"}, "priceType": "free", "sourceName": "www.nycgovparks.org", "sourceUrl": "https://www.nycgovparks.org/events/arts-and-crafts/ajax/aggregate/adler32/p1", "startDate": "2026-12-08", "startTime": "12:00 PM", "title": {"en": "Tiny Tots: Session 2", "es": "Tiny Tots: Sesión 2", "fr": "Tiny Tots : Session 2", "ja": "タイニー・トッツ：セッション2", "zh": "小小宝贝：第二节"}, "venue": "Bowne Park Field House"}, {"address": null, "ageLabel": {"en": "Ages 18 months–3 years", "es": "De 18 meses a 3 años", "fr": "De 18 mois à 3 ans", "ja": "生後18か月〜3歳", "zh": "18个月至3岁"}, "ageMax": 3, "ageMin": 2, "area": "Queens", "description": {"en": "Tiny Tots is an energetic learning experience fit for children ages 18 months to 3 years old.", "es": "Tiny Tots es una experiencia de aprendizaje enérgica adecuada para niños de 18 meses a 3 años.", "fr": "Tiny Tots est une expérience d'apprentissage énergique adaptée aux enfants de 18 mois à 3 ans.", "ja": "タイニー・トッツは、生後18か月から3歳までの子どもに適した、活気あふれる学習体験です。", "zh": "Tiny Tots 是一项充满活力的学习体验，适合 18 个月至 3 岁的儿童。"}, "endDate": null, "genre": "workshop", "id": 16, "neighborhood": null, "priceAmount": null, "priceText": {"en": "Free", "es": "Gratis", "fr": "Gratuit", "ja": "無料", "zh": "免费"}, "priceType": "free", "sourceName": "www.nycgovparks.org", "sourceUrl": "https://www.nycgovparks.org/events/arts-and-crafts/ajax/aggregate/adler32/p1", "startDate": "2026-12-08", "startTime": "10:30 AM", "title": {"en": "Tiny Tots: Session 1", "es": "Tiny Tots: Sesión 1", "fr": "Tiny Tots : séance 1", "ja": "タイニー・トッツ：セッション1", "zh": "小小宝贝：第一节"}, "venue": "Bowne Park Field House (in Bowne Park)"}, {"address": null, "ageLabel": {"en": "Ages 18 months–3 years", "es": "De 18 meses a 3 años", "fr": "De 18 mois à 3 ans", "ja": "生後18か月〜3歳", "zh": "18个月至3岁"}, "ageMax": 3, "ageMin": 2, "area": "Queens", "description": {"en": "Tiny Tots is an energetic learning experience fit for children ages 18 months to 3 years old.", "es": "Tiny Tots es una experiencia de aprendizaje enérgica adecuada para niños de 18 meses a 3 años.", "fr": "Tiny Tots est une expérience d'apprentissage énergique adaptée aux enfants de 18 mois à 3 ans.", "ja": "タイニー・トッツは、生後18か月から3歳までの子どもに適した、活気あふれる学習体験です。", "zh": "Tiny Tots 是一项充满活力的学习体验，适合 18 个月至 3 岁的儿童。"}, "endDate": null, "genre": "workshop", "id": 17, "neighborhood": null, "priceAmount": null, "priceText": {"en": "Free", "es": "Gratis", "fr": "Gratuit", "ja": "無料", "zh": "免费"}, "priceType": "free", "sourceName": "www.nycgovparks.org", "sourceUrl": "https://www.nycgovparks.org/events/arts-and-crafts/ajax/aggregate/adler32/p1", "startDate": "2026-12-08", "startTime": "12:00 PM", "title": {"en": "Tiny Tots: Session 2", "es": "Tiny Tots: Sesión 2", "fr": "Tiny Tots : séance 2", "ja": "タイニー・トッツ：セッション2", "zh": "小小宝贝：第二节"}, "venue": "Bowne Park Field House (in Bowne Park)"}, {"address": "1000 Washington Avenue, Brooklyn, NY 11225", "ageLabel": {"en": "All ages", "es": "Todas las edades", "fr": "Tous âges", "ja": "全年齢", "zh": "全年龄"}, "ageMax": null, "ageMin": null, "area": "Brooklyn", "description": {"en": "Brooklyn Botanic Garden invites you to an exclusive Lightscape experience at BBG’s Family Benefit, the annual fundraiser that’s fun for kids and their families.", "es": "El Jardín Botánico de Brooklyn te invita a una experiencia exclusiva de Lightscape en el Beneficio Familiar de BBG, la recaudación de fondos anual que es divertida para los niños y sus familias.", "fr": "Le Jardin botanique de Brooklyn vous invite à une expérience exclusive de Lightscape lors du bénéfice familial de BBG, la collecte de fonds annuelle amusante pour les enfants et leurs familles.", "ja": "ブルックリン植物園が、子どもとその家族が楽しめる年次募金イベント「BBGファミリー・ベネフィット」で、特別なライトスケープ体験へご招待します。", "zh": "布鲁克林植物园邀请您参加 BBG 家庭慈善活动的独家 Lightscape 体验，这是为孩子及其家人带来乐趣的年度筹款活动。"}, "endDate": null, "genre": "holiday", "id": 63, "neighborhood": null, "priceAmount": null, "priceText": {"en": "Unknown", "es": "Desconocido", "fr": "Inconnu", "ja": "不明", "zh": "未知"}, "priceType": "unknown", "sourceName": "www.bbg.org", "sourceUrl": "https://www.bbg.org/support/benefit_events", "startDate": "2026-12-08", "startTime": "4:30 PM", "title": {"en": "Lightscape Family Benefit", "es": "Beneficio Familiar Lightscape", "fr": "Soirée-bénéfice familiale Lightscape", "ja": "ライトスケープ・ファミリー・ベネフィット", "zh": "Lightscape 家庭慈善活动"}, "venue": "Brooklyn Botanic Garden"}, {"address": null, "ageLabel": {"en": "Not specified", "es": "No especificado", "fr": "Non spécifié", "ja": "指定なし", "zh": "未注明"}, "ageMax": null, "ageMin": null, "area": "Brooklyn", "description": {"en": "Storytime takes place on Wednesday, December 9 at 11:00am at Flatlands Library.", "es": "La hora del cuento se celebra el miércoles 9 de diciembre a las 11:00 a. m. en la Biblioteca de Flatlands.", "fr": "L'heure du conte a lieu le mercredi 9 décembre à 11 h à la bibliothèque de Flatlands.", "ja": "ストーリータイムは12月9日水曜日午前11時にフラットランズ図書館で開催されます。", "zh": "故事时间将于12月9日星期三上午11:00在弗拉特兰兹图书馆举行。"}, "endDate": null, "genre": "storytime", "id": 57, "neighborhood": null, "priceAmount": null, "priceText": {"en": "Not specified", "es": "No especificado", "fr": "Non spécifié", "ja": "不明", "zh": "未注明"}, "priceType": "unknown", "sourceName": "www.bklynlibrary.org", "sourceUrl": "https://www.bklynlibrary.org/locations/flatlands", "startDate": "2026-12-09", "startTime": "11:00 AM", "title": {"en": "Storytime", "es": "Hora del cuento", "fr": "Heure du conte", "ja": "ストーリータイム", "zh": "故事时间"}, "venue": "Brooklyn Public Library - Flatlands Library"}, {"address": null, "ageLabel": {"en": "Ages 18 months–3 years", "es": "De 18 meses a 3 años", "fr": "De 18 mois à 3 ans", "ja": "生後18か月〜3歳", "zh": "18个月至3岁"}, "ageMax": 3, "ageMin": 2, "area": "Queens", "description": {"en": "Tiny Tots is an energetic learning experience fit for children ages 18 months to 3 years old.", "es": "Tiny Tots es una experiencia de aprendizaje enérgica adecuada para niños de 18 meses a 3 años.", "fr": "Tiny Tots est une expérience d'apprentissage énergique adaptée aux enfants de 18 mois à 3 ans.", "ja": "タイニー・トッツは、生後18か月から3歳までの子どもに適した、活気あふれる学習体験です。", "zh": "Tiny Tots 是一项充满活力的学习体验，适合 18 个月至 3 岁的儿童。"}, "endDate": null, "genre": "workshop", "id": 18, "neighborhood": null, "priceAmount": null, "priceText": {"en": "Free", "es": "Gratis", "fr": "Gratuit", "ja": "無料", "zh": "免费"}, "priceType": "free", "sourceName": "www.nycgovparks.org", "sourceUrl": "https://www.nycgovparks.org/events/arts-and-crafts/ajax/aggregate/adler32/p1", "startDate": "2026-12-10", "startTime": "10:30 AM", "title": {"en": "Tiny Tots: Session 1", "es": "Tiny Tots: Sesión 1", "fr": "Tiny Tots : séance 1", "ja": "タイニー・トッツ：セッション1", "zh": "小小宝贝：第一节"}, "venue": "Bowne Park Field House (in Bowne Park)"}, {"address": null, "ageLabel": {"en": "Ages 6–13", "es": "De 6 a 13 años", "fr": "6 à 13 ans", "ja": "6〜13歳", "zh": "6–13岁"}, "ageMax": 13, "ageMin": 6, "area": "Queens", "description": {"en": "On Sunday, Dec. 13, children ages 6 to 13 can enjoy an evening of supervised games, sports, and arts and crafts at NYC Parks recreation centers, with dinner provided, while parents and caregivers take a free night off.", "es": "El domingo 13 de diciembre, los niños de 6 a 13 años podrán disfrutar de una tarde de juegos supervisados, deportes y manualidades en los centros recreativos de NYC Parks, con cena incluida, mientras los padres y cuidadores disfrutan de una noche libre gratuita.", "fr": "Le dimanche 13 décembre, les enfants de 6 à 13 ans pourront profiter d'une soirée de jeux encadrés, de sports et d'arts et d'artisanat dans les centres récréatifs de NYC Parks, avec dîner fourni, pendant que les parents et aidants profitent d'une soirée gratuite.", "ja": "12月13日（日）、6〜13歳の子どもたちは、NYC Parksのレクリエーションセンターで、監督のもとでのゲーム、スポーツ、アート＆クラフトと夕食を楽しむことができ、保護者は無料で夜の時間を過ごせます。", "zh": "12月13日星期日，6至13岁的儿童可以在NYC Parks娱乐中心参加有专人看护的游戏、运动和手工活动，并享用晚餐，家长和看护者则可免费享受一晚休息。"}, "endDate": null, "genre": "holiday", "id": 62, "neighborhood": null, "priceAmount": null, "priceText": {"en": "Free", "es": "Gratis", "fr": "Gratuit", "ja": "無料", "zh": "免费"}, "priceType": "free", "sourceName": "www.nyc.gov", "sourceUrl": "https://www.nyc.gov/mayors-office/news/2026/11/mayor-mamdani-brings-back--parents--night-out--for-the-holidays-", "startDate": "2026-12-13", "startTime": "3:00 PM", "title": {"en": "Parents' Night Out for the Holidays", "es": "Noche libre para padres por las fiestas", "fr": "Soirée des parents pour les fêtes", "ja": "ホリデー・ペアレンツ・ナイト・アウト", "zh": "节日家长之夜"}, "venue": "NYC Parks Recreation Center (Queens)"}, {"address": null, "ageLabel": {"en": "Ages 1–4", "es": "De 1 a 4 años", "fr": "De 1 à 4 ans", "ja": "1〜4歳", "zh": "1至4岁"}, "ageMax": 4, "ageMin": 1, "area": "Brooklyn", "description": {"en": "Toddler Time takes place on Monday, December 14 at 1:00pm in the Small Meeting Room at Flatlands Library.", "es": "La hora para niños pequeños se celebra el lunes 14 de diciembre a la 1:00 p. m. en la sala de reuniones pequeña de la Biblioteca de Flatlands.", "fr": "Le temps des tout-petits a lieu le lundi 14 décembre à 13 h dans la petite salle de réunion de la bibliothèque de Flatlands.", "ja": "トドラー・タイムは12月14日月曜日午後1時にフラットランズ図書館の小会議室で開催されます。", "zh": "幼儿时间将于12月14日星期一下午1:00在弗拉特兰兹图书馆的小会议室举行。"}, "endDate": null, "genre": "storytime", "id": 58, "neighborhood": null, "priceAmount": null, "priceText": {"en": "Not specified", "es": "No especificado", "fr": "Non spécifié", "ja": "不明", "zh": "未注明"}, "priceType": "unknown", "sourceName": "www.bklynlibrary.org", "sourceUrl": "https://www.bklynlibrary.org/locations/flatlands", "startDate": "2026-12-14", "startTime": "1:00 PM", "title": {"en": "Toddler Time", "es": "Hora para niños pequeños", "fr": "Temps des tout-petits", "ja": "トドラー・タイム", "zh": "幼儿时间"}, "venue": "Brooklyn Public Library - Flatlands Library"}, {"address": null, "ageLabel": {"en": "Not specified", "es": "No especificado", "fr": "Non spécifié", "ja": "指定なし", "zh": "未注明"}, "ageMax": null, "ageMin": null, "area": "Brooklyn", "description": {"en": "Kids Create takes place on Monday, December 14 at 4:00pm in the Large Meeting Room at Flatlands Library.", "es": "Kids Create se celebra el lunes 14 de diciembre a las 4:00 p. m. en la sala de reuniones pequeña de la Biblioteca de Flatlands.", "fr": "Kids Create a lieu le lundi 14 décembre à 16 h dans la grande salle de réunion de la bibliothèque de Flatlands.", "ja": "キッズ・クリエイトは12月14日月曜日午後4時にフラットランズ図書館の大会議室で開催されます。", "zh": "儿童创意活动将于12月14日星期一下午4:00在弗拉特兰兹图书馆的大会议室举行。"}, "endDate": null, "genre": "arts", "id": 59, "neighborhood": null, "priceAmount": null, "priceText": {"en": "Not specified", "es": "No especificado", "fr": "Non spécifié", "ja": "不明", "zh": "未注明"}, "priceType": "unknown", "sourceName": "www.bklynlibrary.org", "sourceUrl": "https://www.bklynlibrary.org/locations/flatlands", "startDate": "2026-12-14", "startTime": "4:00 PM", "title": {"en": "Kids Create", "es": "Creación para niños", "fr": "Création pour enfants", "ja": "キッズ・クリエイト", "zh": "儿童创意活动"}, "venue": "Brooklyn Public Library - Flatlands Library"}, {"address": null, "ageLabel": {"en": "Not specified", "es": "No especificado", "fr": "Non spécifié", "ja": "指定なし", "zh": "未注明"}, "ageMax": null, "ageMin": null, "area": "Brooklyn", "description": {"en": "Storytime takes place on Wednesday, December 16 at 11:00am at Flatlands Library.", "es": "La hora del cuento se celebra el miércoles 16 de diciembre a las 11:00 a. m. en la Biblioteca de Flatlands.", "fr": "L'heure du conte a lieu le mercredi 16 décembre à 11 h à la bibliothèque de Flatlands.", "ja": "ストーリータイムは12月16日水曜日午前11時にフラットランズ図書館で開催されます。", "zh": "故事时间将于12月16日星期三上午11:00在弗拉特兰兹图书馆举行。"}, "endDate": null, "genre": "storytime", "id": 60, "neighborhood": null, "priceAmount": null, "priceText": {"en": "Not specified", "es": "No especificado", "fr": "Non spécifié", "ja": "不明", "zh": "未注明"}, "priceType": "unknown", "sourceName": "www.bklynlibrary.org", "sourceUrl": "https://www.bklynlibrary.org/locations/flatlands", "startDate": "2026-12-16", "startTime": "11:00 AM", "title": {"en": "Storytime", "es": "Hora del cuento", "fr": "Heure du conte", "ja": "ストーリータイム", "zh": "故事时间"}, "venue": "Brooklyn Public Library - Flatlands Library"}, {"address": null, "ageLabel": {"en": "Birth to 18 months", "es": "Del nacimiento a los 18 meses", "fr": "De la naissance à 18 mois", "ja": "生後0か月〜18か月", "zh": "出生至18个月"}, "ageMax": 2, "ageMin": 0, "area": "Brooklyn", "description": {"en": "Join us for stories, songs, and rhymes at the Carroll Gardens Library. This program is for little ones, birth to 18 months, and their caregivers.", "es": "Acompáñenos a disfrutar de cuentos, canciones y rimas en la Biblioteca de Carroll Gardens. Este programa es para los más pequeños, desde el nacimiento hasta los 18 meses, y sus cuidadores.", "fr": "Rejoignez-nous pour des histoires, des chansons et des comptines à la bibliothèque de Carroll Gardens. Ce programme s'adresse aux tout-petits, de la naissance à 18 mois, et à leurs accompagnants.", "ja": "キャロル・ガーデンズ図書館で、お話、歌、韻文を楽しみましょう。このプログラムは、生後0か月から18か月までのお子さんとその保護者を対象としています。", "zh": "欢迎来到卡罗尔花园图书馆，一起听故事、唱歌、念儿歌。本活动面向出生至18个月的幼儿及其照护者。"}, "endDate": null, "genre": "storytime", "id": 61, "neighborhood": null, "priceAmount": null, "priceText": {"en": "Not specified", "es": "No especificado", "fr": "Non spécifié", "ja": "不明", "zh": "未注明"}, "priceType": "unknown", "sourceName": "www.bklynlibrary.org", "sourceUrl": "https://www.bklynlibrary.org/calendar/babies-books-carroll-gardens-library-20261217-1115am", "startDate": "2026-12-17", "startTime": "11:15 AM", "title": {"en": "Babies & Books", "es": "Bebés y libros", "fr": "Bébés et livres", "ja": "ベイビーズ＆ブックス", "zh": "宝宝与图书"}, "venue": "Brooklyn Public Library - Carroll Gardens Library"}];
+const LAST_REFRESH = "2026-12-08T04:10:58.865Z";
+const I18N = {
+ja:{headline:"今週末、子どもとどこ行く？",subhead:"その週末の悩み、ここで解決。Queens・Brooklyn・Nassauのお出かけ先が、年齢・無料／有料・ジャンルでパッと見つかります。",region:"地域",age:"対象年齢",price:"料金",genre:"ジャンル",date:"日付",keyword:"キーワード検索",sort:"並び替え",sortDate:"日付順",sortPrice:"料金順（無料から）",sortTitle:"タイトル順",all:"すべて",free:"無料",paid:"有料",unknown:"不明",reset:"リセット",results:function(n,t){return t+"件中 "+n+"件を表示";},noResults:"条件に合うイベントがありません。条件をゆるめてみてください。",source:"出典：",updated:"最終更新",snapshot:"このページは静的なスナップショットです。最新情報は出典の公式サイトでご確認ください。",sourcesNote:"情報源は一次情報（美術館・図書館・商業施設・公園・政府機関などの公式サイト）のみ。まとめサイトは含みません。",ageGroups:{"all":"すべて","0-1":"0〜1歳","2-3":"2〜3歳","4-5":"4〜5歳","6-8":"6〜8歳","9-12":"9〜12歳","13+":"13歳以上"},genres:{storytime:"おはなし会",arts:"アート",workshop:"ワークショップ",holiday:"ホリデー",music:"音楽",nature:"自然",sports:"スポーツ",other:"その他"}},
+en:{headline:"Where should we take the kids this weekend?",subhead:"Solve your weekend “where should we go?” here. Find outings in Queens, Brooklyn and Nassau at a glance — by age, free or paid, and genre.",region:"Region",age:"Age group",price:"Price",genre:"Genre",date:"Date",keyword:"Keyword search",sort:"Sort by",sortDate:"Date",sortPrice:"Price (free first)",sortTitle:"Title",all:"All",free:"Free",paid:"Paid",unknown:"Unknown",reset:"Reset",results:function(n,t){return "Showing "+n+" of "+t+" events";},noResults:"No events match these filters. Try loosening them.",source:"Source: ",updated:"Last updated",snapshot:"This page is a static snapshot. Please check the official source site for the latest details.",sourcesNote:"Sources are primary sources only — official museum, library, commercial facility, park and government sites. No aggregator sites.",ageGroups:{"all":"All","0-1":"Ages 0–1","2-3":"Ages 2–3","4-5":"Ages 4–5","6-8":"Ages 6–8","9-12":"Ages 9–12","13+":"Ages 13+"},genres:{storytime:"Storytime",arts:"Arts",workshop:"Workshop",holiday:"Holiday",music:"Music",nature:"Nature",sports:"Sports",other:"Other"}},
+es:{headline:"¿Adónde vamos con los niños este fin de semana?",subhead:"Resuelve aquí tu dilema del fin de semana: ¿adónde vamos? Encuentra salidas en Queens, Brooklyn y Nassau de un vistazo, por edad, gratis o de pago, y por género.",region:"Región",age:"Edad",price:"Precio",genre:"Género",date:"Fecha",keyword:"Buscar por palabra clave",sort:"Ordenar por",sortDate:"Fecha",sortPrice:"Precio (gratis primero)",sortTitle:"Título",all:"Todos",free:"Gratis",paid:"De pago",unknown:"Desconocido",reset:"Restablecer",results:function(n,t){return "Mostrando "+n+" de "+t+" eventos";},noResults:"Ningún evento coincide con estos filtros. Prueba a ampliar la búsqueda.",source:"Fuente: ",updated:"Última actualización",snapshot:"Esta página es una instantánea estática. Consulta el sitio oficial de la fuente para ver los detalles más recientes.",sourcesNote:"Las fuentes son solo primarias: sitios oficiales de museos, bibliotecas, centros comerciales, parques y organismos gubernamentales. Sin sitios agregadores.",ageGroups:{"all":"Todos","0-1":"0–1 años","2-3":"2–3 años","4-5":"4–5 años","6-8":"6–8 años","9-12":"9–12 años","13+":"13 años o más"},genres:{storytime:"Hora del cuento",arts:"Arte",workshop:"Taller",holiday:"Festivo",music:"Música",nature:"Naturaleza",sports:"Deportes",other:"Otro"}},
+zh:{headline:"这个周末，带孩子去哪里？",subhead:"周末“去哪里”的烦恼，在这里解决。Queens、Brooklyn、Nassau 的出游去处，按年龄、免费/付费、类型一目了然。",region:"地区",age:"年龄",price:"费用",genre:"类型",date:"日期",keyword:"关键词搜索",sort:"排序",sortDate:"按日期",sortPrice:"按费用（免费优先）",sortTitle:"按标题",all:"全部",free:"免费",paid:"付费",unknown:"未知",reset:"重置",results:function(n,t){return "共 "+t+" 个活动，显示 "+n+" 个";},noResults:"没有符合条件的活动，请放宽筛选条件。",source:"来源：",updated:"最后更新",snapshot:"本页为静态快照，请以官方来源网站的最新信息为准。",sourcesNote:"信息来源仅为一手来源——博物馆、图书馆、商业设施、公园和政府机构等官方网站，不含聚合网站。",ageGroups:{"all":"全部","0-1":"0–1岁","2-3":"2–3岁","4-5":"4–5岁","6-8":"6–8岁","9-12":"9–12岁","13+":"13岁以上"},genres:{storytime:"故事时间",arts:"艺术",workshop:"工作坊",holiday:"节日",music:"音乐",nature:"自然",sports:"运动",other:"其他"}},
+fr:{headline:"Où emmener les enfants ce week-end ?",subhead:"Le dilemme du week-end — « où aller ? » — se règle ici. Trouvez les sorties à Queens, Brooklyn et Nassau en un coup d'œil, par âge, gratuites ou payantes, et par genre.",region:"Région",age:"Âge",price:"Tarif",genre:"Genre",date:"Date",keyword:"Recherche par mot-clé",sort:"Trier par",sortDate:"Date",sortPrice:"Tarif (gratuit d'abord)",sortTitle:"Titre",all:"Tous",free:"Gratuit",paid:"Payant",unknown:"Inconnu",reset:"Réinitialiser",results:function(n,t){return n+" événement(s) sur "+t+" affiché(s)";},noResults:"Aucun événement ne correspond à ces filtres. Essayez d'élargir la recherche.",source:"Source : ",updated:"Dernière mise à jour",snapshot:"Cette page est un instantané statique. Consultez le site officiel de la source pour les informations les plus récentes.",sourcesNote:"Les sources sont uniquement primaires : sites officiels des musées, bibliothèques, centres commerciaux, parcs et organismes publics. Aucun site agrégateur.",ageGroups:{"all":"Tous","0-1":"0–1 an","2-3":"2–3 ans","4-5":"4–5 ans","6-8":"6–8 ans","9-12":"9–12 ans","13+":"13 ans et plus"},genres:{storytime:"Heure du conte",arts:"Arts",workshop:"Atelier",holiday:"Fête",music:"Musique",nature:"Nature",sports:"Sport",other:"Autre"}}
+};
+const LANGS = [["ja","日本語"],["en","English"],["es","Español"],["zh","中文"],["fr","Français"]];
+const AGE_RANGES = {"0-1":[0,1],"2-3":[2,3],"4-5":[4,5],"6-8":[6,8],"9-12":[9,12],"13+":[13,99]};
+let lang = "ja";
+const $ = id => document.getElementById(id);
+function t(key){ return I18N[lang][key]; }
+function loc(obj){ return obj && (obj[lang] || obj.en || obj.ja) || ""; }
+function genreLabel(g){ return (I18N[lang].genres[g] || I18N[lang].genres.other); }
+function areaLabel(a){ return a; }
+function fmtDate(d){
+  try { return new Date(d + "T12:00:00").toLocaleDateString(lang === "zh" ? "zh-CN" : lang, {year:"numeric",month:"long",day:"numeric",weekday:"short"}); }
+  catch(e){ return d; }
+}
+function fillSelect(el, options){
+  el.innerHTML = "";
+  options.forEach(([v, label]) => {
+    const o = document.createElement("option"); o.value = v; o.textContent = label; el.appendChild(o);
+  });
+}
+function renderLangs(){
+  const box = $("langs"); box.innerHTML = "";
+  LANGS.forEach(([code, name]) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = name;
+    if (code === lang) b.classList.add("active");
+    b.onclick = () => { lang = code; document.documentElement.lang = code; renderAll(); };
+    box.appendChild(b);
+  });
+}
+function renderFilters(){
+  $("headline").textContent = t("headline");
+  $("subhead").textContent = t("subhead");
+  $("lRegion").textContent = t("region"); $("lAge").textContent = t("age");
+  $("lPrice").textContent = t("price"); $("lGenre").textContent = t("genre");
+  $("lDate").textContent = t("date"); $("lKeyword").textContent = t("keyword");
+  $("lSort").textContent = t("sort"); $("resetBtn").textContent = t("reset");
+  const region = $("fRegion").value || "all", age = $("fAge").value || "all",
+        price = $("fPrice").value || "all", genre = $("fGenre").value || "all",
+        sort = $("fSort").value || "date";
+  fillSelect($("fRegion"), [["all", t("all")], ["Queens","Queens"], ["Brooklyn","Brooklyn"], ["Nassau","Nassau"]]);
+  fillSelect($("fAge"), Object.keys(I18N[lang].ageGroups).map(k => [k, I18N[lang].ageGroups[k]]));
+  fillSelect($("fPrice"), [["all", t("all")], ["free", t("free")], ["paid", t("paid")], ["unknown", t("unknown")]]);
+  const genres = [...new Set(EVENTS.map(e => e.genre))].sort();
+  fillSelect($("fGenre"), [["all", t("all")], ...genres.map(g => [g, genreLabel(g)])]);
+  fillSelect($("fSort"), [["date", t("sortDate")], ["price", t("sortPrice")], ["title", t("sortTitle")]]);
+  $("fRegion").value = region; $("fAge").value = age; $("fPrice").value = price;
+  $("fGenre").value = genre; $("fSort").value = sort;
+  $("fKeyword").placeholder = t("keyword");
+  const d = new Date(LAST_REFRESH);
+  $("footer").innerHTML = "<p>" + t("updated") + ": " + d.toLocaleString(lang === "zh" ? "zh-CN" : lang) + "</p><p>" + t("snapshot") + "</p><p>" + t("sourcesNote") + "</p><p>Queens / Brooklyn / Nassau — " + "bklynlibrary.org · nycgovparks.org · bbg.org · nyc.gov" + "</p>";
+}
+function renderList(){
+  const region = $("fRegion").value, age = $("fAge").value, price = $("fPrice").value,
+        genre = $("fGenre").value, date = $("fDate").value,
+        kw = $("fKeyword").value.trim().toLowerCase(), sort = $("fSort").value;
+  let list = EVENTS.filter(e => {
+    if (region !== "all" && e.area !== region) return false;
+    if (price !== "all" && e.priceType !== price) return false;
+    if (genre !== "all" && e.genre !== genre) return false;
+    if (date && e.startDate !== date) return false;
+    if (age !== "all") {
+      const [lo, hi] = AGE_RANGES[age];
+      if (e.ageMin != null && e.ageMax != null && (e.ageMax < lo || e.ageMin > hi)) return false;
+    }
+    if (kw) {
+      const hay = [e.title, e.description, e.venue, e.neighborhood, e.area, e.genre]
+        .flatMap(o => o ? Object.values(o) : []).join(" ").toLowerCase();
+      if (!hay.includes(kw)) return false;
+    }
+    return true;
+  });
+  list.sort((a, b) => {
+    if (sort === "title") return loc(a.title).localeCompare(loc(b.title), lang);
+    if (sort === "price") {
+      const rank = e => e.priceType === "free" ? 0 : e.priceType === "paid" ? 1 : 2;
+      return rank(a) - rank(b) || (a.priceAmount ?? 9999) - (b.priceAmount ?? 9999) || (a.startDate + (a.startTime||"")).localeCompare(b.startDate + (b.startTime||""));
+    }
+    return (a.startDate + (a.startTime||"")).localeCompare(b.startDate + (b.startTime||""));
+  });
+  $("meta").textContent = t("results")(list.length, EVENTS.length);
+  const box = $("cards"); box.innerHTML = "";
+  $("emptyBox").hidden = list.length !== 0;
+  if (!list.length) { $("emptyBox").textContent = t("noResults"); return; }
+  list.forEach(e => {
+    const card = document.createElement("article"); card.className = "card";
+    const h = document.createElement("h2"); h.textContent = loc(e.title); card.appendChild(h);
+    const when = document.createElement("div"); when.className = "when";
+    when.textContent = fmtDate(e.startDate) + (e.startTime ? " · " + e.startTime : ""); card.appendChild(when);
+    const badges = document.createElement("div"); badges.className = "badges";
+    [[areaLabel(e.area), ""], [loc(e.ageLabel), ""], [loc(e.priceText), e.priceType === "free" ? "free" : e.priceType === "paid" ? "paid" : ""], [genreLabel(e.genre), ""]].forEach(([txt, cls]) => {
+      const s = document.createElement("span"); s.className = "badge" + (cls ? " " + cls : ""); s.textContent = txt; badges.appendChild(s);
+    });
+    card.appendChild(badges);
+    const desc = document.createElement("p"); desc.className = "desc"; desc.textContent = loc(e.description); card.appendChild(desc);
+    const venue = document.createElement("p"); venue.className = "venue";
+    venue.textContent = e.venue + (e.neighborhood ? " · " + e.neighborhood : "") + (e.address ? " · " + e.address : "");
+    card.appendChild(venue);
+    const src = document.createElement("p");
+    src.innerHTML = "";
+    const label = document.createTextNode(t("source"));
+    const a = document.createElement("a"); a.className = "src"; a.href = e.sourceUrl; a.target = "_blank"; a.rel = "noopener"; a.textContent = e.sourceName;
+    src.appendChild(label); src.appendChild(a); card.appendChild(src);
+    box.appendChild(card);
+  });
+}
+function renderAll(){ renderLangs(); renderFilters(); renderList(); }
+["fRegion","fAge","fPrice","fGenre","fDate","fSort"].forEach(id => $(id).addEventListener("change", renderList));
+$("fKeyword").addEventListener("input", renderList);
+$("resetBtn").addEventListener("click", () => {
+  $("fRegion").value = "all"; $("fAge").value = "all"; $("fPrice").value = "all";
+  $("fGenre").value = "all"; $("fDate").value = ""; $("fKeyword").value = ""; $("fSort").value = "date";
+  renderList();
+});
+renderAll();
+</script>
+</body>
+</html>
