@@ -21,7 +21,7 @@ Manhattan・Queens・Brooklyn・Bronx・Nassau の子ども向けイベントだ
 
 ## 注意：このリポジトリはスナップショットです
 
-`index.html` と `events.json` は、最終更新 2026-12-08T04:25:47Z 時点のイベント31件（Brooklyn 14、Manhattan 10、Queens 7、Bronx 0、Nassau 0）のスナップショットです。
+`index.html` と `events.json` は、最終更新 2026-12-17T04:50:44.873Z 時点のイベント91件（重複を除いても91件。Manhattan 38、Queens 19、Brooklyn 12、Bronx 6、Nassau 16）のスナップショットです。
 自動では更新されません。「最新情報に更新」ボタンはありません。更新は管理者が新しいスナップショットを push したときだけ反映されます。
 イベントの詳細や料金の変更は、必ず各イベントの出典（公式サイト）でご確認ください。
 
