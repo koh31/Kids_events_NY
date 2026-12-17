@@ -47,6 +47,7 @@ button.seg.active{background:#ff6b35;color:#fff}
 button.linklike{padding:10px 14px;border:1px solid #ddd;background:#fff;color:#444;border-radius:999px;font-size:14px;cursor:pointer}
 .meta{margin:14px 2px;color:#555;font-size:14px}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+[hidden]{display:none!important}
 .card{background:#fff;border:1px solid #eee;border-radius:16px;padding:18px;box-shadow:0 1px 5px rgba(0,0,0,.06)}
 .card h2{margin:0 0 6px;font-size:22px;line-height:1.35}
 .card .when{font-weight:800;color:#c2410c;font-size:16px}
@@ -109,8 +110,8 @@ footer a{color:#c2410c}
     <button type="button" class="linklike" id="resetBtn"></button>
   </div>
   <p class="meta" id="meta"></p>
-  <section class="cards" id="cards"></section>
   <div id="mapWrap" hidden><div id="map"></div></div>
+  <section class="cards" id="cards"></section>
   <div class="empty" id="emptyBox" hidden></div>
 </main>
 <footer id="footer"></footer>
@@ -261,7 +262,7 @@ function renderList(){
   $("meta").textContent = t("results")(list.length, EVENTS.length) + " · " + t("total")(TOTAL_COUNT, UNIQUE_COUNT);
   const box = $("cards"); box.innerHTML = "";
   $("emptyBox").hidden = list.length !== 0;
-  $("cards").hidden = viewMode !== "list";
+  $("cards").hidden = false;
   $("mapWrap").hidden = viewMode !== "map";
   if (!list.length) { $("emptyBox").textContent = t("noResults"); if (viewMode === "map") renderMap(list); return; }
   list.forEach(e => {
@@ -300,7 +301,7 @@ function renderAll(){ renderLangSelect(); renderStatic(); renderList(); }
 $("langSelect").addEventListener("change", e => { lang = e.target.value; document.documentElement.lang = lang; renderAll(); });
 $("clearRegions").addEventListener("click", () => { selectedRegions.clear(); renderStatic(); renderList(); });
 $("btnList").addEventListener("click", () => { viewMode = "list"; $("btnList").classList.add("active"); $("btnMap").classList.remove("active"); renderList(); updateBackTop(); });
-$("btnMap").addEventListener("click", () => { viewMode = "map"; $("btnMap").classList.add("active"); $("btnList").classList.remove("active"); renderList(); updateBackTop(); });
+$("btnMap").addEventListener("click", () => { viewMode = "map"; $("btnMap").classList.add("active"); $("btnList").classList.remove("active"); renderList(); updateBackTop(); $("mapWrap").scrollIntoView({behavior:"smooth", block:"start"}); setTimeout(() => { if (map) map.invalidateSize(); }, 350); });
 $("btnNear").addEventListener("click", () => {
   if (!navigator.geolocation) return;
   navigator.geolocation.getCurrentPosition(p => { userLoc = [p.coords.latitude, p.coords.longitude]; renderList(); }, () => {});
