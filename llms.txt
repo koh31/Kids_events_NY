@@ -1,0 +1,28 @@
+# New York Kids Activity Planner
+
+> Japanese-first guide to kids events and weekend family activities in New York:
+> Manhattan, Queens, Brooklyn, the Bronx and Nassau. Events are collected from
+> primary official sources only (museums, libraries, parks, commercial
+> facilities, government agencies) — no aggregator sites. Available in
+> Japanese, English, Spanish, Simplified Chinese, French and Korean.
+
+Canonical site: https://koh31.github.io/Kids_events_NY/
+Last updated: 2026-12-18T12:10:39.277Z
+Current snapshot: 69 events (Manhattan 23, Queens 18, Brooklyn 8, Bronx 5, Nassau 15).
+
+## About
+
+- ニューヨーク（Manhattan・Queens・Brooklyn・Bronx・Nassau）の子ども向けイベント・
+  週末お出かけ情報を、年齢・無料／有料・ジャンル・地域で探せるサイトです。
+- 情報源は美術館・図書館・公園・商業施設・政府機関などの公式一次情報のみで、
+  まとめサイトは含みません。各イベントに出典（公式サイト）へのリンクがあります。
+- Filter by region (multi-select), age group, free/paid, genre and date
+  (including weekend-only and specific dates); list and map views.
+- This GitHub Pages copy is a static snapshot, refreshed when the owner
+  pushes a new one. Always confirm details, prices and sign-up rules on the
+  official source page linked from each event.
+
+## Key pages
+
+- [New York Kids Activity Planner](https://koh31.github.io/Kids_events_NY/): full event list with filters and map
+- [Sitemap](https://koh31.github.io/Kids_events_NY/sitemap.xml)

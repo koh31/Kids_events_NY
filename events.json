@@ -1,1944 +1,6 @@
 {
  "events": [
   {
-   "address": "2065 Flatbush Ave. at Ave. P, Brooklyn, NY 11234",
-   "ageLabel": {
-    "en": "Ages 0–5",
-    "es": "Edades 0–5",
-    "fr": "0–5 ans",
-    "ja": "0〜5歳",
-    "ko": "0~5세",
-    "zh": "0–5岁"
-   },
-   "ageMax": 5,
-   "ageMin": 0,
-   "area": "Brooklyn",
-   "description": {
-    "en": "Please join us for a kids story time!",
-    "es": "¡Acompáñanos en una hora de cuentos para niños!",
-    "fr": "Rejoignez-nous pour une heure du conte pour enfants !",
-    "ja": "子ども向けのお話の時間にぜひご参加ください！",
-    "ko": "어린이 이야기 시간에 함께해 주세요!",
-    "zh": "请来参加我们的儿童故事时间！"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 60,
-   "lat": 40.67245,
-   "lng": -73.96829,
-   "neighborhood": "Flatlands",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price unknown",
-    "es": "Precio desconocido",
-    "fr": "Prix inconnu",
-    "ja": "料金不明",
-    "ko": "가격 미상",
-    "zh": "价格未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.bklynlibrary.org",
-   "sourceUrl": "https://www.bklynlibrary.org/calendar/storytime-flatlands-library-20261216-1100am",
-   "startDate": "2026-12-16",
-   "startTime": "11:00 AM",
-   "title": {
-    "en": "Storytime",
-    "es": "Hora de cuentos",
-    "fr": "Heure du conte",
-    "ja": "ストーリータイム",
-    "ko": "이야기 시간",
-    "zh": "故事时间"
-   },
-   "venue": "Flatlands Library"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 0–5",
-    "es": "De 0 a 5 años",
-    "fr": "De 0 à 5 ans",
-    "ja": "0〜5歳",
-    "ko": "0~5세",
-    "zh": "0–5岁"
-   },
-   "ageMax": 5,
-   "ageMin": 0,
-   "area": "Manhattan",
-   "description": {
-    "en": "Join a bedtime-themed storytime with stories and crafts, and get those wiggles out. Come in comfortable pajamas or bring a stuffed animal friend to join the Pajama Party spirit.",
-    "es": "Participa en una hora de cuentos con temática de la hora de dormir, con cuentos y manualidades, y libera energía moviéndote. Ven con tu pijama más cómodo o trae un peluche amigo para entrar en el espíritu de la fiesta de pijamas.",
-    "fr": "Participez à une heure du conte sur le thème du coucher, avec des histoires et des bricolages, et dépensez-vous. Venez dans votre pyjama le plus confortable ou apportez une peluche pour entrer dans l’esprit de la fête en pyjama.",
-    "ja": "就寝をテーマにしたストーリータイムで、お話と工作を楽しみ、体を動かしましょう。パジャマパーティーの気分を楽しむため、着心地のよいパジャマを着てくるか、ぬいぐるみの友だちを連れてきてください。",
-    "ko": "잠자리 테마의 스토리타임에 참여해 이야기를 듣고 만들기를 하며 몸을 움직여 에너지를 발산하세요. 파자마 파티 분위기를 즐기려면 가장 편한 파자마를 입고 오거나 봉제 인형 친구를 데려오세요.",
-    "zh": "参加以睡前为主题的故事时间，听故事、做手工，并活动身体释放精力。穿上最舒适的睡衣，或带一个毛绒玩具朋友来，感受睡衣派对的氛围。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 85,
-   "lat": 40.75325,
-   "lng": -73.98075,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price not stated",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金は記載されていません",
-    "ko": "가격이 명시되지 않음",
-    "zh": "未注明价格"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.nypl.org",
-   "sourceUrl": "https://www.nypl.org/events/programs/2026/12/16/pajama-storytime",
-   "startDate": "2026-12-16",
-   "startTime": "4:00 PM",
-   "title": {
-    "en": "Pajama Storytime",
-    "es": "Hora de cuentos en pijama",
-    "fr": "Heure du conte en pyjama",
-    "ja": "パジャマ・ストーリータイム",
-    "ko": "파자마 스토리타임",
-    "zh": "睡衣故事时间"
-   },
-   "venue": "The New York Public Library"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "For kids",
-    "es": "Para niños",
-    "fr": "Pour les enfants",
-    "ja": "子ども向け",
-    "ko": "어린이 대상",
-    "zh": "适合儿童"
-   },
-   "ageMax": null,
-   "ageMin": null,
-   "area": "Manhattan",
-   "description": {
-    "en": "Family Story Time is a workshop for kids at MoMA's Education Center, Mezzanine, from 10:30 to 11:00 a.m. on Wednesday, December 16, 2026.",
-    "es": "Hora de cuentos en familia es un taller para niños en el Education Center, Mezzanine, de MoMA, de 10:30 a 11:00 a. m. el miércoles 16 de diciembre de 2026.",
-    "fr": "L'heure du conte en famille est un atelier pour enfants au Education Center, Mezzanine, du MoMA, de 10 h 30 à 11 h le mercredi 16 décembre 2026.",
-    "ja": "家族向けおはなし会は、2026年12月16日（水）午前10時30分から11時まで、MoMAのエデュケーションセンター・メザニンで開催される子ども向けワークショップです。",
-    "ko": "가족 스토리 타임은 2026년 12월 16일 수요일 오전 10시 30분부터 11시까지 MoMA 교육센터 메자닌에서 열리는 어린이 대상 워크숍입니다.",
-    "zh": "家庭故事时间是为儿童举办的工作坊，2026年12月16日星期三上午10:30至11:00在MoMA教育中心夹层举行。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 123,
-   "lat": 40.76108,
-   "lng": -73.97715,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price unknown",
-    "es": "Precio desconocido",
-    "fr": "Prix inconnu",
-    "ja": "料金不明",
-    "ko": "가격 정보 없음",
-    "zh": "价格未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.moma.org",
-   "sourceUrl": "https://www.moma.org/calendar/",
-   "startDate": "2026-12-16",
-   "startTime": "10:30 AM",
-   "title": {
-    "en": "Family Story Time",
-    "es": "Hora de cuentos en familia",
-    "fr": "Heure du conte en famille",
-    "ja": "家族向けおはなし会",
-    "ko": "가족 스토리 타임",
-    "zh": "家庭故事时间"
-   },
-   "venue": "MoMA"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 18 months–3 years",
-    "es": "De 18 meses a 3 años",
-    "fr": "De 18 mois à 3 ans",
-    "ja": "生後18か月〜3歳",
-    "ko": "생후 18개월~3세",
-    "zh": "18个月至3岁"
-   },
-   "ageMax": 3,
-   "ageMin": 2,
-   "area": "Brooklyn",
-   "description": {
-    "en": "Hear stories, sing songs, and get those wiggles out while helping your toddler build early learning skills on the Dyker Library Children's Floor. Suggested for toddlers aged 18 months to 3 years and their caregivers.",
-    "es": "Escuchen cuentos, canten canciones y muévanse mientras ayudan a su niño pequeño a desarrollar habilidades de aprendizaje temprano en el piso infantil de Dyker Library. Recomendado para niños de 18 meses a 3 años y sus cuidadores.",
-    "fr": "Écoutez des histoires, chantez des chansons et bougez tout en aidant votre tout-petit à développer ses compétences d'apprentissage précoce à l'étage des enfants de Dyker Library. Recommandé pour les enfants de 18 mois à 3 ans et leurs accompagnants.",
-    "ja": "Dyker Libraryの子どもフロアで、お話を聞き、歌を歌い、体を動かしながら幼児の初期学習スキルを育みます。生後18か月から3歳までの幼児とその保護者が対象です。",
-    "ko": "Dyker Library 어린이 층에서 이야기를 듣고 노래를 부르며 몸을 움직이면서 유아의 초기 학습 능력을 길러 주세요. 생후 18개월부터 3세까지의 유아와 보호자에게 권장됩니다.",
-    "zh": "在 Dyker Library 儿童楼层听故事、唱歌并活动身体，帮助幼儿培养早期学习技能。适合18个月至3岁的幼儿及其照护者。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 165,
-   "lat": 40.67245,
-   "lng": -73.96829,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price unknown",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金不明",
-    "ko": "가격 미표시",
-    "zh": "价格未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.bklynlibrary.org",
-   "sourceUrl": "https://www.bklynlibrary.org/calendar/toddler-time-dyker-library-20261216-1030am",
-   "startDate": "2026-12-16",
-   "startTime": "10:30 AM",
-   "title": {
-    "en": "Toddler Time at Dyker Library",
-    "es": "Hora de los niños pequeños en Dyker Library",
-    "fr": "Heure des tout-petits à Dyker Library",
-    "ja": "幼児タイム（Dyker Library）",
-    "ko": "유아 시간 (Dyker Library)",
-    "zh": "幼儿时间（Dyker Library）"
-   },
-   "venue": "Brooklyn Public Library - Dyker Library"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 18 months–3 years",
-    "es": "De 18 meses a 3 años",
-    "fr": "De 18 mois à 3 ans",
-    "ja": "生後18か月〜3歳",
-    "ko": "생후 18개월~3세",
-    "zh": "18个月至3岁"
-   },
-   "ageMax": 3,
-   "ageMin": 2,
-   "area": "Brooklyn",
-   "description": {
-    "en": "Join us for stories, songs, and rhymes for walking children 18 months to 3 years and their caregivers at Carroll Gardens Library. Advance registration is required.",
-    "es": "Disfruten de cuentos, canciones y rimas para niños que ya caminan, de 18 meses a 3 años, y sus cuidadores en Carroll Gardens Library. Se requiere inscripción previa.",
-    "fr": "Rejoignez-nous pour des histoires, des chansons et des comptines pour les enfants qui marchent, âgés de 18 mois à 3 ans, et leurs accompagnants à Carroll Gardens Library. L'inscription à l'avance est requise.",
-    "ja": "Carroll Gardens Libraryで、歩ける生後18か月から3歳までの子どもと保護者のためにお話、歌、韻文を楽しみます。事前登録が必要です。",
-    "ko": "Carroll Gardens Library에서 걸을 수 있는 생후 18개월부터 3세까지의 어린이와 보호자를 위한 이야기, 노래, 운율을 즐기세요. 사전 등록이 필요합니다.",
-    "zh": "在 Carroll Gardens Library 为已会走路的18个月至3岁儿童及其照护者带来故事、歌曲和儿歌。需要提前报名。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 166,
-   "lat": 40.67245,
-   "lng": -73.96829,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price unknown",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金不明",
-    "ko": "가격 미표시",
-    "zh": "价格未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.bklynlibrary.org",
-   "sourceUrl": "https://www.bklynlibrary.org/calendar/toddler-time-carroll-gardens-library-20261216-1030am",
-   "startDate": "2026-12-16",
-   "startTime": "10:30 AM",
-   "title": {
-    "en": "Toddler Time at Carroll Gardens Library",
-    "es": "Hora de los niños pequeños en Carroll Gardens Library",
-    "fr": "Heure des tout-petits à Carroll Gardens Library",
-    "ja": "幼児タイム（Carroll Gardens Library）",
-    "ko": "유아 시간 (Carroll Gardens Library)",
-    "zh": "幼儿时间（Carroll Gardens Library）"
-   },
-   "venue": "Brooklyn Public Library - Carroll Gardens Library"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 0–6",
-    "es": "De 0 a 6 años",
-    "fr": "De 0 à 6 ans",
-    "ja": "0〜6歳",
-    "ko": "0~6세",
-    "zh": "0–6岁"
-   },
-   "ageMax": 6,
-   "ageMin": 0,
-   "area": "Manhattan",
-   "description": {
-    "en": "A program in the Makerspace at Children's Museum of Manhattan. The museum's hands-on programs for children ages 0–6 encourage creativity, learning, and play through art, music, science, and storytelling.",
-    "es": "Un programa en el Makerspace del Children's Museum of Manhattan. Los programas prácticos del museo para niños de 0 a 6 años fomentan la creatividad, el aprendizaje y el juego a través del arte, la música, la ciencia y la narración.",
-    "fr": "Un programme au Makerspace du Children's Museum of Manhattan. Les programmes pratiques du musée pour les enfants de 0 à 6 ans encouragent la créativité, l'apprentissage et le jeu par l'art, la musique, la science et les histoires.",
-    "ja": "Children's Museum of ManhattanのMakerspaceで行われるプログラムです。同館の0〜6歳向け体験型プログラムは、美術、音楽、科学、物語を通して創造性、学び、遊びを育みます。",
-    "ko": "Children's Museum of Manhattan의 Makerspace에서 열리는 프로그램입니다. 이 박물관의 0~6세 어린이 대상 체험 프로그램은 미술, 음악, 과학, 이야기 활동을 통해 창의력, 배움, 놀이를 장려합니다.",
-    "zh": "在曼哈顿儿童博物馆（Children's Museum of Manhattan）Makerspace 举行的活动。该博物馆面向 0–6 岁儿童的动手项目通过艺术、音乐、科学和讲故事鼓励创造力、学习和游戏。"
-   },
-   "endDate": null,
-   "genre": "arts",
-   "id": 178,
-   "lat": 40.78595,
-   "lng": -73.97721,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Unknown",
-    "es": "Desconocido",
-    "fr": "Inconnu",
-    "ja": "不明",
-    "ko": "알 수 없음",
-    "zh": "未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "cmom.org",
-   "sourceUrl": "https://cmom.org/events/list/?tribe-bar-date=2026-12-16",
-   "startDate": "2026-12-16",
-   "startTime": "10:30 AM",
-   "title": {
-    "en": "Snowy Window Card Collage",
-    "es": "Collage de tarjeta de ventana nevada",
-    "fr": "Collage de carte à fenêtre enneigée",
-    "ja": "雪の窓カード・コラージュ",
-    "ko": "눈 내리는 창문 카드 콜라주",
-    "zh": "雪窗卡片拼贴"
-   },
-   "venue": "Children's Museum of Manhattan"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Babies",
-    "es": "Bebés",
-    "fr": "Bébés",
-    "ja": "赤ちゃん",
-    "ko": "아기",
-    "zh": "婴儿"
-   },
-   "ageMax": null,
-   "ageMin": null,
-   "area": "Manhattan",
-   "description": {
-    "en": "A baby art program at Battery Park City Library.",
-    "es": "Un programa de arte para bebés en la Battery Park City Library.",
-    "fr": "Un programme d'art pour bébés à la Battery Park City Library.",
-    "ja": "Battery Park City Libraryで開催される赤ちゃん向けのアートプログラムです。",
-    "ko": "Battery Park City Library에서 열리는 아기를 위한 미술 프로그램입니다.",
-    "zh": "在 Battery Park City Library 举办的婴儿艺术活动。"
-   },
-   "endDate": null,
-   "genre": "arts",
-   "id": 207,
-   "lat": null,
-   "lng": null,
-   "neighborhood": "Battery Park City",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price not stated",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金未記載",
-    "ko": "가격 미표기",
-    "zh": "未注明价格"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.nypl.org",
-   "sourceUrl": "https://www.nypl.org/locations/battery-park-city",
-   "startDate": "2026-12-16",
-   "startTime": "11:00 AM",
-   "title": {
-    "en": "Baby Art!",
-    "es": "¡Arte para bebés!",
-    "fr": "Art pour bébés !",
-    "ja": "ベビーアート！",
-    "ko": "베이비 아ート!",
-    "zh": "宝宝艺术！"
-   },
-   "venue": "Battery Park City Library"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 0–6",
-    "es": "De 0 a 6 años",
-    "fr": "De 0 à 6 ans",
-    "ja": "0〜6歳",
-    "ko": "0~6세",
-    "zh": "0–6岁"
-   },
-   "ageMax": 6,
-   "ageMin": 0,
-   "area": "Manhattan",
-   "description": {
-    "en": "Join as Children's Museum of Manhattan transforms into a sprawling winter city entirely created by you. It takes place in Inside Art and the museum's programs are designed for children ages 0–6.",
-    "es": "Participa mientras el Children's Museum of Manhattan se transforma en una extensa ciudad de invierno creada enteramente por ti. Se realiza en Inside Art y los programas del museo están diseñados para niños de 0 a 6 años.",
-    "fr": "Participez pendant que le Children's Museum of Manhattan se transforme en une vaste ville hivernale entièrement créée par vous. L'activité a lieu à Inside Art et les programmes du musée sont conçus pour les enfants de 0 à 6 ans.",
-    "ja": "Children's Museum of Manhattanが、参加者自身が作る広大な冬の街へと変身します。Inside Artで開催され、同館のプログラムは0〜6歳の子ども向けに設計されています。",
-    "ko": "Children's Museum of Manhattan이 여러분이 직접 만드는 광활한 겨울 도시로 변신하는 활동에 참여하세요. Inside Art에서 열리며, 이 박물관의 프로그램은 0~6세 어린이를 위해 설계되었습니다.",
-    "zh": "一起参与，看曼哈顿儿童博物馆（Children's Museum of Manhattan）变成一座完全由你创造的广阔冬季城市。活动在 Inside Art 举行，该博物馆的项目专为 0–6 岁儿童设计。"
-   },
-   "endDate": null,
-   "genre": "arts",
-   "id": 213,
-   "lat": 40.78595,
-   "lng": -73.97721,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Unknown",
-    "es": "Desconocido",
-    "fr": "Inconnu",
-    "ja": "不明",
-    "ko": "알 수 없음",
-    "zh": "未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "cmom.org",
-   "sourceUrl": "https://cmom.org/events/list/?tribe-bar-date=2026-12-16",
-   "startDate": "2026-12-16",
-   "startTime": "2:00 PM",
-   "title": {
-    "en": "Winter Metropolis",
-    "es": "Metrópolis de invierno",
-    "fr": "Métropole hivernale",
-    "ja": "冬の大都市",
-    "ko": "겨울 대도시",
-    "zh": "冬季大都市"
-   },
-   "venue": "Children's Museum of Manhattan"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 0–6",
-    "es": "De 0 a 6 años",
-    "fr": "De 0 à 6 ans",
-    "ja": "0〜6歳",
-    "ko": "0~6세",
-    "zh": "0–6岁"
-   },
-   "ageMax": 6,
-   "ageMin": 0,
-   "area": "Manhattan",
-   "description": {
-    "en": "Test your weaving skills by threading tassels through each end of a paper scarf at Children's Museum of Manhattan. The museum's programs are designed for children ages 0–6.",
-    "es": "Pon a prueba tus habilidades de tejido pasando borlas por cada extremo de una bufanda de papel en el Children's Museum of Manhattan. Los programas del museo están diseñados para niños de 0 a 6 años.",
-    "fr": "Testez vos compétences en tissage en enfilant des pompons à chaque extrémité d'une écharpe en papier au Children's Museum of Manhattan. Les programmes du musée sont conçus pour les enfants de 0 à 6 ans.",
-    "ja": "Children's Museum of Manhattanで、紙のスカーフの両端にタッセルを通して織る力を試してみましょう。同館のプログラムは0〜6歳の子ども向けに設計されています。",
-    "ko": "Children's Museum of Manhattan에서 종이 스카프 양쪽 끝에 술을 꿰어 짜기 실력을 시험해 보세요. 이 박물관의 프로그램은 0~6세 어린이를 위해 설계되었습니다.",
-    "zh": "在曼哈顿儿童博物馆（Children's Museum of Manhattan），将流苏穿过纸围巾的两端，测试你的编织技巧。该博物馆的项目专为 0–6 岁儿童设计。"
-   },
-   "endDate": null,
-   "genre": "arts",
-   "id": 214,
-   "lat": 40.78595,
-   "lng": -73.97721,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Unknown",
-    "es": "Desconocido",
-    "fr": "Inconnu",
-    "ja": "不明",
-    "ko": "알 수 없음",
-    "zh": "未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "cmom.org",
-   "sourceUrl": "https://cmom.org/events/list/?tribe-bar-date=2026-12-16",
-   "startDate": "2026-12-16",
-   "startTime": "2:45 PM",
-   "title": {
-    "en": "My Paper Scarf",
-    "es": "Mi bufanda de papel",
-    "fr": "Mon écharpe en papier",
-    "ja": "私の紙のスカーフ",
-    "ko": "나의 종이 스카프",
-    "zh": "我的纸围巾"
-   },
-   "venue": "Children's Museum of Manhattan"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Babies not yet walking",
-    "es": "Bebés que aún no caminan",
-    "fr": "Bébés qui ne marchent pas encore",
-    "ja": "まだ歩いていない赤ちゃん",
-    "ko": "아직 걷지 못하는 아기",
-    "zh": "尚未学会走路的宝宝"
-   },
-   "ageMax": 1,
-   "ageMin": 0,
-   "area": "Brooklyn",
-   "description": {
-    "en": "A storytime program for babies who are not yet walking, with songs, rhymes, and books together. Tickets are required and are distributed at the front desk on a first-come, first-served basis starting at 10:00 AM.",
-    "es": "Un programa de cuentos para bebés que aún no caminan, con canciones, rimas y libros juntos. Se requieren boletos, que se distribuyen en la recepción por orden de llegada a partir de las 10:00 a. m.",
-    "fr": "Un programme d'heure du conte pour les bébés qui ne marchent pas encore, avec des chansons, des comptines et des livres ensemble. Des billets sont requis et distribués à l'accueil selon le principe du premier arrivé, premier servi à partir de 10 h.",
-    "ja": "まだ歩いていない赤ちゃん向けのストーリータイムで、一緒に歌を歌い、韻を学び、本を読みます。チケットが必要で、午前10時から受付で先着順に配布されます。",
-    "ko": "아직 걷지 못하는 아기를 위한 스토리타임 프로그램으로, 함께 노래를 부르고 라임을 배우며 책을 읽습니다. 티켓이 필요하며 오전 10시부터 안내 데스크에서 선착순으로 배부됩니다.",
-    "zh": "这是为尚未学会走路的宝宝举办的故事会，大家一起唱歌、学习儿歌和阅读图书。需要门票，门票从上午10点起在前台按先到先得原则发放。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 236,
-   "lat": 40.67245,
-   "lng": -73.96829,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price not listed",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金未掲載",
-    "ko": "가격 미표시",
-    "zh": "价格未列出"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.bklynlibrary.org",
-   "sourceUrl": "https://www.bklynlibrary.org/calendar/babies-and-books-brower-park-library-20261216-1115am",
-   "startDate": "2026-12-16",
-   "startTime": "11:15 AM",
-   "title": {
-    "en": "Babies and Books",
-    "es": "Bebés y libros",
-    "fr": "Bébés et livres",
-    "ja": "赤ちゃんと本",
-    "ko": "아기와 책",
-    "zh": "宝宝与图书"
-   },
-   "venue": "Brooklyn Public Library - Brower Park Library"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Babies and toddlers",
-    "es": "Bebés y niños pequeños",
-    "fr": "Bébés et tout-petits",
-    "ja": "赤ちゃんと幼児",
-    "ko": "아기와 유아",
-    "zh": "婴儿和幼儿"
-   },
-   "ageMax": null,
-   "ageMin": null,
-   "area": "Manhattan",
-   "description": {
-    "en": "An open play session for babies and toddlers at the Children's Center of the Stavros Niarchos Foundation Library (SNFL).",
-    "es": "Una sesión de juego libre para bebés y niños pequeños en el Centro Infantil de la Biblioteca de la Fundación Stavros Niarchos (SNFL).",
-    "fr": "Une séance de jeu libre pour bébés et tout-petits au Centre pour enfants de la bibliothèque de la Fondation Stavros Niarchos (SNFL).",
-    "ja": "スタヴロス・ニアルコス財団図書館（SNFL）の子どもセンターで開催される、赤ちゃんと幼児向けの自由遊びの時間です。",
-    "ko": "스타브로스 니아르코스 재단 도서관(SNFL) 어린이 센터에서 열리는 아기와 유아를 위한 자유 놀이 시간입니다.",
-    "zh": "在斯塔夫罗斯·尼亚尔霍斯基金会图书馆（SNFL）儿童中心举办的婴儿和幼儿自由玩耍活动。"
-   },
-   "endDate": null,
-   "genre": "other",
-   "id": 242,
-   "lat": 40.75325,
-   "lng": -73.98075,
-   "neighborhood": "Midtown Manhattan",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Unknown",
-    "es": "Desconocido",
-    "fr": "Inconnu",
-    "ja": "不明",
-    "ko": "알 수 없음",
-    "zh": "未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.nypl.org",
-   "sourceUrl": "https://www.nypl.org/locations/snfl/childrens",
-   "startDate": "2026-12-16",
-   "startTime": "10:00 AM",
-   "title": {
-    "en": "Open Play: Baby & Toddler Play Date",
-    "es": "Juego libre: Encuentro de juego para bebés y niños pequeños",
-    "fr": "Jeu libre : Rendez-vous de jeu pour bébés et tout-petits",
-    "ja": "自由遊び：赤ちゃんと幼児の遊びの時間",
-    "ko": "자유 놀이: 아기와 유아 놀이 모임",
-    "zh": "自由玩耍：婴儿和幼儿玩耍日"
-   },
-   "venue": "Children's Center, Stavros Niarchos Foundation Library (SNFL), The New York Public Library"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 0–12",
-    "es": "De 0 a 12 años",
-    "fr": "De 0 à 12 ans",
-    "ja": "0〜12歳",
-    "ko": "0~12세",
-    "zh": "0–12岁"
-   },
-   "ageMax": 12,
-   "ageMin": 0,
-   "area": "Manhattan",
-   "description": {
-    "en": "Join us for songs, rhymes, and favorite read-aloud books in a storytime that is fun for young children ages 0–12. No registration is required, and children must be accompanied by a parent or caregiver.",
-    "es": "Únase a canciones, rimas y libros favoritos leídos en voz alta en una hora de cuentos divertida para niños de 0 a 12 años. No se requiere inscripción y los niños deben estar acompañados por un padre o cuidador.",
-    "fr": "Participez à des chansons, des comptines et des lectures de livres préférés lors d'une heure du conte amusante pour les enfants de 0 à 12 ans. Aucune inscription n'est requise et les enfants doivent être accompagnés d'un parent ou d'un accompagnant.",
-    "ja": "歌や韻律、お気に入りの読み聞かせ絵本を楽しめる、0〜12歳の子ども向けのおはなし会です。事前登録は不要で、保護者または付き添いの大人の同伴が必要です。",
-    "ko": "노래와 운율, 좋아하는 그림책 읽어주기를 즐기는 0~12세 아이들을 위한 재미있는 스토리타임입니다. 사전 등록은 필요하지 않으며, 아이는 부모나 보호자와 함께 참석해야 합니다.",
-    "zh": "参加歌曲、韵律和最受欢迎的朗读图书，这是一个适合0–12岁儿童的故事时间。无需报名，儿童须由家长或照护者陪同。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 243,
-   "lat": 40.75325,
-   "lng": -73.98075,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Unknown",
-    "es": "Desconocido",
-    "fr": "Inconnu",
-    "ja": "不明",
-    "ko": "알 수 없음",
-    "zh": "未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.nypl.org",
-   "sourceUrl": "https://www.nypl.org/events/programs/2026/12/02/family-storytime-0?ref=nyckidsweek",
-   "startDate": "2026-12-16",
-   "startTime": "4:00 PM",
-   "title": {
-    "en": "Family Storytime",
-    "es": "Hora de cuentos en familia",
-    "fr": "Heure du conte en famille",
-    "ja": "家族向けおはなし会",
-    "ko": "가족 스토리타임",
-    "zh": "家庭故事时间"
-   },
-   "venue": "The New York Public Library"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Tweens",
-    "es": "Preadolescentes",
-    "fr": "Préadolescents",
-    "ja": "トゥイーン",
-    "ko": "트윈",
-    "zh": "少年"
-   },
-   "ageMax": null,
-   "ageMin": null,
-   "area": "Manhattan",
-   "description": {
-    "en": "A Tween Titans session for tweens at the Children's Center of the Stavros Niarchos Foundation Library (SNFL).",
-    "es": "Una sesión de Tween Titans para preadolescentes en el Centro Infantil de la Biblioteca de la Fundación Stavros Niarchos (SNFL).",
-    "fr": "Une séance Tween Titans pour préadolescents au Centre pour enfants de la bibliothèque de la Fondation Stavros Niarchos (SNFL).",
-    "ja": "スタヴロス・ニアルコス財団図書館（SNFL）の子どもセンターで開催される、トゥイーン向けの「トゥイーン・タイタンズ」です。",
-    "ko": "스타브로스 니아르코스 재단 도서관(SNFL) 어린이 센터에서 열리는 트윈을 위한 트윈 타이탄즈 행사입니다.",
-    "zh": "在斯塔夫罗斯·尼亚尔霍斯基金会图书馆（SNFL）儿童中心举办的面向少年的 Tween Titans 活动。"
-   },
-   "endDate": null,
-   "genre": "other",
-   "id": 244,
-   "lat": 40.75325,
-   "lng": -73.98075,
-   "neighborhood": "Midtown Manhattan",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Unknown",
-    "es": "Desconocido",
-    "fr": "Inconnu",
-    "ja": "不明",
-    "ko": "알 수 없음",
-    "zh": "未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.nypl.org",
-   "sourceUrl": "https://www.nypl.org/locations/snfl/childrens",
-   "startDate": "2026-12-16",
-   "startTime": "4:00 PM",
-   "title": {
-    "en": "Tween Titans",
-    "es": "Tween Titans",
-    "fr": "Tween Titans",
-    "ja": "トゥイーン・タイタンズ",
-    "ko": "트윈 타이탄즈",
-    "zh": "Tween Titans"
-   },
-   "venue": "Children's Center, Stavros Niarchos Foundation Library (SNFL), The New York Public Library"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 0–5",
-    "es": "De 0 a 5 años",
-    "fr": "0 à 5 ans",
-    "ja": "0〜5歳",
-    "ko": "0~5세",
-    "zh": "0–5岁"
-   },
-   "ageMax": 5,
-   "ageMin": 0,
-   "area": "Queens",
-   "description": {
-    "en": "Join us Wednesday mornings as we read, sing, dance and play our way to early literacy skills at Briarwood. The program is for kids ages 0–5.",
-    "es": "Únase a nosotros los miércoles por la mañana para leer, cantar, bailar y jugar mientras desarrollamos habilidades tempranas de lectura en Briarwood. El programa es para niños de 0 a 5 años.",
-    "fr": "Rejoignez-nous le mercredi matin pour lire, chanter, danser et jouer afin de développer les compétences précoces en littératie à Briarwood. Le programme s'adresse aux enfants de 0 à 5 ans.",
-    "ja": "水曜日の朝、Briarwoodで読み、歌い、踊り、遊びながら早期リテラシーの力を育みます。0〜5歳の子どもが対象です。",
-    "ko": "수요일 오전 Briarwood에서 읽고, 노래하고, 춤추고, 놀며 초기 문해력을 키우세요. 0~5세 어린이를 위한 프로그램입니다.",
-    "zh": "周三上午在 Briarwood 与我们一起阅读、唱歌、跳舞和玩耍，培养早期读写能力。该活动面向0–5岁儿童。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 274,
-   "lat": 40.7078,
-   "lng": -73.79455,
-   "neighborhood": "Briarwood",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price unknown",
-    "es": "Precio desconocido",
-    "fr": "Prix inconnu",
-    "ja": "料金不明",
-    "ko": "가격 알 수 없음",
-    "zh": "价格未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.queenslibrary.org",
-   "sourceUrl": "https://www.queenslibrary.org/calendar?searchField=%2A&category=calendar&fromlink=calendar&searchFilter=+sm_pSsnDate%3A%5B+04%2F07%2F25%2A+TO+04%2F07%2F25%2A+%5D",
-   "startDate": "2026-12-16",
-   "startTime": "10:00 AM",
-   "title": {
-    "en": "Family Storytime",
-    "es": "Hora de cuentos familiar",
-    "fr": "Heure du conte en famille",
-    "ja": "家族向けおはなし会",
-    "ko": "가족 동화 시간",
-    "zh": "家庭故事时间"
-   },
-   "venue": "Queens Public Library - Briarwood"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 0–5",
-    "es": "De 0 a 5 años",
-    "fr": "0 à 5 ans",
-    "ja": "0〜5歳",
-    "ko": "0~5세",
-    "zh": "0–5岁"
-   },
-   "ageMax": 5,
-   "ageMin": 0,
-   "area": "Queens",
-   "description": {
-    "en": "A toddler storytime for kids ages 0–5 at Woodside.",
-    "es": "Una hora de cuentos para niños pequeños de 0 a 5 años en Woodside.",
-    "fr": "Une heure du conte pour les enfants de 0 à 5 ans à Woodside.",
-    "ja": "Woodsideで開催される、0〜5歳の子ども向けの幼児おはなし会です。",
-    "ko": "Woodside에서 열리는 0~5세 어린이를 위한 유아 동화 시간입니다.",
-    "zh": "在 Woodside 举办的面向0–5岁儿童的幼儿故事时间。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 275,
-   "lat": 40.7078,
-   "lng": -73.79455,
-   "neighborhood": "Woodside",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price unknown",
-    "es": "Precio desconocido",
-    "fr": "Prix inconnu",
-    "ja": "料金不明",
-    "ko": "가격 알 수 없음",
-    "zh": "价格未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.queenslibrary.org",
-   "sourceUrl": "https://www.queenslibrary.org/calendar?searchField=%2A&category=calendar&fromlink=calendar&searchFilter=+sm_pSsnDate%3A%5B+04%2F07%2F25%2A+TO+04%2F07%2F25%2A+%5D",
-   "startDate": "2026-12-16",
-   "startTime": "10:15 AM",
-   "title": {
-    "en": "Toddler Storytime",
-    "es": "Hora de cuentos para niños pequeños",
-    "fr": "Heure du conte pour tout-petits",
-    "ja": "幼児向けおはなし会",
-    "ko": "유아 동화 시간",
-    "zh": "幼儿故事时间"
-   },
-   "venue": "Queens Public Library - Woodside"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 13–35 months",
-    "es": "De 13 a 35 meses",
-    "fr": "13 à 35 mois",
-    "ja": "生後13〜35か月",
-    "ko": "13~35개월",
-    "zh": "13–35个月"
-   },
-   "ageMax": 3,
-   "ageMin": 1,
-   "area": "Queens",
-   "description": {
-    "en": "Join us for fun stories, songs and rhymes for toddlers ages 13–35 months at Hunters Point.",
-    "es": "Únase a nosotros para disfrutar de cuentos, canciones y rimas divertidas para niños pequeños de 13 a 35 meses en Hunters Point.",
-    "fr": "Rejoignez-nous pour des histoires, des chansons et des comptines amusantes pour les tout-petits de 13 à 35 mois à Hunters Point.",
-    "ja": "Hunters Pointで、生後13〜35か月の幼児向けに楽しいお話、歌、韻を楽しみましょう。",
-    "ko": "Hunters Point에서 13~35개월 유아를 위한 재미있는 이야기, 노래, 운율을 함께 즐기세요.",
-    "zh": "在 Hunters Point 与我们一起为13–35个月的幼儿讲述有趣的故事、唱歌和念儿歌。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 276,
-   "lat": 40.7078,
-   "lng": -73.79455,
-   "neighborhood": "Hunters Point",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price unknown",
-    "es": "Precio desconocido",
-    "fr": "Prix inconnu",
-    "ja": "料金不明",
-    "ko": "가격 알 수 없음",
-    "zh": "价格未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.queenslibrary.org",
-   "sourceUrl": "https://www.queenslibrary.org/calendar?searchField=%2A&category=calendar&fromlink=calendar&searchFilter=+sm_pSsnDate%3A%5B+04%2F07%2F25%2A+TO+04%2F07%2F25%2A+%5D",
-   "startDate": "2026-12-16",
-   "startTime": "10:15 AM",
-   "title": {
-    "en": "Toddler Time",
-    "es": "Tiempo para niños pequeños",
-    "fr": "Temps des tout-petits",
-    "ja": "幼児タイム",
-    "ko": "유아 시간",
-    "zh": "幼儿时光"
-   },
-   "venue": "Queens Public Library - Hunters Point"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 0–5",
-    "es": "De 0 a 5 años",
-    "fr": "0 à 5 ans",
-    "ja": "0〜5歳",
-    "ko": "0~5세",
-    "zh": "0–5岁"
-   },
-   "ageMax": 5,
-   "ageMin": 0,
-   "area": "Queens",
-   "description": {
-    "en": "A music and movement program for kids ages 0–5 at Central Library.",
-    "es": "Un programa de música y movimiento para niños de 0 a 5 años en Central Library.",
-    "fr": "Un programme de musique et de mouvement pour les enfants de 0 à 5 ans à la Central Library.",
-    "ja": "Central Libraryで開催される、0〜5歳の子ども向けの音楽と動きのプログラムです。",
-    "ko": "Central Library에서 열리는 0~5세 어린이를 위한 음악과 움직임 프로그램입니다.",
-    "zh": "在 Central Library 举办的面向0–5岁儿童的音乐与律动活动。"
-   },
-   "endDate": null,
-   "genre": "music",
-   "id": 277,
-   "lat": 40.67245,
-   "lng": -73.96829,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price unknown",
-    "es": "Precio desconocido",
-    "fr": "Prix inconnu",
-    "ja": "料金不明",
-    "ko": "가격 알 수 없음",
-    "zh": "价格未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.queenslibrary.org",
-   "sourceUrl": "https://www.queenslibrary.org/calendar?searchField=%2A&category=calendar&fromlink=calendar&searchFilter=+sm_pSsnDate%3A%5B+04%2F07%2F25%2A+TO+04%2F07%2F25%2A+%5D",
-   "startDate": "2026-12-16",
-   "startTime": "10:30 AM",
-   "title": {
-    "en": "CLDC: Music and Movement",
-    "es": "CLDC: Música y movimiento",
-    "fr": "CLDC : Musique et mouvement",
-    "ja": "CLDC：音楽と動き",
-    "ko": "CLDC: 음악과 움직임",
-    "zh": "CLDC：音乐与律动"
-   },
-   "venue": "Queens Public Library - Central Library"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 6–18 months",
-    "es": "De 6 a 18 meses",
-    "fr": "6 à 18 mois",
-    "ja": "生後6〜18か月",
-    "ko": "6~18개월",
-    "zh": "6–18个月"
-   },
-   "ageMax": 2,
-   "ageMin": 1,
-   "area": "Queens",
-   "description": {
-    "en": "Join us for a storytime program for babies ages 6–18 months at Hillcrest. No sign up required.",
-    "es": "Únase a nosotros en un programa de cuentos para bebés de 6 a 18 meses en Hillcrest. No es necesario inscribirse.",
-    "fr": "Rejoignez-nous pour une heure du conte pour les bébés de 6 à 18 mois à Hillcrest. Aucune inscription requise.",
-    "ja": "Hillcrestで、生後6〜18か月の赤ちゃん向けおはなし会にご参加ください。申し込みは不要です。",
-    "ko": "Hillcrest에서 6~18개월 아기를 위한 동화 시간 프로그램에 참여하세요. 신청은 필요하지 않습니다.",
-    "zh": "在 Hillcrest 参加面向6–18个月宝宝的故事时间活动。无需报名。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 278,
-   "lat": 40.7078,
-   "lng": -73.79455,
-   "neighborhood": "Hillcrest",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price unknown",
-    "es": "Precio desconocido",
-    "fr": "Prix inconnu",
-    "ja": "料金不明",
-    "ko": "가격 알 수 없음",
-    "zh": "价格未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.queenslibrary.org",
-   "sourceUrl": "https://www.queenslibrary.org/calendar?searchField=%2A&category=calendar&fromlink=calendar&searchFilter=+sm_pSsnDate%3A%5B+04%2F07%2F25%2A+TO+04%2F07%2F25%2A+%5D",
-   "startDate": "2026-12-16",
-   "startTime": "10:30 AM",
-   "title": {
-    "en": "Baby & Me",
-    "es": "Baby & Me (El bebé y yo)",
-    "fr": "Baby & Me (Bébé et moi)",
-    "ja": "Baby & Me（赤ちゃんと私）",
-    "ko": "Baby & Me(아기와 나)",
-    "zh": "Baby & Me（宝宝和我）"
-   },
-   "venue": "Queens Public Library - Hillcrest"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 0–5",
-    "es": "De 0 a 5 años",
-    "fr": "0 à 5 ans",
-    "ja": "0〜5歳",
-    "ko": "0~5세",
-    "zh": "0–5岁"
-   },
-   "ageMax": 5,
-   "ageMin": 0,
-   "area": "Queens",
-   "description": {
-    "en": "Toddlers and their caregivers are invited to join us for songs and stories every week at Ridgewood.",
-    "es": "Se invita a los niños pequeños y a sus cuidadores a unirse a nosotros para canciones y cuentos cada semana en Ridgewood.",
-    "fr": "Les tout-petits et leurs accompagnants sont invités à nous rejoindre chaque semaine pour des chansons et des histoires à Ridgewood.",
-    "ja": "Ridgewoodで毎週、幼児とその保護者を歌とお話の会にご招待します。",
-    "ko": "유아와 보호자분들을 Ridgewood에서 매주 열리는 노래와 이야기 시간에 초대합니다.",
-    "zh": "邀请幼儿及其照护者每周在 Ridgewood 与我们一起唱歌和听故事。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 279,
-   "lat": 40.7078,
-   "lng": -73.79455,
-   "neighborhood": "Ridgewood",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price unknown",
-    "es": "Precio desconocido",
-    "fr": "Prix inconnu",
-    "ja": "料金不明",
-    "ko": "가격 알 수 없음",
-    "zh": "价格未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.queenslibrary.org",
-   "sourceUrl": "https://www.queenslibrary.org/calendar?searchField=%2A&category=calendar&fromlink=calendar&searchFilter=+sm_pSsnDate%3A%5B+04%2F07%2F25%2A+TO+04%2F07%2F25%2A+%5D",
-   "startDate": "2026-12-16",
-   "startTime": "10:30 AM",
-   "title": {
-    "en": "QPL Baby: Toddler Time",
-    "es": "QPL Baby: Tiempo para niños pequeños",
-    "fr": "QPL Baby : Temps des tout-petits",
-    "ja": "QPLベビー：幼児タイム",
-    "ko": "QPL Baby: 유아 시간",
-    "zh": "QPL Baby：幼儿时光"
-   },
-   "venue": "Queens Public Library - Ridgewood"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "All ages",
-    "es": "Todas las edades",
-    "fr": "Tous âges",
-    "ja": "全年齢",
-    "ko": "전 연령",
-    "zh": "所有年龄"
-   },
-   "ageMax": null,
-   "ageMin": null,
-   "area": "Queens",
-   "description": {
-    "en": "Queens Public Library and ShareParty team up for toy swapping and musical storytelling. Urban Stages presenters share eclectic songs and stories that celebrate sustainability, nature, and community.",
-    "es": "La Biblioteca Pública de Queens y ShareParty se unen para un intercambio de juguetes y narración musical. Los presentadores de Urban Stages comparten canciones e historias eclécticas que celebran la sostenibilidad, la naturaleza y la comunidad.",
-    "fr": "La Queens Public Library et ShareParty s'associent pour un échange de jouets et des contes en musique. Les animateurs d'Urban Stages partagent des chansons et des histoires éclectiques célébrant la durabilité, la nature et la communauté.",
-    "ja": "クイーンズ公共図書館とSharePartyが、おもちゃ交換と音楽によるストーリーテリングのイベントを開催します。Urban Stagesのプレゼンターが、持続可能性、自然、コミュニティを祝う多彩な歌や物語を披露します。",
-    "ko": "퀸즈 공공도서관과 ShareParty가 장난감 교환과 음악 스토리텔링 행사를 함께 개최합니다. Urban Stages 진행자들이 지속 가능성, 자연, 지역사회를 기념하는 다채로운 노래와 이야기를 들려줍니다.",
-    "zh": "皇后区公共图书馆与 ShareParty 合作举办玩具交换和音乐故事活动。Urban Stages 的主持人将分享庆祝可持续发展、自然和社区的多样歌曲与故事。"
-   },
-   "endDate": null,
-   "genre": "other",
-   "id": 280,
-   "lat": 40.7078,
-   "lng": -73.79455,
-   "neighborhood": "Auburndale",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price unknown",
-    "es": "Precio desconocido",
-    "fr": "Prix inconnu",
-    "ja": "料金不明",
-    "ko": "가격 미상",
-    "zh": "价格未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "connect.queenslibrary.org",
-   "sourceUrl": "https://connect.queenslibrary.org/17931",
-   "startDate": "2026-12-16",
-   "startTime": "10:30 AM",
-   "title": {
-    "en": "Toy Swap",
-    "es": "Intercambio de juguetes",
-    "fr": "Échange de jouets",
-    "ja": "おもちゃ交換会",
-    "ko": "장난감 교환 행사",
-    "zh": "玩具交换活动"
-   },
-   "venue": "Queens Public Library - Auburndale"
-  },
-  {
-   "address": "1 Charles Lindbergh Boulevard, Uniondale, NY",
-   "ageLabel": {
-    "en": "Children and families",
-    "es": "Niños y familias",
-    "fr": "Enfants et familles",
-    "ja": "子どもと家族向け",
-    "ko": "어린이와 가족",
-    "zh": "儿童和家庭"
-   },
-   "ageMax": null,
-   "ageMin": null,
-   "area": "Nassau",
-   "description": {
-    "en": "Nassau County Executive Bruce A. Blakeman and the Office of Hispanic Affairs invite families to the annual Feliz Navidad concert and toy giveaway. Admission is free, but registration is required for each child and children must be present to receive toys.",
-    "es": "El ejecutivo del condado de Nassau, Bruce A. Blakeman, y la Oficina de Asuntos Hispanos invitan a las familias al concierto anual Feliz Navidad y entrega de juguetes. La entrada es gratuita, pero se requiere inscripción para cada niño y los niños deben estar presentes para recibir los juguetes.",
-    "fr": "L'exécutif du comté de Nassau, Bruce A. Blakeman, et le Bureau des affaires hispaniques invitent les familles au concert annuel Feliz Navidad et à la distribution de jouets. L'entrée est gratuite, mais l'inscription est requise pour chaque enfant et les enfants doivent être présents pour recevoir les jouets.",
-    "ja": "ナッソー郡長のブルース・A・ブレイクマン氏とヒスパニック問題局が、家族を毎年恒例のフェリス・ナビダッド・コンサートとおもちゃ配布に招待します。入場は無料ですが、子どもごとに登録が必要で、おもちゃを受け取るには子ども本人の出席が必要です。",
-    "ko": "나소 카운티 행정관 브루스 A. 블레이크먼과 히스패닉 업무국이 가족들을 연례 펠리스 나비다드 콘서트 및 장난감 나눔 행사에 초대합니다. 입장은 무료이지만 어린이마다 등록이 필요하며, 장난감을 받으려면 어린이가 직접 참석해야 합니다.",
-    "zh": "纳苏县县长布鲁斯·A·布莱克曼和西班牙裔事务办公室邀请家庭参加一年一度的Feliz Navidad音乐会暨玩具赠送活动。活动免费，但每个孩子都需要登记，且孩子必须亲自到场才能领取玩具。"
-   },
-   "endDate": null,
-   "genre": "holiday",
-   "id": 291,
-   "lat": null,
-   "lng": null,
-   "neighborhood": "Uniondale",
-   "priceAmount": 0,
-   "priceText": {
-    "en": "Free",
-    "es": "Gratis",
-    "fr": "Gratuit",
-    "ja": "無料",
-    "ko": "무료",
-    "zh": "免费"
-   },
-   "priceType": "free",
-   "sourceName": "content.govdelivery.com",
-   "sourceUrl": "https://content.govdelivery.com/accounts/NYNASSAUCO/bulletins/436107f",
-   "startDate": "2026-12-16",
-   "startTime": "6:00 PM",
-   "title": {
-    "en": "Feliz Navidad Concert & Toy Giveaway",
-    "es": "Concierto Feliz Navidad y entrega de juguetes",
-    "fr": "Concert Feliz Navidad et distribution de jouets",
-    "ja": "フェリス・ナビダッド・コンサート＆おもちゃ配布",
-    "ko": "펠리스 나비다드 콘서트 및 장난감 나눔",
-    "zh": "Feliz Navidad 音乐会暨玩具赠送"
-   },
-   "venue": "Mitchel Field Athletic Complex – Indoor Center"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Families & kids",
-    "es": "Familias y niños",
-    "fr": "Familles et enfants",
-    "ja": "家族・子ども向け",
-    "ko": "가족 및 어린이",
-    "zh": "家庭和儿童"
-   },
-   "ageMax": null,
-   "ageMin": null,
-   "area": "Brooklyn",
-   "description": {
-    "en": "Experience the magic of Lightscape at Brooklyn Botanic Garden, running November 20, 2026 to January 3, 2027. It is listed for families and kids as a special ticketed event.",
-    "es": "Experimenta la magia de Lightscape en el Brooklyn Botanic Garden, del 20 de noviembre de 2026 al 3 de enero de 2027. Está anunciado para familias y niños como un evento especial con entrada.",
-    "fr": "Découvrez la magie de Lightscape au Brooklyn Botanic Garden, du 20 novembre 2026 au 3 janvier 2027. Il est présenté pour les familles et les enfants comme un événement spécial payant.",
-    "ja": "2026年11月20日から2027年1月3日までブルックリン植物園で開催されるLightscapeの魅力を体験できます。家族や子ども向けの特別なチケット制イベントとして掲載されています。",
-    "ko": "2026년 11월 20일부터 2027년 1월 3일까지 브루클린 식물원에서 열리는 Lightscape의 마법을 경험하세요. 가족과 어린이를 위한 특별 티켓 이벤트로 안내되고 있습니다.",
-    "zh": "在布鲁克林植物园体验 Lightscape 的魅力，活动时间为2026年11月20日至2027年1月3日。该活动被列为面向家庭和儿童的特别售票活动。"
-   },
-   "endDate": null,
-   "genre": "holiday",
-   "id": 293,
-   "lat": 40.66943,
-   "lng": -73.96283,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Ticketed",
-    "es": "Con entrada",
-    "fr": "Payant (billets)",
-    "ja": "有料（チケット制）",
-    "ko": "유료 (티켓 필요)",
-    "zh": "需购票"
-   },
-   "priceType": "paid",
-   "sourceName": "www.bbg.org",
-   "sourceUrl": "https://www.bbg.org/visit/calendar/month/2026/12",
-   "startDate": "2026-12-16",
-   "startTime": null,
-   "title": {
-    "en": "Lightscape",
-    "es": "Lightscape",
-    "fr": "Lightscape",
-    "ja": "Lightscape",
-    "ko": "Lightscape",
-    "zh": "Lightscape"
-   },
-   "venue": "Brooklyn Botanic Garden"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "All ages",
-    "es": "Todas las edades",
-    "fr": "Tous âges",
-    "ja": "全年齢",
-    "ko": "전 연령",
-    "zh": "所有年龄"
-   },
-   "ageMax": null,
-   "ageMin": null,
-   "area": "Manhattan",
-   "description": {
-    "en": "During Shine Bright, from November 16, 2026, to January 7, 2027, the Vessel illuminates for the holidays with a daily light show every 30 minutes starting at 4 p.m. The show is free and open to the public.",
-    "es": "Durante Shine Bright, del 16 de noviembre de 2026 al 7 de enero de 2027, el Vessel se ilumina para las fiestas con un espectáculo de luces diario cada 30 minutos a partir de las 4 p.m. El espectáculo es gratis y abierto al público.",
-    "fr": "Pendant Shine Bright, du 16 novembre 2026 au 7 janvier 2027, le Vessel s'illumine pour les fêtes avec un spectacle de lumières quotidien toutes les 30 minutes à partir de 16 h. Le spectacle est gratuit et ouvert au public.",
-    "ja": "シャイン・ブライト期間中の2026年11月16日から2027年1月7日まで、ベッセルはホリデーシーズンにライトアップされ、毎日午後4時から30分ごとにライトショーが行われます。ショーは無料で一般公開されています。",
-    "ko": "샤인 브라이트 기간인 2026년 11월 16일부터 2027년 1월 7일까지 베슬이 홀리데이를 맞아 빛나며, 매일 오후 4시부터 30분마다 라이트 쇼가 열립니다. 이 쇼는 무료로 대중에게 공개됩니다.",
-    "zh": "在Shine Bright活动期间，即2026年11月16日至2027年1月7日，Vessel为节日亮灯，每天从下午4点起每30分钟举行一次灯光秀。该演出免费向公众开放。"
-   },
-   "endDate": null,
-   "genre": "holiday",
-   "id": 310,
-   "lat": 40.75431,
-   "lng": -74.00119,
-   "neighborhood": "Hudson Yards",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Free",
-    "es": "Gratis",
-    "fr": "Gratuit",
-    "ja": "無料",
-    "ko": "무료",
-    "zh": "免费"
-   },
-   "priceType": "free",
-   "sourceName": "www.hudsonyardsnewyork.com",
-   "sourceUrl": "https://www.hudsonyardsnewyork.com/shine-bright-hudson-yards/",
-   "startDate": "2026-12-16",
-   "startTime": "4:00 PM",
-   "title": {
-    "en": "Vessel Light Show at Hudson Yards",
-    "es": "Espectáculo de luces del Vessel en Hudson Yards",
-    "fr": "Spectacle de lumières du Vessel à Hudson Yards",
-    "ja": "ハドソンヤーズのベッセル・ライトショー",
-    "ko": "허드슨 야드 베슬 라이트 쇼",
-    "zh": "哈德逊广场Vessel灯光秀"
-   },
-   "venue": "Vessel, Hudson Yards"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Children and families",
-    "es": "Niños y familias",
-    "fr": "Enfants et familles",
-    "ja": "子どもと家族",
-    "ko": "어린이와 가족",
-    "zh": "儿童和家庭"
-   },
-   "ageMax": null,
-   "ageMin": null,
-   "area": "Manhattan",
-   "description": {
-    "en": "Santa's sleigh arrives at The Shops at Hudson Yards to greet children and families. Free photos with Santa are offered Monday through Friday, November 27 to December 23, from 5 p.m. to 8 p.m.",
-    "es": "El trineo de Santa llega a The Shops en Hudson Yards para saludar a niños y familias. Las fotos gratis con Santa se ofrecen de lunes a viernes, del 27 de noviembre al 23 de diciembre, de 5 p.m. a 8 p.m.",
-    "fr": "Le traîneau du Père Noël arrive à The Shops à Hudson Yards pour accueillir les enfants et les familles. Des photos gratuites avec le Père Noël sont proposées du lundi au vendredi, du 27 novembre au 23 décembre, de 17 h à 20 h.",
-    "ja": "サンタのそりがハドソンヤーズのザ・ショップスに到着し、子どもたちや家族を迎えます。11月27日から12月23日までの月曜から金曜、午後5時から8時まで、サンタとの無料写真撮影ができます。",
-    "ko": "산타의 썰매가 허드슨 야드의 더 샵스에 도착해 어린이와 가족을 맞이합니다. 11월 27일부터 12월 23일까지 월요일부터 금요일 오후 5시부터 8시까지 산타와 무료로 사진을 찍을 수 있습니다.",
-    "zh": "圣诞老人的雪橇抵达哈德逊广场的The Shops，迎接儿童和家庭。11月27日至12月23日周一至周五下午5点至8点，可与圣诞老人免费合影。"
-   },
-   "endDate": null,
-   "genre": "holiday",
-   "id": 311,
-   "lat": 40.75431,
-   "lng": -74.00119,
-   "neighborhood": "Hudson Yards",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Free",
-    "es": "Gratis",
-    "fr": "Gratuit",
-    "ja": "無料",
-    "ko": "무료",
-    "zh": "免费"
-   },
-   "priceType": "free",
-   "sourceName": "www.hudsonyardsnewyork.com",
-   "sourceUrl": "https://www.hudsonyardsnewyork.com/shine-bright-hudson-yards/",
-   "startDate": "2026-12-16",
-   "startTime": "5:00 PM",
-   "title": {
-    "en": "Free Photos with Santa at Hudson Yards",
-    "es": "Fotos gratis con Santa en Hudson Yards",
-    "fr": "Photos gratuites avec le Père Noël à Hudson Yards",
-    "ja": "ハドソンヤーズでサンタと無料写真撮影",
-    "ko": "허드슨 야드에서 산타와 무료 사진 촬영",
-    "zh": "在哈德逊广场与圣诞老人免费合影"
-   },
-   "venue": "The Shops at Hudson Yards"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "All ages",
-    "es": "Todas las edades",
-    "fr": "Tous âges",
-    "ja": "全年齢",
-    "ko": "전 연령",
-    "zh": "所有年龄"
-   },
-   "ageMax": null,
-   "ageMin": null,
-   "area": "Manhattan",
-   "description": {
-    "en": "Shine Bright at Hudson Yards runs from November 16, 2026, to January 7, 2027, with more than two million twinkling lights. The free, public holiday display is suitable for a family outing.",
-    "es": "Shine Bright en Hudson Yards se celebra del 16 de noviembre de 2026 al 7 de enero de 2027, con más de dos millones de luces brillantes. Esta exhibición navideña gratuita y abierta al público es ideal para una salida familiar.",
-    "fr": "Shine Bright à Hudson Yards se déroule du 16 novembre 2026 au 7 janvier 2027, avec plus de deux millions de lumières scintillantes. Cette installation des fêtes, gratuite et ouverte au public, convient à une sortie en famille.",
-    "ja": "ハドソンヤーズのシャイン・ブライトは2026年11月16日から2027年1月7日まで開催され、200万個以上のきらめくライトが輝きます。無料で一般公開されるホリデー展示は、家族でのお出かけにぴったりです。",
-    "ko": "허드슨 야드의 샤인 브라이트는 2026년 11월 16일부터 2027년 1월 7일까지 열리며, 200만 개가 넘는 반짝이는 조명이 빛납니다. 무료로 대중에게 공개되는 이 홀리데이 전시는 가족 나들이에 적합합니다.",
-    "zh": "哈德逊广场的Shine Bright活动于2026年11月16日至2027年1月7日举行，有超过两百万盏闪烁的灯光。这项免费向公众开放的节日展示适合家庭出游。"
-   },
-   "endDate": null,
-   "genre": "holiday",
-   "id": 313,
-   "lat": 40.75431,
-   "lng": -74.00119,
-   "neighborhood": "Hudson Yards",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Free",
-    "es": "Gratis",
-    "fr": "Gratuit",
-    "ja": "無料",
-    "ko": "무료",
-    "zh": "免费"
-   },
-   "priceType": "free",
-   "sourceName": "www.hudsonyardsnewyork.com",
-   "sourceUrl": "https://www.hudsonyardsnewyork.com/stories/free-things-to-do-in-nyc-during-the-holidays-lights-events-festive-experiences/",
-   "startDate": "2026-12-16",
-   "startTime": null,
-   "title": {
-    "en": "Shine Bright at Hudson Yards",
-    "es": "Shine Bright en Hudson Yards",
-    "fr": "Shine Bright à Hudson Yards",
-    "ja": "ハドソンヤーズのシャイン・ブライト",
-    "ko": "허드슨 야드의 샤인 브라이트",
-    "zh": "哈德逊广场的Shine Bright灯光活动"
-   },
-   "venue": "Hudson Yards"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Birth to 18 months",
-    "es": "Desde el nacimiento hasta los 18 meses",
-    "fr": "De la naissance à 18 mois",
-    "ja": "出生〜18か月",
-    "ko": "Birth to 18 months",
-    "zh": "出生至18个月"
-   },
-   "ageMax": 2,
-   "ageMin": 0,
-   "area": "Brooklyn",
-   "description": {
-    "en": "Join us for stories, songs, and rhymes at the Carroll Gardens Library. This program is for little ones, birth to 18 months, and their caregivers.",
-    "es": "Acompáñenos para disfrutar de cuentos, canciones y rimas en la Biblioteca Carroll Gardens. Este programa es para los más pequeños, desde el nacimiento hasta los 18 meses, y sus cuidadores.",
-    "fr": "Rejoignez-nous pour des histoires, des chansons et des comptines à la bibliothèque de Carroll Gardens. Ce programme s’adresse aux tout-petits, de la naissance à 18 mois, et à leurs accompagnants.",
-    "ja": "キャロル・ガーデンズ図書館で、お話、歌、韻を楽しみましょう。このプログラムは、生後から18か月までの乳幼児とその保護者を対象としています。",
-    "ko": "Join us for stories, songs, and rhymes at the Carroll Gardens Library. This program is for little ones, birth to 18 months, and their caregivers.",
-    "zh": "欢迎来到卡罗尔花园图书馆，一起听故事、唱歌和念儿歌。本活动面向出生至18个月的婴幼儿及其看护人。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 61,
-   "lat": 40.67245,
-   "lng": -73.96829,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price not stated",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金不明",
-    "ko": "Price not stated",
-    "zh": "价格未说明"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.bklynlibrary.org",
-   "sourceUrl": "https://www.bklynlibrary.org/calendar/babies-books-carroll-gardens-library-20261217-1115am",
-   "startDate": "2026-12-17",
-   "startTime": "11:15 AM",
-   "title": {
-    "en": "Babies & Books",
-    "es": "Bebés y libros",
-    "fr": "Bébés et livres",
-    "ja": "ベイビーズ＆ブックス",
-    "ko": "Babies & Books",
-    "zh": "宝宝与图书"
-   },
-   "venue": "Brooklyn Public Library - Carroll Gardens Library"
-  },
-  {
-   "address": "One Museum Drive, Roslyn Harbor, NY 11576",
-   "ageLabel": {
-    "en": "Children with adults",
-    "es": "Niños con adultos",
-    "fr": "Enfants accompagnés d'adultes",
-    "ja": "子どもと大人の同伴者",
-    "ko": "어린이와 성인 동반",
-    "zh": "儿童与成人同行"
-   },
-   "ageMax": null,
-   "ageMin": null,
-   "area": "Nassau",
-   "description": {
-    "en": "An on-site family-friendly event for children and their adult companions at the Museum / Mansion, from 5 to 7 pm.",
-    "es": "Un evento familiar presencial para niños y sus acompañantes adultos en el Museo / Mansión, de 5 a 7 p. m.",
-    "fr": "Un événement familial sur place pour les enfants et leurs accompagnateurs adultes au Musée / Manoir, de 17 h à 19 h.",
-    "ja": "美術館／マンションで開催される、子どもと大人の同伴者のための家族向けイベントです。午後5時から7時まで行われます。",
-    "ko": "박물관/맨션에서 어린이와 성인 동반자를 위해 열리는 현장 가족 친화 행사로, 오후 5시부터 7시까지 진행됩니다.",
-    "zh": "在博物馆／大宅举行的现场家庭友好活动，面向儿童及其成人陪同者，时间为下午5点至7点。"
-   },
-   "endDate": null,
-   "genre": "holiday",
-   "id": 168,
-   "lat": 40.80886,
-   "lng": -73.63888,
-   "neighborhood": "Roslyn Harbor",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price not listed",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金未掲載",
-    "ko": "가격 미표기",
-    "zh": "未标明价格"
-   },
-   "priceType": "unknown",
-   "sourceName": "nassaumuseum.org",
-   "sourceUrl": "https://nassaumuseum.org/programs-and-events-category/family-childrens-programs/",
-   "startDate": "2026-12-17",
-   "startTime": "5:00 PM",
-   "title": {
-    "en": "Holiday Family Night!",
-    "es": "¡Noche familiar festiva!",
-    "fr": "Soirée familiale des fêtes !",
-    "ja": "ホリデー・ファミリー・ナイト！",
-    "ko": "홀리데이 패밀리 나이트!",
-    "zh": "假日家庭之夜！"
-   },
-   "venue": "Nassau County Museum of Art"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 0–18 months",
-    "es": "Edades 0–18 meses",
-    "fr": "Âges 0–18 mois",
-    "ja": "0〜18か月",
-    "ko": "0~18개월",
-    "zh": "0–18个月"
-   },
-   "ageMax": 2,
-   "ageMin": 0,
-   "area": "Manhattan",
-   "description": {
-    "en": "Join us for a special time to bond with your little one and meet other caregivers. We will explore books, songs, and gentle movement while building early learning skills to practice at home.",
-    "es": "Únase a nosotros para un momento especial de vínculo con su pequeño y para conocer a otros cuidadores. Exploraremos libros, canciones y movimientos suaves mientras desarrollamos habilidades de aprendizaje temprano para practicar en casa.",
-    "fr": "Rejoignez-nous pour un moment spécial de complicité avec votre petit et pour rencontrer d'autres accompagnants. Nous explorerons les livres, les chansons et les mouvements doux tout en développant des compétences d'apprentissage précoce à pratiquer à la maison.",
-    "ja": "小さな子どもと絆を深め、他の保護者と出会える特別な時間です。本や歌、やさしい動きを楽しみ、自宅で実践できる初期学習スキルを身につけます。",
-    "ko": "아기와 유대감을 쌓고 다른 보호자들을 만날 수 있는 특별한 시간에 참여하세요. 책, 노래, 부드러운 움직임을 탐험하며 집에서 연습할 수 있는 초기 학습 능력을 키웁니다.",
-    "zh": "欢迎参加这段与宝宝增进感情、结识其他照护者的特别时光。我们将一起探索图书、歌曲和轻柔的动作，并培养可在家中练习的早期学习技能。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 174,
-   "lat": 40.75325,
-   "lng": -73.98075,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price not stated",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金未記載",
-    "ko": "가격 미표기",
-    "zh": "未注明价格"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.nypl.org",
-   "sourceUrl": "https://www.nypl.org/events/programs/2026/12/17/lapsit-storytime?ref=nyckidsweek",
-   "startDate": "2026-12-17",
-   "startTime": "11:00 AM",
-   "title": {
-    "en": "Lapsit Storytime",
-    "es": "Hora de cuentos en el regazo",
-    "fr": "Heure du conte sur les genoux",
-    "ja": "ラップシット・ストーリータイム",
-    "ko": "랩싯 스토리타임",
-    "zh": "膝上故事会"
-   },
-   "venue": "The New York Public Library"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 0–5",
-    "es": "Edades 0–5",
-    "fr": "0–5 ans",
-    "ja": "0〜5歳",
-    "ko": "0~5세",
-    "zh": "0–5岁"
-   },
-   "ageMax": 5,
-   "ageMin": 0,
-   "area": "Brooklyn",
-   "description": {
-    "en": "Come enjoy stories, songs, and rhymes with a different theme every week! This is a 40-minute Storytime & Play program geared for ages 0 through 5 years (with a caregiver).",
-    "es": "¡Ven a disfrutar de cuentos, canciones y rimas con un tema diferente cada semana! Este es un programa de cuentos y juego de 40 minutos dirigido a niños de 0 a 5 años (con un cuidador).",
-    "fr": "Venez profiter d'histoires, de chansons et de comptines avec un thème différent chaque semaine ! Il s'agit d'un programme d'histoires et de jeux de 40 minutes destiné aux enfants de 0 à 5 ans (accompagnés d'un adulte).",
-    "ja": "毎週異なるテーマで、お話や歌、韻を踏んだ言葉を楽しみましょう！これは0歳から5歳まで（保護者同伴）を対象とした40分間のストーリータイム＆プレイのプログラムです。",
-    "ko": "매주 다른 주제로 이야기, 노래, 운율을 즐겨보세요! 보호자와 함께하는 0세부터 5세까지를 대상으로 한 40분간의 이야기 및 놀이 프로그램입니다.",
-    "zh": "来欣赏每周不同主题的故事、歌曲和童谣吧！这是一个40分钟的故事与游戏节目，面向0至5岁儿童（需有照护者陪同）。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 201,
-   "lat": 40.67245,
-   "lng": -73.96829,
-   "neighborhood": "Crown Heights",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price unknown",
-    "es": "Precio desconocido",
-    "fr": "Prix inconnu",
-    "ja": "料金不明",
-    "ko": "가격 미상",
-    "zh": "价格未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.bklynlibrary.org",
-   "sourceUrl": "https://www.bklynlibrary.org/calendar/first-five-years-story-crown-heights-library-20261217-1130am",
-   "startDate": "2026-12-17",
-   "startTime": "11:30 AM",
-   "title": {
-    "en": "First Five Years: Story and Play - Session Two",
-    "es": "Primeros cinco años: cuentos y juego - Sesión dos",
-    "fr": "Les cinq premières années : histoires et jeux - Deuxième session",
-    "ja": "最初の5年間：お話と遊び - 第2回",
-    "ko": "처음 5년: 이야기와 놀이 - 두 번째 세션",
-    "zh": "最初五年：故事与游戏 - 第二场"
-   },
-   "venue": "Crown Heights Library"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 6–8",
-    "es": "Edades de 6 a 8 años",
-    "fr": "De 6 à 8 ans",
-    "ja": "6〜8歳",
-    "ko": "6~8세",
-    "zh": "6–8岁"
-   },
-   "ageMax": 8,
-   "ageMin": 6,
-   "area": "Bronx",
-   "description": {
-    "en": "Stories are read aloud from exciting new and old books full of adventure, laughter and imagination. The program is designed for children typically aged 6 to 8, and no registration is required.",
-    "es": "Se leen en voz alta historias de libros nuevos y antiguos llenos de aventura, risas e imaginación. El programa está diseñado para niños de normalmente 6 a 8 años y no requiere inscripción.",
-    "fr": "Des histoires tirées de livres anciens et récents pleins d'aventure, de rire et d'imagination sont lues à voix haute. Le programme est conçu pour les enfants généralement âgés de 6 à 8 ans et aucune inscription n'est requise.",
-    "ja": "冒険、笑い、想像力にあふれた新旧の本を読み聞かせます。主に6〜8歳の子ども向けのプログラムで、事前登録は不要です。",
-    "ko": "모험, 웃음, 상상력이 가득한 새 책과 옛 책의 이야기를 소리 내어 읽어 줍니다. 주로 6~8세 어린이를 위한 프로그램이며 사전 등록은 필요하지 않습니다.",
-    "zh": "活动将朗读充满冒险、欢笑和想象力的新旧书籍中的故事。该项目主要面向6至8岁儿童，无需报名。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 245,
-   "lat": 40.75325,
-   "lng": -73.98075,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price not listed",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金は掲載されていません",
-    "ko": "가격 미표시",
-    "zh": "未注明价格"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.nypl.org",
-   "sourceUrl": "https://www.nypl.org/events/programs/2026/12/03/steam-storytime?ref=nyckidsweek",
-   "startDate": "2026-12-17",
-   "startTime": "4:00 PM",
-   "title": {
-    "en": "STEAM Storytime",
-    "es": "Hora de cuentos STEAM",
-    "fr": "Heure du conte STEAM",
-    "ja": "STEAMストーリータイム",
-    "ko": "STEAM 스토리타임",
-    "zh": "STEAM 故事会"
-   },
-   "venue": "The New York Public Library"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Young children",
-    "es": "Niños pequeños",
-    "fr": "Jeunes enfants",
-    "ja": "幼い子ども",
-    "ko": "어린 아이들",
-    "zh": "幼儿"
-   },
-   "ageMax": null,
-   "ageMin": null,
-   "area": "Manhattan",
-   "description": {
-    "en": "Another session of Little Movers Storytime for young children will be held at the Mulberry Street Library in SoHo, Manhattan.",
-    "es": "Se celebrará otra sesión de Little Movers Storytime para niños pequeños en la biblioteca Mulberry Street Library, en SoHo, Manhattan.",
-    "fr": "Une autre séance de Little Movers Storytime pour les jeunes enfants aura lieu à la Mulberry Street Library, dans le quartier de SoHo, à Manhattan.",
-    "ja": "幼い子ども向けのリトル・ムーバーズ・ストーリータイムの別の回が、マンハッタンのソーホーにあるマルベリー・ストリート図書館で開催されます。",
-    "ko": "어린 아이들을 위한 리틀 무버스 스토리타임의 또 다른 회차가 맨해튼 소호의 멀버리 스트리트 도서관에서 열립니다.",
-    "zh": "另一场面向幼儿的 Little Movers 故事时间将在曼哈顿苏豪区的 Mulberry Street Library 举行。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 296,
-   "lat": null,
-   "lng": null,
-   "neighborhood": "SoHo",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price not stated",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金は記載されていません",
-    "ko": "가격이 명시되지 않음",
-    "zh": "未注明价格"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.nypl.org",
-   "sourceUrl": "https://www.nypl.org/locations/mulberry-street",
-   "startDate": "2026-12-17",
-   "startTime": "11:30 AM",
-   "title": {
-    "en": "Little Movers Storytime",
-    "es": "Hora de cuentos Little Movers",
-    "fr": "Heure du conte Little Movers",
-    "ja": "リトル・ムーバーズ・ストーリータイム",
-    "ko": "리틀 무버스 스토리타임",
-    "zh": "Little Movers 故事时间"
-   },
-   "venue": "Mulberry Street Library"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Toddlers (ages 1–4)",
-    "es": "Niños pequeños (de 1 a 4 años)",
-    "fr": "Tout-petits (de 1 à 4 ans)",
-    "ja": "幼児（1〜4歳）",
-    "ko": "유아(1~4세)",
-    "zh": "幼儿（1–4岁）"
-   },
-   "ageMax": 4,
-   "ageMin": 1,
-   "area": "Manhattan",
-   "description": {
-    "en": "Little Movers Storytime: Tots and Tales is a storytime for toddlers at the 53rd Street Library in Midtown Manhattan.",
-    "es": "Little Movers Storytime: Tots and Tales es una hora de cuentos para niños pequeños en la biblioteca 53rd Street Library, en Midtown Manhattan.",
-    "fr": "Little Movers Storytime : Tots and Tales est une heure du conte pour les tout-petits à la 53rd Street Library, dans Midtown Manhattan.",
-    "ja": "「リトル・ムーバーズ・ストーリータイム：トッツ・アンド・テイルズ」は、ミッドタウン・マンハッタンの53丁目図書館で開催される幼児向けのストーリータイムです。",
-    "ko": "'리틀 무버스 스토리타임: 토츠 앤 테일즈'는 미드타운 맨해튼의 53번가 도서관에서 유아를 위해 열리는 스토리타임입니다.",
-    "zh": "《Little Movers 故事时间：Tots and Tales》是在曼哈顿中城 53rd Street Library 为幼儿举办的故事活动。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 297,
-   "lat": null,
-   "lng": null,
-   "neighborhood": "Midtown Manhattan",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price not stated",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金は記載されていません",
-    "ko": "가격이 명시되지 않음",
-    "zh": "未注明价格"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.nypl.org",
-   "sourceUrl": "https://www.nypl.org/locations/53rd-street",
-   "startDate": "2026-12-17",
-   "startTime": "11:30 AM",
-   "title": {
-    "en": "Little Movers Storytime: Tots and Tales",
-    "es": "Hora de cuentos Little Movers: Tots and Tales",
-    "fr": "Heure du conte Little Movers : Tots and Tales",
-    "ja": "リトル・ムーバーズ・ストーリータイム：トッツ・アンド・テイルズ",
-    "ko": "리틀 무버스 스토리타임: 토츠 앤 테일즈",
-    "zh": "Little Movers 故事时间：Tots and Tales"
-   },
-   "venue": "53rd Street Library"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Young children",
-    "es": "Niños pequeños",
-    "fr": "Jeunes enfants",
-    "ja": "幼い子ども",
-    "ko": "어린 아이들",
-    "zh": "幼儿"
-   },
-   "ageMax": null,
-   "ageMin": null,
-   "area": "Manhattan",
-   "description": {
-    "en": "Little Movers Storytime is a storytime for young children at the Mulberry Street Library in SoHo, Manhattan.",
-    "es": "Little Movers Storytime es una hora de cuentos para niños pequeños en la biblioteca Mulberry Street Library, en SoHo, Manhattan.",
-    "fr": "Little Movers Storytime est une heure du conte pour les jeunes enfants à la Mulberry Street Library, dans le quartier de SoHo, à Manhattan.",
-    "ja": "リトル・ムーバーズ・ストーリータイムは、マンハッタンのソーホーにあるマルベリー・ストリート図書館で開催される、幼い子ども向けのストーリータイムです。",
-    "ko": "리틀 무버스 스토리타임은 맨해튼 소호에 있는 멀버리 스트리트 도서관에서 어린 아이들을 위해 열리는 스토리타임입니다.",
-    "zh": "Little Movers 故事时间是在曼哈顿苏豪区的 Mulberry Street Library 为幼儿举办的故事活动。"
-   },
-   "endDate": null,
-   "genre": "storytime",
-   "id": 298,
-   "lat": null,
-   "lng": null,
-   "neighborhood": "SoHo",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price not stated",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金は記載されていません",
-    "ko": "가격이 명시되지 않음",
-    "zh": "未注明价格"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.nypl.org",
-   "sourceUrl": "https://www.nypl.org/locations/mulberry-street",
-   "startDate": "2026-12-17",
-   "startTime": "10:30 AM",
-   "title": {
-    "en": "Little Movers Storytime",
-    "es": "Hora de cuentos Little Movers",
-    "fr": "Heure du conte Little Movers",
-    "ja": "リトル・ムーバーズ・ストーリータイム",
-    "ko": "리틀 무버스 스토리타임",
-    "zh": "Little Movers 故事时间"
-   },
-   "venue": "Mulberry Street Library"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Toddlers (ages 1–4)",
-    "es": "Niños pequeños (de 1 a 4 años)",
-    "fr": "Tout-petits (de 1 à 4 ans)",
-    "ja": "幼児（1〜4歳）",
-    "ko": "유아(1~4세)",
-    "zh": "幼儿（1–4岁）"
-   },
-   "ageMax": 4,
-   "ageMin": 1,
-   "area": "Manhattan",
-   "description": {
-    "en": "Process Art: Toddler Time is an art program for toddlers at the 53rd Street Library in Midtown Manhattan.",
-    "es": "Arte de proceso: hora para niños pequeños es un programa de arte para niños pequeños en la biblioteca 53rd Street Library, en Midtown Manhattan.",
-    "fr": "Art de processus : temps des tout-petits est un programme d’art pour les tout-petits à la 53rd Street Library, dans Midtown Manhattan.",
-    "ja": "「プロセスアート：トドラー・タイム」は、ミッドタウン・マンハッタンの53丁目図書館で開催される幼児向けのアートプログラムです。",
-    "ko": "'프로세스 아트: 토들러 타임'은 미드타운 맨해튼의 53번가 도서관에서 유아를 위해 열리는 미술 프로그램입니다.",
-    "zh": "《过程艺术：幼儿时间》是在曼哈顿中城 53rd Street Library 为幼儿举办的艺术活动。"
-   },
-   "endDate": null,
-   "genre": "arts",
-   "id": 299,
-   "lat": null,
-   "lng": null,
-   "neighborhood": "Midtown Manhattan",
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price not stated",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金は記載されていません",
-    "ko": "가격이 명시되지 않음",
-    "zh": "未注明价格"
-   },
-   "priceType": "unknown",
-   "sourceName": "www.nypl.org",
-   "sourceUrl": "https://www.nypl.org/locations/53rd-street",
-   "startDate": "2026-12-17",
-   "startTime": "4:00 PM",
-   "title": {
-    "en": "Process Art: Toddler Time",
-    "es": "Arte de proceso: hora para niños pequeños",
-    "fr": "Art de processus : temps des tout-petits",
-    "ja": "プロセスアート：トドラー・タイム",
-    "ko": "프로세스 아트: 토들러 타임",
-    "zh": "过程艺术：幼儿时间"
-   },
-   "venue": "53rd Street Library"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 0–6",
-    "es": "De 0 a 6 años",
-    "fr": "0 à 6 ans",
-    "ja": "0〜6歳",
-    "ko": "0~6세",
-    "zh": "0–6岁"
-   },
-   "ageMax": 6,
-   "ageMin": 0,
-   "area": "Manhattan",
-   "description": {
-    "en": "My Paper Scarf is listed among the December 2026 events at the Children's Museum of Manhattan. The museum's hands-on programs are designed for children ages 0–6 and encourage creativity, learning, and play through art, music, science, and storytelling.",
-    "es": "Mi bufanda de papel figura entre los eventos de diciembre de 2026 en el Children's Museum of Manhattan. Los programas prácticos del museo están diseñados para niños de 0 a 6 años y fomentan la creatividad, el aprendizaje y el juego a través del arte, la música, la ciencia y la narración.",
-    "fr": "Mon écharpe en papier figure parmi les événements de décembre 2026 au Children's Museum of Manhattan. Les programmes pratiques du musée sont conçus pour les enfants de 0 à 6 ans et encouragent la créativité, l'apprentissage et le jeu à travers l'art, la musique, la science et les histoires.",
-    "ja": "「わたしの紙のマフラー」は、Children's Museum of Manhattanの2026年12月のイベントの一つとして掲載されています。同館の体験型プログラムは0〜6歳の子ども向けで、芸術、音楽、科学、物語を通して創造性、学び、遊びを促します。",
-    "ko": "내 종이 스카프는 Children's Museum of Manhattan의 2026년 12월 행사 중 하나로 소개되어 있습니다. 이 박물관의 체험 프로그램은 0~6세 어린이를 위해 설계되었으며 예술, 음악, 과학, 스토리텔링을 통해 창의력, 학습, 놀이를 장려합니다.",
-    "zh": "“我的纸围巾”是 Children's Museum of Manhattan 2026年12月活动之一。该博物馆的动手项目专为0–6岁儿童设计，通过艺术、音乐、科学和讲故事鼓励创造力、学习和玩耍。"
-   },
-   "endDate": null,
-   "genre": "arts",
-   "id": 300,
-   "lat": 40.78595,
-   "lng": -73.97721,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price unknown",
-    "es": "Precio desconocido",
-    "fr": "Prix inconnu",
-    "ja": "料金不明",
-    "ko": "가격 미정",
-    "zh": "价格未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "cmom.org",
-   "sourceUrl": "https://cmom.org/events/",
-   "startDate": "2026-12-17",
-   "startTime": null,
-   "title": {
-    "en": "My Paper Scarf",
-    "es": "Mi bufanda de papel",
-    "fr": "Mon écharpe en papier",
-    "ja": "わたしの紙のマフラー",
-    "ko": "내 종이 스카프",
-    "zh": "我的纸围巾"
-   },
-   "venue": "Children's Museum of Manhattan"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 0–6",
-    "es": "De 0 a 6 años",
-    "fr": "0 à 6 ans",
-    "ja": "0〜6歳",
-    "ko": "0~6세",
-    "zh": "0–6岁"
-   },
-   "ageMax": 6,
-   "ageMin": 0,
-   "area": "Manhattan",
-   "description": {
-    "en": "Winter Metropolis is listed among the December 2026 events at the Children's Museum of Manhattan, where CMOM transforms into a sprawling winter city entirely created by you. The museum's hands-on programs are designed for children ages 0–6.",
-    "es": "Metrópolis de invierno figura entre los eventos de diciembre de 2026 en el Children's Museum of Manhattan, donde CMOM se transforma en una extensa ciudad invernal creada enteramente por ti. Los programas prácticos del museo están diseñados para niños de 0 a 6 años.",
-    "fr": "Métropole hivernale figure parmi les événements de décembre 2026 au Children's Museum of Manhattan, où CMOM se transforme en une vaste ville hivernale entièrement créée par vous. Les programmes pratiques du musée sont conçus pour les enfants de 0 à 6 ans.",
-    "ja": "「ウィンター・メトロポリス」はChildren's Museum of Manhattanの2026年12月のイベントの一つで、CMOMが参加者の手で作る広大な冬の街へと変わります。同館の体験型プログラムは0〜6歳の子ども向けです。",
-    "ko": "겨울 대도시는 Children's Museum of Manhattan의 2026년 12월 행사 중 하나로, CMOM이 전적으로 여러분이 만드는 광활한 겨울 도시로 변합니다. 이 박물관의 체험 프로그램은 0~6세 어린이를 위해 설계되었습니다.",
-    "zh": "“冬季大都市”是 Children's Museum of Manhattan 2026年12月活动之一，CMOM 将变成一座完全由你创造的广阔冬季城市。该博物馆的动手项目专为0–6岁儿童设计。"
-   },
-   "endDate": null,
-   "genre": "arts",
-   "id": 301,
-   "lat": 40.78595,
-   "lng": -73.97721,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price unknown",
-    "es": "Precio desconocido",
-    "fr": "Prix inconnu",
-    "ja": "料金不明",
-    "ko": "가격 미정",
-    "zh": "价格未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "cmom.org",
-   "sourceUrl": "https://cmom.org/events/",
-   "startDate": "2026-12-17",
-   "startTime": null,
-   "title": {
-    "en": "Winter Metropolis",
-    "es": "Metrópolis de invierno",
-    "fr": "Métropole hivernale",
-    "ja": "ウィンター・メトロポリス（冬の大都市）",
-    "ko": "겨울 대도시",
-    "zh": "冬季大都市"
-   },
-   "venue": "Children's Museum of Manhattan"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 0–6",
-    "es": "De 0 a 6 años",
-    "fr": "0 à 6 ans",
-    "ja": "0〜6歳",
-    "ko": "0~6세",
-    "zh": "0–6岁"
-   },
-   "ageMax": 6,
-   "ageMin": 0,
-   "area": "Manhattan",
-   "description": {
-    "en": "A read-aloud and interactive workshop featuring Brave New Ballet with author Robyn McGrath is listed among the December 2026 events at the Children's Museum of Manhattan. The museum's hands-on programs are designed for children ages 0–6.",
-    "es": "Una lectura en voz alta y taller interactivo de Brave New Ballet con la autora Robyn McGrath figura entre los eventos de diciembre de 2026 en el Children's Museum of Manhattan. Los programas prácticos del museo están diseñados para niños de 0 a 6 años.",
-    "fr": "Une lecture à voix haute et un atelier interactif autour de Brave New Ballet avec l'auteure Robyn McGrath figurent parmi les événements de décembre 2026 au Children's Museum of Manhattan. Les programmes pratiques du musée sont conçus pour les enfants de 0 à 6 ans.",
-    "ja": "著者Robyn McGrathによる『Brave New Ballet』の読み聞かせとインタラクティブ・ワークショップが、Children's Museum of Manhattanの2026年12月のイベントの一つとして掲載されています。同館の体験型プログラムは0〜6歳の子ども向けです。",
-    "ko": "작가 Robyn McGrath와 함께하는 Brave New Ballet 낭독 및 인터랙티브 워크숍이 Children's Museum of Manhattan의 2026년 12월 행사 중 하나로 소개되어 있습니다. 이 박물관의 체험 프로그램은 0~6세 어린이를 위해 설계되었습니다.",
-    "zh": "与作者 Robyn McGrath 一起进行的《Brave New Ballet》朗读与互动工作坊是 Children's Museum of Manhattan 2026年12月活动之一。该博物馆的动手项目专为0–6岁儿童设计。"
-   },
-   "endDate": null,
-   "genre": "workshop",
-   "id": 302,
-   "lat": 40.78595,
-   "lng": -73.97721,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price unknown",
-    "es": "Precio desconocido",
-    "fr": "Prix inconnu",
-    "ja": "料金不明",
-    "ko": "가격 미정",
-    "zh": "价格未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "cmom.org",
-   "sourceUrl": "https://cmom.org/events/",
-   "startDate": "2026-12-17",
-   "startTime": null,
-   "title": {
-    "en": "Read-aloud and Interactive Workshop: Brave New Ballet",
-    "es": "Lectura en voz alta y taller interactivo: Brave New Ballet",
-    "fr": "Lecture à voix haute et atelier interactif : Brave New Ballet",
-    "ja": "読み聞かせとインタラクティブ・ワークショップ：Brave New Ballet",
-    "ko": "낭독 및 인터랙티브 워크숍: Brave New Ballet",
-    "zh": "朗读与互动工作坊：《Brave New Ballet》"
-   },
-   "venue": "Children's Museum of Manhattan"
-  },
-  {
-   "address": null,
-   "ageLabel": {
-    "en": "Ages 0–6",
-    "es": "De 0 a 6 años",
-    "fr": "0 à 6 ans",
-    "ja": "0〜6歳",
-    "ko": "0~6세",
-    "zh": "0–6岁"
-   },
-   "ageMax": 6,
-   "ageMin": 0,
-   "area": "Manhattan",
-   "description": {
-    "en": "Snowy Window Card Collage is listed among the December 2026 events at the Children's Museum of Manhattan. The museum's hands-on programs are designed for children ages 0–6 and encourage creativity, learning, and play.",
-    "es": "Collage de tarjeta de ventana nevada figura entre los eventos de diciembre de 2026 en el Children's Museum of Manhattan. Los programas prácticos del museo están diseñados para niños de 0 a 6 años y fomentan la creatividad, el aprendizaje y el juego.",
-    "fr": "Collage de carte fenêtre enneigée figure parmi les événements de décembre 2026 au Children's Museum of Manhattan. Les programmes pratiques du musée sont conçus pour les enfants de 0 à 6 ans et encouragent la créativité, l'apprentissage et le jeu.",
-    "ja": "「雪の窓カードのコラージュ」は、Children's Museum of Manhattanの2026年12月のイベントの一つとして掲載されています。同館の体験型プログラムは0〜6歳の子ども向けで、創造性、学び、遊びを促します。",
-    "ko": "눈 내리는 창문 카드 콜라주는 Children's Museum of Manhattan의 2026년 12월 행사 중 하나로 소개되어 있습니다. 이 박물관의 체험 프로그램은 0~6세 어린이를 위해 설계되었으며 창의력, 학습, 놀이를 장려합니다.",
-    "zh": "“雪窗卡片拼贴”是 Children's Museum of Manhattan 2026年12月活动之一。该博物馆的动手项目专为0–6岁儿童设计，鼓励创造力、学习和玩耍。"
-   },
-   "endDate": null,
-   "genre": "arts",
-   "id": 303,
-   "lat": 40.78595,
-   "lng": -73.97721,
-   "neighborhood": null,
-   "priceAmount": null,
-   "priceText": {
-    "en": "Price unknown",
-    "es": "Precio desconocido",
-    "fr": "Prix inconnu",
-    "ja": "料金不明",
-    "ko": "가격 미정",
-    "zh": "价格未知"
-   },
-   "priceType": "unknown",
-   "sourceName": "cmom.org",
-   "sourceUrl": "https://cmom.org/events/",
-   "startDate": "2026-12-17",
-   "startTime": null,
-   "title": {
-    "en": "Snowy Window Card Collage",
-    "es": "Collage de tarjeta de ventana nevada",
-    "fr": "Collage de carte fenêtre enneigée",
-    "ja": "雪の窓カードのコラージュ",
-    "ko": "눈 내리는 창문 카드 콜라주",
-    "zh": "雪窗卡片拼贴"
-   },
-   "venue": "Children's Museum of Manhattan"
-  },
-  {
    "address": "212 West 83rd Street, New York, NY",
    "ageLabel": {
     "en": "Ages 0–6",
@@ -1990,25 +52,25 @@
    "venue": "Children's Museum of Manhattan"
   },
   {
-   "address": "11 Davis Ave., Garden City, NY 11530",
+   "address": "11 Davis Ave., Garden City",
    "ageLabel": {
-    "en": "Age not stated",
-    "es": "Edad no indicada",
-    "fr": "Âge non indiqué",
-    "ja": "年齢未記載",
-    "ko": "연령 미기재",
-    "zh": "年龄未注明"
+    "en": "Children and families",
+    "es": "Niños y familias",
+    "fr": "Enfants et familles",
+    "ja": "子どもと家族",
+    "ko": "어린이와 가족",
+    "zh": "儿童和家庭"
    },
    "ageMax": null,
    "ageMin": null,
    "area": "Nassau",
    "description": {
-    "en": "Friendly Hours allow families of children with disabilities to experience the Children’s Museum at a time when there are fewer visitors.",
-    "es": "Las Horas Amigables permiten a las familias de niños con discapacidades disfrutar del Museo Infantil en un horario con menos visitantes.",
-    "fr": "Les Heures conviviales permettent aux familles d’enfants en situation de handicap de découvrir le musée des enfants à un moment où il y a moins de visiteurs.",
-    "ja": "フレンドリーアワーでは、障がいのあるお子さんのご家族が、来館者が少ない時間帯にチルドレンズ・ミュージアムを体験できます。",
-    "ko": "프렌들리 아워에는 장애 아동 가족이 방문객이 적은 시간에 어린이 박물관을 체험할 수 있습니다.",
-    "zh": "友好时段让残障儿童的家庭可以在游客较少的时间体验儿童博物馆。"
+    "en": "Friendly Hours allow families of children with disabilities to experience the Children's Museum at a time when there are fewer visitors.",
+    "es": "Las Horas Amigables permiten que las familias de niños con discapacidad disfruten del Museo de los Niños en un horario con menos visitantes.",
+    "fr": "Les Heures conviviales permettent aux familles d'enfants en situation de handicap de découvrir le musée des enfants lorsqu'il y a moins de visiteurs.",
+    "ja": "フレンドリーアワーは、障がいのある子どもの家族が、来館者が少ない時間帯に子ども博物館を体験できる時間です。",
+    "ko": "프렌들리 아워는 장애가 있는 어린이의 가족이 방문객이 적은 시간에 어린이 박물관을 체험할 수 있도록 합니다.",
+    "zh": "友好时段让有残障儿童的家庭能在访客较少的时候体验儿童博物馆。"
    },
    "endDate": null,
    "genre": "museum",
@@ -2018,12 +80,12 @@
    "neighborhood": "Garden City",
    "priceAmount": null,
    "priceText": {
-    "en": "Price not stated",
+    "en": "Price unknown",
     "es": "Precio no indicado",
     "fr": "Prix non indiqué",
-    "ja": "料金未記載",
-    "ko": "가격 미기재",
-    "zh": "价格未注明"
+    "ja": "料金不明",
+    "ko": "요금 정보 없음",
+    "zh": "价格未公布"
    },
    "priceType": "unknown",
    "sourceName": "www.licm.org",
@@ -2031,9 +93,9 @@
    "startDate": "2026-12-18",
    "startTime": "6:00 PM",
    "title": {
-    "en": "Friendly Hours at Long Island Children’s Museum",
-    "es": "Horas Amigables en el Museo Infantil de Long Island",
-    "fr": "Heures conviviales au Long Island Children’s Museum",
+    "en": "Friendly Hours at Long Island Children's Museum",
+    "es": "Horas Amigables en Long Island Children's Museum",
+    "fr": "Heures conviviales au Long Island Children's Museum",
     "ja": "ロングアイランド・チルドレンズ・ミュージアムのフレンドリーアワー",
     "ko": "롱아일랜드 어린이 박물관 프렌들리 아워",
     "zh": "长岛儿童博物馆友好时段"
@@ -2145,23 +207,23 @@
   {
    "address": null,
    "ageLabel": {
-    "en": "Children and families",
-    "es": "Niños y familias",
-    "fr": "Enfants et familles",
-    "ja": "子どもと家族向け",
-    "ko": "어린이와 가족",
-    "zh": "儿童和家庭"
+    "en": "All ages",
+    "es": "Todas las edades",
+    "fr": "Tous âges",
+    "ja": "全年齢",
+    "ko": "전 연령",
+    "zh": "所有年龄"
    },
    "ageMax": null,
    "ageMin": null,
    "area": "Nassau",
    "description": {
-    "en": "Wear pajamas for a festive evening with activities, a Grinch photo op, scavenger hunt, snowflake craft, hot chocolate and cookies, followed by a 7:00 PM screening of The Grinch (2018).",
-    "es": "Ven en pijama para una velada festiva con actividades, una foto con el Grinch, una búsqueda del tesoro, una manualidad de copo de nieve, chocolate caliente y galletas, seguida de la proyección de El Grinch (2018) a las 7:00 p. m.",
-    "fr": "Venez en pyjama pour une soirée festive avec des activités, une photo avec le Grinch, une chasse au trésor, un bricolage de flocon de neige, du chocolat chaud et des biscuits, suivie de la projection du Grinch (2018) à 19 h.",
-    "ja": "パジャマを着て参加し、グリンチとの写真撮影、宝探し、雪の結晶クラフト、ホットチョコレートとクッキーを楽しんだ後、午後7時から映画『グリンチ』（2018年）を鑑賞します。",
-    "ko": "파자마를 입고 참석해 그린치와 사진 촬영, 보물찾기, 눈송이 만들기, 핫초콜릿과 쿠키를 즐긴 뒤 오후 7시에 영화 《그린치》(2018)를 관람합니다.",
-    "zh": "穿上睡衣参加这个节日之夜，活动包括与格林奇合影、寻宝游戏、雪花手工、热巧克力和饼干，随后于晚上7点放映电影《格林奇》（2018）。"
+    "en": "Wear your favorite pajamas for holiday activities, a Grinch photo opportunity and scavenger hunt, a snowflake craft, and a hot chocolate and cookie bar, followed by a screening of The Grinch (2018) at 7:00 PM. Doors open at 5:30 PM, with activities from 6:00 to 7:00 PM.",
+    "es": "Ponte tu pijama favorito para actividades festivas, una foto con el Grinch y una búsqueda del tesoro, una manualidad de copo de nieve y una barra de chocolate caliente y galletas, seguidas de la proyección de El Grinch (2018) a las 7:00 p. m. Las puertas abren a las 5:30 p. m. y las actividades son de 6:00 a 7:00 p. m.",
+    "fr": "Portez votre pyjama préféré pour des activités de fête, une photo avec le Grinch et une chasse au trésor, un bricolage de flocon de neige et un bar à chocolat chaud et biscuits, suivis de la projection du Grinch (2018) à 19 h. Les portes ouvrent à 17 h 30 et les activités ont lieu de 18 h à 19 h.",
+    "ja": "お気に入りのパジャマを着て、ホリデーのアクティビティ、グリンチとの写真撮影や宝探し、雪の結晶クラフト、ホットチョコレートとクッキーバーを楽しみ、午後7時から映画『グリンチ』（2018年）を上映します。開場は午後5時30分、アクティビティは午後6時から7時までです。",
+    "ko": "좋아하는 파자마를 입고 홀리데이 활동, 그린치와의 사진 촬영과 보물찾기, 눈송이 만들기, 핫초콜릿과 쿠키 바를 즐긴 뒤 오후 7시에 영화 《그린치》(2018)를 관람하세요. 입장은 오후 5시 30분부터이며 활동은 오후 6시부터 7시까지 진행됩니다.",
+    "zh": "穿上你最喜欢的睡衣，参加节日活动、与格林奇合影和寻宝、制作雪花手工，并享用热巧克力和饼干吧，随后于晚上7点放映电影《绿毛怪格林奇》（2018）。下午5:30开门，活动时间为下午6点至7点。"
    },
    "endDate": null,
    "genre": "holiday",
@@ -2169,16 +231,16 @@
    "lat": null,
    "lng": null,
    "neighborhood": null,
-   "priceAmount": null,
+   "priceAmount": 2,
    "priceText": {
-    "en": "Price not stated",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金は記載なし",
-    "ko": "가격 미표시",
-    "zh": "价格未注明"
+    "en": "$2",
+    "es": "2 $",
+    "fr": "2 $",
+    "ja": "2ドル",
+    "ko": "2달러",
+    "zh": "2美元"
    },
-   "priceType": "unknown",
+   "priceType": "paid",
    "sourceName": "content.govdelivery.com",
    "sourceUrl": "https://content.govdelivery.com/accounts/NYNASSAUCO/bulletins/43646fe",
    "startDate": "2026-12-18",
@@ -2207,12 +269,12 @@
    "ageMin": null,
    "area": "Queens",
    "description": {
-    "en": "This festive holiday market is packed with fun for all ages, with Christmas trees, fresh wreaths, hot cocoa, holiday gnomes, candy, and gingerbread houses. Kids can write a letter to Santa at the market, and families can try Grinch raffles and browse poinsettias in the Farm Store.",
-    "es": "Este festivo mercado navideño está lleno de diversión para todas las edades, con árboles de Navidad, coronas frescas, chocolate caliente, gnomos navideños, dulces y casas de pan de jengibre. Los niños pueden escribir una carta a Santa en el mercado, y las familias pueden participar en rifas del Grinch y ver flores de Pascua en la Farm Store.",
-    "fr": "Ce marché des fêtes festif regorge d'activités pour tous les âges, avec des sapins de Noël, des couronnes fraîches, du chocolat chaud, des gnomes des fêtes, des bonbons et des maisons en pain d'épices. Les enfants peuvent écrire une lettre au Père Noël sur le marché, et les familles peuvent participer aux tombolas du Grinch et découvrir les poinsettias dans la Farm Store.",
-    "ja": "この祝祭的なホリデーマーケットは全年齢が楽しめる内容で、クリスマスツリーや生のリース、ホットココア、ホリデーノーム、キャンディー、ジンジャーブレッドハウスがあります。子どもたちは会場でサンタへの手紙を書くことができ、家族でグリンチの抽選に参加したり、ファームストアでポインセチアを見たりできます。",
-    "ko": "이 축제 분위기의 홀리데이 마켓은 크리스마스트리, 신선한 리스, 핫코코아, 홀리데이 노움, 사탕, 진저브레드 하우스 등 전 연령이 즐길 수 있는 재미로 가득합니다. 아이들은 마켓에서 산타에게 편지를 쓸 수 있고, 가족들은 그린치 추첨에 참여하거나 팜 스토어에서 포인세티아를 둘러볼 수 있습니다.",
-    "zh": "这个喜庆的节日市场适合所有年龄，有圣诞树、新鲜花环、热可可、节日小精灵、糖果和姜饼屋。孩子们可以在市场上给圣诞老人写信，家庭还可以参加格林奇抽奖，并在农场商店挑选一品红。"
+    "en": "This festive holiday market is packed with fun for all ages, with Christmas trees, fresh wreaths, hot cocoa, holiday gnomes, candy and gingerbread houses. Kids can write a letter to Santa right at the market.",
+    "es": "Este festivo mercado navideño está lleno de diversión para todas las edades, con árboles de Navidad, coronas frescas, chocolate caliente, gnomos navideños, dulces y casas de pan de jengibre. Los niños pueden escribir una carta a Santa en el mercado.",
+    "fr": "Ce marché des fêtes festif regorge de divertissements pour tous les âges, avec des sapins de Noël, des couronnes fraîches, du chocolat chaud, des gnomes des fêtes, des bonbons et des maisons en pain d'épices. Les enfants peuvent écrire une lettre au Père Noël sur place.",
+    "ja": "全年齢で楽しめるお祝いのホリデーマーケットで、クリスマスツリーやリース、ホットココア、ホリデーノーム、キャンディー、ジンジャーブレッドハウスが並びます。子どもたちはマーケットでサンタへの手紙を書くことができます。",
+    "ko": "전 연령이 즐길 수 있는 이 홀리데이 마켓에는 크리스마스 트리, 신선한 리스, 핫 코코아, 홀리데이 노움, 사탕, 진저브레드 하우스가 있습니다. 아이들은 마켓에서 산타에게 편지를 쓸 수 있습니다.",
+    "zh": "这个节日市集适合所有年龄，有圣诞树、新鲜花环、热可可、节日小矮人、糖果和姜饼屋。孩子们可以在市集里给圣诞老人写信。"
    },
    "endDate": null,
    "genre": "holiday",
@@ -2222,12 +284,12 @@
    "neighborhood": null,
    "priceAmount": null,
    "priceText": {
-    "en": "",
-    "es": "",
-    "fr": "",
-    "ja": "",
-    "ko": "",
-    "zh": ""
+    "en": "Price unknown",
+    "es": "Precio desconocido",
+    "fr": "Prix inconnu",
+    "ja": "料金不明",
+    "ko": "가격 알 수 없음",
+    "zh": "价格未知"
    },
    "priceType": "unknown",
    "sourceName": "www.queensfarm.org",
@@ -2240,7 +302,7 @@
     "fr": "Marché des fêtes",
     "ja": "ホリデーマーケット",
     "ko": "홀리데이 마켓",
-    "zh": "节日市场"
+    "zh": "节日市集"
    },
    "venue": "Queens County Farm Museum"
   },
@@ -2345,6 +407,210 @@
     "zh": "长岛儿童博物馆友好时段"
    },
    "venue": "Long Island Children's Museum"
+  },
+  {
+   "address": null,
+   "ageLabel": {
+    "en": "Ages 0–5",
+    "es": "De 0 a 5 años",
+    "fr": "De 0 à 5 ans",
+    "ja": "0〜5歳",
+    "ko": "0~5세",
+    "zh": "0–5岁"
+   },
+   "ageMax": 5,
+   "ageMin": 0,
+   "area": "Brooklyn",
+   "description": {
+    "en": "Join the East Flatbush branch for story and play time. We are so excited to share some of our favorite tales and songs with you!",
+    "es": "Únete a la sucursal de East Flatbush para un tiempo de cuentos y juego. ¡Estamos muy emocionados de compartir algunos de nuestros cuentos y canciones favoritos contigo!",
+    "fr": "Rejoignez la succursale d'East Flatbush pour un moment d'histoires et de jeux. Nous sommes ravis de partager avec vous certains de nos contes et chansons préférés !",
+    "ja": "East Flatbush分館で物語と遊びの時間をお楽しみください。お気に入りの物語や歌を皆さんと分かち合えることをとても楽しみにしています！",
+    "ko": "East Flatbush 지점에서 이야기와 놀이 시간을 함께하세요. 좋아하는 이야기와 노래를 여러분과 나눌 수 있어 매우 기쁩니다!",
+    "zh": "来 East Flatbush 分馆参加故事与游戏时间吧。我们非常高兴能与您分享我们最喜欢的一些故事和歌曲！"
+   },
+   "endDate": null,
+   "genre": "storytime",
+   "id": 330,
+   "lat": 40.67245,
+   "lng": -73.96829,
+   "neighborhood": "East Flatbush",
+   "priceAmount": null,
+   "priceText": {
+    "en": "Unknown",
+    "es": "Desconocido",
+    "fr": "Inconnu",
+    "ja": "不明",
+    "ko": "알 수 없음",
+    "zh": "未知"
+   },
+   "priceType": "unknown",
+   "sourceName": "www.bklynlibrary.org",
+   "sourceUrl": "https://www.bklynlibrary.org/calendar/storyplay-east-flatbush-large-20261218-1100am",
+   "startDate": "2026-12-18",
+   "startTime": "11:00 AM",
+   "title": {
+    "en": "Storyplay",
+    "es": "Cuentos y juego",
+    "fr": "Histoires et jeux",
+    "ja": "ストーリープレイ",
+    "ko": "스토리플레이",
+    "zh": "故事游戏"
+   },
+   "venue": "Brooklyn Public Library - East Flatbush, Large Conference Room"
+  },
+  {
+   "address": null,
+   "ageLabel": {
+    "en": "Ages 0–5",
+    "es": "Edades 0–5",
+    "fr": "0 à 5 ans",
+    "ja": "0〜5歳",
+    "ko": "0~5세",
+    "zh": "0–5岁"
+   },
+   "ageMax": 5,
+   "ageMin": 0,
+   "area": "Brooklyn",
+   "description": {
+    "en": "At Cypress Hills Library, enjoy stories, songs, and rhymes for children birth to 5 years and participating caregivers.",
+    "es": "En la biblioteca Cypress Hills, disfruta de cuentos, canciones y rimas para niños desde el nacimiento hasta los 5 años y cuidadores participantes.",
+    "fr": "À la bibliothèque Cypress Hills, profitez d'histoires, de chansons et de comptines pour les enfants de la naissance à 5 ans et les accompagnateurs participants.",
+    "ja": "Cypress Hills Libraryで、生後から5歳までの子どもと参加する保護者のための物語、歌、韻文をお楽しみください。",
+    "ko": "Cypress Hills Library에서 출생부터 5세까지의 어린이와 참여 보호자를 위한 이야기, 노래, 운율을 즐기세요.",
+    "zh": "在 Cypress Hills Library，享受为出生至5岁儿童和参与的看护者准备的故事、歌曲和儿歌。"
+   },
+   "endDate": null,
+   "genre": "storytime",
+   "id": 361,
+   "lat": 40.67245,
+   "lng": -73.96829,
+   "neighborhood": "Cypress Hills",
+   "priceAmount": null,
+   "priceText": {
+    "en": "Price not listed",
+    "es": "Precio no indicado",
+    "fr": "Prix non indiqué",
+    "ja": "料金未記載",
+    "ko": "가격 미표기",
+    "zh": "未注明价格"
+   },
+   "priceType": "unknown",
+   "sourceName": "www.bklynlibrary.org",
+   "sourceUrl": "https://www.bklynlibrary.org/calendar/storytime-cypress-hills-program-20261218-1030am",
+   "startDate": "2026-12-18",
+   "startTime": "10:30 AM",
+   "title": {
+    "en": "Storytime",
+    "es": "Hora del cuento",
+    "fr": "Heure du conte",
+    "ja": "おはなし会",
+    "ko": "스토리타임",
+    "zh": "故事时间"
+   },
+   "venue": "Brooklyn Public Library - Cypress Hills"
+  },
+  {
+   "address": null,
+   "ageLabel": {
+    "en": "Families & kids",
+    "es": "Familias y niños",
+    "fr": "Familles et enfants",
+    "ja": "家族・子ども向け",
+    "ko": "가족 및 어린이",
+    "zh": "家庭和儿童"
+   },
+   "ageMax": null,
+   "ageMin": null,
+   "area": "Brooklyn",
+   "description": {
+    "en": "Experience the magic of Lightscape at Brooklyn Botanic Garden, listed for families and kids as a special event. The ticketed event runs from November 20, 2026, through January 3, 2027.",
+    "es": "Vive la magia de Lightscape en el Jardín Botánico de Brooklyn, presentado como un evento especial para familias y niños. El evento con boleto se realiza del 20 de noviembre de 2026 al 3 de enero de 2027.",
+    "fr": "Découvrez la magie de Lightscape au jardin botanique de Brooklyn, présenté comme un événement spécial pour les familles et les enfants. Cet événement sur billet a lieu du 20 novembre 2026 au 3 janvier 2027.",
+    "ja": "ブルックリン植物園で、家族・子ども向けの特別イベントとして紹介されている「Lightscape」の魅力を体験できます。このチケット制イベントは2026年11月20日から2027年1月3日まで開催されます。",
+    "ko": "브루클린 식물원에서 가족과 어린이를 위한 특별 행사로 소개된 Lightscape의 매력을 경험해 보세요. 티켓이 필요한 이 행사는 2026년 11월 20일부터 2027년 1월 3일까지 열립니다.",
+    "zh": "在布鲁克林植物园体验 Lightscape 的魅力，该活动被列为面向家庭和儿童的特别活动。这项需购票的活动于2026年11月20日至2027年1月3日举行。"
+   },
+   "endDate": null,
+   "genre": "holiday",
+   "id": 366,
+   "lat": 40.66943,
+   "lng": -73.96283,
+   "neighborhood": null,
+   "priceAmount": null,
+   "priceText": {
+    "en": "Ticketed",
+    "es": "Con boleto",
+    "fr": "Sur billet",
+    "ja": "有料（チケット制）",
+    "ko": "티켓 필요",
+    "zh": "需购票"
+   },
+   "priceType": "paid",
+   "sourceName": "www.bbg.org",
+   "sourceUrl": "https://www.bbg.org/visit/calendar",
+   "startDate": "2026-12-18",
+   "startTime": null,
+   "title": {
+    "en": "Lightscape at Brooklyn Botanic Garden",
+    "es": "Lightscape en el Jardín Botánico de Brooklyn",
+    "fr": "Lightscape au jardin botanique de Brooklyn",
+    "ja": "ブルックリン植物園の「Lightscape」",
+    "ko": "브루클린 식물원의 Lightscape",
+    "zh": "布鲁克林植物园的 Lightscape"
+   },
+   "venue": "Brooklyn Botanic Garden"
+  },
+  {
+   "address": null,
+   "ageLabel": {
+    "en": "All ages",
+    "es": "Todas las edades",
+    "fr": "Tous âges",
+    "ja": "全年齢",
+    "ko": "전 연령",
+    "zh": "所有年龄"
+   },
+   "ageMax": null,
+   "ageMin": null,
+   "area": "Nassau",
+   "description": {
+    "en": "Santa will be at Roosevelt Field in Garden City through December 24, 2026, for holiday photos. On Friday, December 18, Santa Photo hours are 10:00 AM to 9:00 PM.",
+    "es": "Santa estará en Roosevelt Field, en Garden City, hasta el 24 de diciembre de 2026 para fotos navideñas. El viernes 18 de diciembre, el horario de fotos con Santa es de 10:00 a. m. a 9:00 p. m.",
+    "fr": "Le père Noël sera à Roosevelt Field, à Garden City, jusqu'au 24 décembre 2026 pour des photos des fêtes. Le vendredi 18 décembre, les photos avec le père Noël auront lieu de 10 h à 21 h.",
+    "ja": "サンタは2026年12月24日まで、ガーデンシティのルーズベルト・フィールドでホリデー写真撮影を行います。12月18日（金）の撮影時間は午前10時から午後9時までです。",
+    "ko": "산타는 2026년 12월 24일까지 가든시티의 루스벨트 필드에서 홀리데이 사진 촬영을 진행합니다. 12월 18일 금요일 산타 사진 촬영 시간은 오전 10시부터 오후 9시까지입니다.",
+    "zh": "圣诞老人将于2026年12月24日之前在 Garden City 的 Roosevelt Field 提供节日合影。12月18日星期五，圣诞老人合影时间为上午10:00至晚上9:00。"
+   },
+   "endDate": null,
+   "genre": "holiday",
+   "id": 377,
+   "lat": 40.73655,
+   "lng": -73.61288,
+   "neighborhood": "Garden City",
+   "priceAmount": null,
+   "priceText": {
+    "en": "Price not listed",
+    "es": "Precio no indicado",
+    "fr": "Prix non indiqué",
+    "ja": "料金未掲載",
+    "ko": "가격 미표기",
+    "zh": "价格未公布"
+   },
+   "priceType": "unknown",
+   "sourceName": "www.simon.com",
+   "sourceUrl": "https://www.simon.com/mall/roosevelt-field/stores/santa-photo-experience/stream/santa-photos-6289042",
+   "startDate": "2026-12-18",
+   "startTime": "10:00 AM",
+   "title": {
+    "en": "Santa Photos at Roosevelt Field",
+    "es": "Fotos con Santa en Roosevelt Field",
+    "fr": "Photos avec le père Noël à Roosevelt Field",
+    "ja": "ルーズベルト・フィールドでのサンタとの写真撮影",
+    "ko": "루스벨트 필드 산타 사진 촬영",
+    "zh": "Roosevelt Field 圣诞老人合影"
+   },
+   "venue": "Santa Photo Experience at Roosevelt Field"
   },
   {
    "address": "One Museum Drive, Roslyn Harbor, NY 11576",
@@ -2564,12 +830,12 @@
    "ageMin": 4,
    "area": "Manhattan",
    "description": {
-    "en": "Family Art Adventures in Mandarin is a gallery experience for kids ages 4–6 at MoMA's Education Center, Mezzanine, from 10:15 to 11:15 a.m. on Saturday, December 19, 2026.",
-    "es": "Aventuras artísticas en familia en mandarín es una experiencia en galería para niños de 4 a 6 años en el Education Center, Mezzanine, de MoMA, de 10:15 a 11:15 a. m. el sábado 19 de diciembre de 2026.",
-    "fr": "Aventures artistiques en famille en mandarin est une expérience en galerie pour les enfants de 4 à 6 ans au Education Center, Mezzanine, du MoMA, de 10 h 15 à 11 h 15 le samedi 19 décembre 2026.",
-    "ja": "マンダリン語による家族アート体験は、2026年12月19日（土）午前10時15分から11時15分まで、MoMAのエデュケーションセンター・メザニンで開催される4〜6歳の子ども向けギャラリー体験です。",
-    "ko": "만다린어로 진행하는 가족 미술 체험은 2026년 12월 19일 토요일 오전 10시 15분부터 11시 15분까지 MoMA 교육센터 메자닌에서 열리는 4~6세 어린이 대상 갤러리 체험입니다.",
-    "zh": "亲子艺术探索是为4–6岁儿童举办的画廊体验活动，2026年12月19日星期六上午10:15至11:15在MoMA教育中心夹层举行。"
+    "en": "Gallery experience for kids at MoMA's Education Center, Mezzanine. Held in Mandarin for ages 4–6.",
+    "es": "Experiencia en galería para niños en el Education Center, Mezzanine, de MoMA. Se realiza en mandarín para edades de 4 a 6 años.",
+    "fr": "Expérience en galerie pour enfants à l'Education Center, Mezzanine, du MoMA. Animée en mandarin pour les 4–6 ans.",
+    "ja": "MoMAのエデュケーションセンター（メザニン）で開催される子ども向けギャラリー体験です。4〜6歳を対象にマンダリン語で行われます。",
+    "ko": "MoMA 교육 센터 메자닌에서 열리는 어린이 대상 갤러리 체험입니다. 4~6세를 대상으로 만다린어로 진행됩니다.",
+    "zh": "在MoMA教育中心夹层举行的儿童画廊体验活动。以普通话进行，面向4–6岁儿童。"
    },
    "endDate": null,
    "genre": "arts",
@@ -2583,20 +849,20 @@
     "es": "Precio desconocido",
     "fr": "Prix inconnu",
     "ja": "料金不明",
-    "ko": "가격 정보 없음",
+    "ko": "가격 미상",
     "zh": "价格未知"
    },
    "priceType": "unknown",
    "sourceName": "www.moma.org",
-   "sourceUrl": "https://www.moma.org/calendar/",
+   "sourceUrl": "https://www.moma.org/calendar/?date=2026-12-17&happening_filter=All+events",
    "startDate": "2026-12-19",
    "startTime": "10:15 AM",
    "title": {
     "en": "Family Art Adventures in Mandarin (Ages 4–6)",
-    "es": "Aventuras artísticas en familia en mandarín (edades 4–6)",
+    "es": "Aventuras artísticas familiares en mandarín (edades 4–6)",
     "fr": "Aventures artistiques en famille en mandarin (4–6 ans)",
-    "ja": "マンダリン語による家族アート体験（4〜6歳）",
-    "ko": "만다린어로 진행하는 가족 미술 체험 (4~6세)",
+    "ja": "マンダリン語によるファミリー・アート・アドベンチャー（4〜6歳）",
+    "ko": "만다린어로 진행하는 가족 미술 탐험 (4~6세)",
     "zh": "亲子艺术探索（4–6岁）"
    },
    "venue": "MoMA"
@@ -2604,23 +870,23 @@
   {
    "address": null,
    "ageLabel": {
-    "en": "For families",
-    "es": "Para familias",
-    "fr": "Pour les familles",
-    "ja": "家族向け",
-    "ko": "가족 대상",
-    "zh": "适合家庭"
+    "en": "For kids",
+    "es": "Para niños",
+    "fr": "Pour les enfants",
+    "ja": "子ども向け",
+    "ko": "어린이 대상",
+    "zh": "儿童"
    },
    "ageMax": null,
    "ageMin": null,
    "area": "Manhattan",
    "description": {
-    "en": "Family Art Making: Shape Architects takes place at MoMA from 11:00 a.m. to 4:00 p.m. on Saturday, December 19, 2026.",
-    "es": "Arte en familia: Arquitectos de formas se realiza en MoMA de 11:00 a. m. a 4:00 p. m. el sábado 19 de diciembre de 2026.",
-    "fr": "Art en famille : Architectes des formes a lieu au MoMA de 11 h à 16 h le samedi 19 décembre 2026.",
-    "ja": "家族アート制作：形の建築家は、2026年12月19日（土）午前11時から午後4時までMoMAで開催されます。",
-    "ko": "가족 미술 만들기: 모양 건축가는 2026년 12월 19일 토요일 오전 11시부터 오후 4시까지 MoMA에서 열립니다.",
-    "zh": "家庭艺术创作：形状建筑师于2026年12月19日星期六上午11:00至下午4:00在MoMA举行。"
+    "en": "Workshop for kids at MoMA's Education Center, Mezzanine. Family art making session titled Shape Architects.",
+    "es": "Taller para niños en el Education Center, Mezzanine, de MoMA. Sesión familiar de creación artística titulada Arquitectos de formas.",
+    "fr": "Atelier pour enfants à l'Education Center, Mezzanine, du MoMA. Séance de création artistique en famille intitulée Architectes des formes.",
+    "ja": "MoMAのエデュケーションセンター（メザニン）で開催される子ども向けワークショップです。「シェイプ・アーキテクト」と題した家族向けアート制作セッションです。",
+    "ko": "MoMA 교육 센터 메자닌에서 열리는 어린이 대상 워크숍입니다. '모양 건축가'라는 제목의 가족 미술 만들기 세션입니다.",
+    "zh": "在MoMA教育中心夹层举行的儿童工作坊。题为“形状建筑师”的家庭艺术创作活动。"
    },
    "endDate": null,
    "genre": "arts",
@@ -2634,19 +900,19 @@
     "es": "Precio desconocido",
     "fr": "Prix inconnu",
     "ja": "料金不明",
-    "ko": "가격 정보 없음",
+    "ko": "가격 미상",
     "zh": "价格未知"
    },
    "priceType": "unknown",
    "sourceName": "www.moma.org",
-   "sourceUrl": "https://www.moma.org/calendar/",
+   "sourceUrl": "https://www.moma.org/calendar/?date=2026-12-17&happening_filter=All+events",
    "startDate": "2026-12-19",
    "startTime": "11:00 AM",
    "title": {
     "en": "Family Art Making: Shape Architects",
-    "es": "Arte en familia: Arquitectos de formas",
-    "fr": "Art en famille : Architectes des formes",
-    "ja": "家族アート制作：形の建築家",
+    "es": "Creación artística familiar: Arquitectos de formas",
+    "fr": "Création artistique en famille : Architectes des formes",
+    "ja": "ファミリー・アート・メイキング：シェイプ・アーキテクト",
     "ko": "가족 미술 만들기: 모양 건축가",
     "zh": "家庭艺术创作：形状建筑师"
    },
@@ -2655,38 +921,38 @@
   {
    "address": null,
    "ageLabel": {
-    "en": "Ages 7 and up",
-    "es": "Desde los 7 años",
-    "fr": "À partir de 7 ans",
+    "en": "Ages 7+",
+    "es": "7 años o más",
+    "fr": "7 ans et plus",
     "ja": "7歳以上",
     "ko": "7세 이상",
-    "zh": "7岁及以上"
+    "zh": "7岁以上"
    },
    "ageMax": null,
    "ageMin": 7,
    "area": "Manhattan",
    "description": {
-    "en": "Gallery experience for kids ages 7 and up at MoMA's Education Center, Floor 1, held in Mandarin.",
-    "es": "Experiencia en galería para niños desde los 7 años en el Education Center, planta 1, del MoMA, realizada en mandarín.",
-    "fr": "Expérience en galerie pour les enfants dès 7 ans à l'Education Center, 1er étage, du MoMA, en mandarin.",
-    "ja": "MoMAのエデュケーションセンター、1階で開催される、7歳以上の子ども向けの中国語（マンダリン）によるギャラリー体験です。",
-    "ko": "MoMA 교육 센터 1층에서 만다린어로 진행되는 7세 이상 어린이 대상 갤러리 체험입니다.",
-    "zh": "在MoMA教育中心1层举行的普通话展厅体验，面向7岁及以上儿童。"
+    "en": "A family art adventure in Mandarin for kids ages 7 and up at MoMA.",
+    "es": "Una aventura artística familiar en mandarín para niños de 7 años o más en MoMA.",
+    "fr": "Une aventure artistique en famille en mandarin pour les enfants de 7 ans et plus au MoMA.",
+    "ja": "MoMAで行われる、7歳以上の子ども向けマンダリン語の家族アート体験です。",
+    "ko": "MoMA에서 열리는 7세 이상 어린이를 위한 만다린어 가족 미술 탐험입니다.",
+    "zh": "在MoMA举行的普通话亲子艺术探索，面向7岁及以上儿童。"
    },
    "endDate": null,
-   "genre": "arts",
+   "genre": "museum",
    "id": 252,
    "lat": 40.76108,
    "lng": -73.97715,
    "neighborhood": null,
    "priceAmount": null,
    "priceText": {
-    "en": "Price not stated",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金未記載",
-    "ko": "가격 미표시",
-    "zh": "未注明价格"
+    "en": "Price unknown",
+    "es": "Precio desconocido",
+    "fr": "Prix inconnu",
+    "ja": "料金不明",
+    "ko": "가격 미상",
+    "zh": "价格未知"
    },
    "priceType": "unknown",
    "sourceName": "www.moma.org",
@@ -2695,11 +961,11 @@
    "startTime": "12:00 PM",
    "title": {
     "en": "Family Art Adventures in Mandarin (Ages 7+)",
-    "es": "Aventuras artísticas en familia en mandarín (desde los 7 años)",
-    "fr": "Aventures artistiques en famille en mandarin (dès 7 ans)",
-    "ja": "中国語（マンダリン）での親子アート探検（7歳以上）",
+    "es": "Aventuras artísticas familiares en mandarín (7 años o más)",
+    "fr": "Aventures artistiques en famille en mandarin (7 ans et plus)",
+    "ja": "マンダリン語の家族アート体験（7歳以上）",
     "ko": "만다린어 가족 미술 탐험 (7세 이상)",
-    "zh": "普通话亲子艺术探索（7岁及以上）"
+    "zh": "普通话亲子艺术探索（7岁以上）"
    },
    "venue": "MoMA"
   },
@@ -2811,7 +1077,7 @@
     "en": "Children and families",
     "es": "Niños y familias",
     "fr": "Enfants et familles",
-    "ja": "子どもと家族",
+    "ja": "子どもと家族向け",
     "ko": "어린이와 가족",
     "zh": "儿童和家庭"
    },
@@ -2819,12 +1085,12 @@
    "ageMin": null,
    "area": "Bronx",
    "description": {
-    "en": "Make your own gift wrap and wrap a present for someone you care about during the Bronx Children's Museum's December 15–19 weekly activities. On Saturday, December 19, join the gift wrapping contest.",
-    "es": "Crea tu propio papel de regalo y envuelve un presente para alguien especial durante las actividades semanales del 15 al 19 de diciembre en el Bronx Children's Museum. El sábado 19 de diciembre, participa en el concurso de envoltura de regalos.",
-    "fr": "Créez votre propre papier cadeau et emballez un présent pour une personne qui vous est chère lors des activités hebdomadaires du 15 au 19 décembre au Bronx Children's Museum. Le samedi 19 décembre, participez au concours d'emballage de cadeaux.",
-    "ja": "Bronx Children's Museumの12月15日から19日までの週間アクティビティで、自分だけの包装紙を作り、大切な人へのプレゼントを包みます。12月19日土曜日にはギフト包装コンテストに参加できます。",
-    "ko": "Bronx Children's Museum의 12월 15일부터 19일까지 진행되는 주간 활동에서 나만의 포장지를 만들고 소중한 사람을 위한 선물을 포장해 보세요. 12월 19일 토요일에는 선물 포장 대회에 참여할 수 있습니다.",
-    "zh": "在 Bronx Children's Museum 12月15日至19日的每周活动中，制作自己的包装纸，为关心的人包装礼物。12月19日星期六还可以参加礼品包装比赛。"
+    "en": "Make your own gift wrap at the Bronx Children's Museum during the December 15–19 weekly activities, with a gift wrapping competition on Saturday, December 19. It is a chance to wrap a present for someone you care about for the holidays.",
+    "es": "Crea tu propio papel de regalo en el Bronx Children's Museum durante las actividades semanales del 15 al 19 de diciembre, con un concurso de envoltura de regalos el sábado 19 de diciembre. Es una oportunidad para envolver un regalo para alguien especial durante las fiestas.",
+    "fr": "Créez votre propre papier cadeau au Bronx Children's Museum lors des activités hebdomadaires du 15 au 19 décembre, avec un concours d'emballage de cadeaux le samedi 19 décembre. C'est l'occasion d'emballer un cadeau pour une personne qui vous est chère pendant les fêtes.",
+    "ja": "ブロンクス子ども博物館で、12月15日から19日までの週間アクティビティとして自分だけのギフトラッピングを作り、12月19日（土）にはギフトラッピングコンテストが開かれます。大切な人へのプレゼントをホリデーシーズンに合わせて包む機会です。",
+    "ko": "브롱크스 어린이 박물관에서 12월 15일부터 19일까지 진행되는 주간 활동으로 직접 선물 포장지를 만들고, 12월 19일 토요일 선물 포장 대회에 참여하세요. 소중한 사람을 위한 선물을 연휴 시즌에 맞춰 포장할 기회입니다.",
+    "zh": "在布朗克斯儿童博物馆12月15日至19日的每周活动中，亲手制作礼品包装纸，并参加12月19日星期六的礼品包装比赛。这是为你在意的人包装节日礼物的好机会。"
    },
    "endDate": null,
    "genre": "holiday",
@@ -2850,32 +1116,491 @@
     "en": "Gift Wrapping",
     "es": "Envoltura de regalos",
     "fr": "Emballage de cadeaux",
-    "ja": "ギフトラッピング",
-    "ko": "선물 포장",
-    "zh": "礼品包装"
+    "ja": "ギフトラッピング作り",
+    "ko": "선물 포장 만들기",
+    "zh": "礼品包装制作"
    },
    "venue": "Bronx Children's Museum"
   },
   {
-   "address": "11 Davis Ave., Garden City, NY 11530",
+   "address": null,
    "ageLabel": {
-    "en": "Members",
-    "es": "Miembros",
-    "fr": "Membres",
-    "ja": "会員",
-    "ko": "회원",
-    "zh": "会员"
+    "en": "All ages",
+    "es": "Todas las edades",
+    "fr": "Tous âges",
+    "ja": "全年齢",
+    "ko": "전 연령",
+    "zh": "所有年龄"
+   },
+   "ageMax": null,
+   "ageMin": null,
+   "area": "Manhattan",
+   "description": {
+    "en": "Join Dylan's Candy Bar at Hudson Yards for a festive gingerbread house decorating experience on December 19-20, 2026. It includes a half-size paint can of candy and a complimentary ticket to Vessel.",
+    "es": "Únase a Dylan's Candy Bar en Hudson Yards para una festiva experiencia de decoración de casas de jengibre el 19 y 20 de diciembre de 2026. Incluye una lata de pintura de tamaño medio con dulces y una entrada gratuita a Vessel.",
+    "fr": "Rejoignez Dylan's Candy Bar à Hudson Yards pour une expérience festive de décoration de maison en pain d'épice les 19 et 20 décembre 2026. Elle comprend un pot de peinture demi-format rempli de bonbons et un billet gratuit pour Vessel.",
+    "ja": "2026年12月19日〜20日にHudson Yardsで、Dylan's Candy Barと一緒に festive なジンジャーブレッドハウスデコレーションを楽しめます。ハーフサイズのペイント缶入りのキャンディとVesselの無料チケットが含まれます。",
+    "ko": "2026년 12월 19~20일 Hudson Yards에서 Dylan's Candy Bar와 함께 축제 분위기의 진저브레드 하우스 꾸미기 체험을 즐기세요. 하프 사이즈 페인트 캔에 담긴 사탕과 Vessel 무료 티켓이 포함됩니다.",
+    "zh": "2026年12月19日至20日，在 Hudson Yards 与 Dylan's Candy Bar 一起参加节日姜饼屋装饰体验。活动包括一罐半尺寸油漆罐装糖果和一张 Vessel 免费门票。"
+   },
+   "endDate": null,
+   "genre": "holiday",
+   "id": 346,
+   "lat": 40.75431,
+   "lng": -74.00119,
+   "neighborhood": "Hudson Yards",
+   "priceAmount": null,
+   "priceText": {
+    "en": "Price not stated",
+    "es": "Precio no indicado",
+    "fr": "Prix non indiqué",
+    "ja": "料金未記載",
+    "ko": "가격 미표시",
+    "zh": "未注明价格"
+   },
+   "priceType": "unknown",
+   "sourceName": "www.hudsonyardsnewyork.com",
+   "sourceUrl": "https://www.hudsonyardsnewyork.com/events/here-comes-santa/",
+   "startDate": "2026-12-19",
+   "startTime": null,
+   "title": {
+    "en": "Gingerbread House Decorating with Dylan's Candy Bar",
+    "es": "Decoración de casas de jengibre con Dylan's Candy Bar",
+    "fr": "Décoration de maison en pain d'épice avec Dylan's Candy Bar",
+    "ja": "Dylan's Candy Barでのジンジャーブレッドハウスデコレーション",
+    "ko": "Dylan's Candy Bar와 함께하는 진저브레드 하우스 꾸미기",
+    "zh": "与 Dylan's Candy Bar 一起装饰姜饼屋"
+   },
+   "venue": "Dylan's Candy Bar at Hudson Yards"
+  },
+  {
+   "address": null,
+   "ageLabel": {
+    "en": "Families",
+    "es": "Familias",
+    "fr": "Familles",
+    "ja": "家族向け",
+    "ko": "가족",
+    "zh": "家庭"
+   },
+   "ageMax": null,
+   "ageMin": null,
+   "area": "Queens",
+   "description": {
+    "en": "Members can join Explainers for a weekend of Family Lab exploring the science of light. Participants will create stained-glass-inspired mosaic sun catchers.",
+    "es": "Los miembros pueden unirse a los Explainers en un fin de semana de Family Lab para explorar la ciencia de la luz. Los participantes crearán atrapasoles de mosaico inspirados en vitrales.",
+    "fr": "Les membres peuvent rejoindre les Explainers pour un week-end de Family Lab consacré à la science de la lumière. Les participants créeront des attrape-soleil en mosaïque inspirés des vitraux.",
+    "ja": "会員は、光の科学を探る週末のファミリーラボで解説員と一緒に活動できます。ステンドグラス風のモザイク・サンキャッチャーを作ります。",
+    "ko": "회원은 빛의 과학을 탐구하는 주말 패밀리 랩에서 익스플레이너와 함께 활동할 수 있습니다. 참가자는 스테인드글라스에서 영감을 받은 모자이크 선캐처를 만듭니다.",
+    "zh": "会员可以与讲解员一起参加周末家庭实验室，探索光的科学。参与者将制作受彩色玻璃启发的马赛克阳光捕捉器。"
+   },
+   "endDate": null,
+   "genre": "museum",
+   "id": 349,
+   "lat": 40.74747,
+   "lng": -73.85178,
+   "neighborhood": null,
+   "priceAmount": null,
+   "priceText": {
+    "en": "Price not stated",
+    "es": "Precio no indicado",
+    "fr": "Prix non indiqué",
+    "ja": "料金未記載",
+    "ko": "가격 미표시",
+    "zh": "价格未注明"
+   },
+   "priceType": "unknown",
+   "sourceName": "nysci.org",
+   "sourceUrl": "https://nysci.org/nysci-events/sunday-family-zone-",
+   "startDate": "2026-12-19",
+   "startTime": "11:00 AM",
+   "title": {
+    "en": "Sunday Family Lab",
+    "es": "Laboratorio familiar dominical",
+    "fr": "Laboratoire familial du dimanche",
+    "ja": "サンデー・ファミリー・ラボ",
+    "ko": "일요일 패밀리 랩",
+    "zh": "周日家庭实验室"
+   },
+   "venue": "New York Hall of Science (NYSCI)"
+  },
+  {
+   "address": "312 Beach 54 Street",
+   "ageLabel": {
+    "en": "All ages",
+    "es": "Todas las edades",
+    "fr": "Tous les âges",
+    "ja": "全年齢",
+    "ko": "전 연령",
+    "zh": "所有年龄"
+   },
+   "ageMax": null,
+   "ageMin": null,
+   "area": "Queens",
+   "description": {
+    "en": "Part of Queens Public Library’s It’s Time for Kind 2026, offering programs for all ages inspired by the theme Be Kind to Our Planet. This Sweater Hat program is held in person at Arverne.",
+    "es": "Parte de It’s Time for Kind 2026 de Queens Public Library, con programas para todas las edades inspirados en el tema Be Kind to Our Planet. Este programa Sweater Hat se realiza en persona en Arverne.",
+    "fr": "Dans le cadre de It’s Time for Kind 2026 de la Queens Public Library, avec des programmes pour tous les âges inspirés par le thème Be Kind to Our Planet. Ce programme Sweater Hat a lieu en personne à Arverne.",
+    "ja": "クイーンズ公共図書館の「It's Time for Kind 2026」の一環で、「地球に優しく」をテーマにした全年齢向けプログラムです。この「Sweater Hat」プログラムはArverneで対面開催されます。",
+    "ko": "Queens Public Library의 It's Time for Kind 2026의 일부로, 'Be Kind to Our Planet' 주제에 영감을 받은 전 연령 대상 프로그램입니다. Sweater Hat 프로그램은 Arverne에서 대면으로 진행됩니다.",
+    "zh": "这是皇后区公共图书馆“It's Time for Kind 2026”的一部分，活动面向所有年龄，主题为“善待我们的地球”。“Sweater Hat”活动在 Arverne 线下举行。"
+   },
+   "endDate": null,
+   "genre": "other",
+   "id": 355,
+   "lat": 40.7078,
+   "lng": -73.79455,
+   "neighborhood": "Arverne",
+   "priceAmount": null,
+   "priceText": {
+    "en": "Price unknown",
+    "es": "Precio desconocido",
+    "fr": "Prix inconnu",
+    "ja": "料金不明",
+    "ko": "가격 미상",
+    "zh": "价格未知"
+   },
+   "priceType": "unknown",
+   "sourceName": "connect.queenslibrary.org",
+   "sourceUrl": "https://connect.queenslibrary.org/17931",
+   "startDate": "2026-12-19",
+   "startTime": "11:00 AM",
+   "title": {
+    "en": "Sweater Hat",
+    "es": "Gorro de suéter",
+    "fr": "Chapeau en pull",
+    "ja": "セーターハット",
+    "ko": "스웨터 모자",
+    "zh": "毛衣帽"
+   },
+   "venue": "Queens Public Library - Arverne"
+  },
+  {
+   "address": "54-22 Skillman Avenue",
+   "ageLabel": {
+    "en": "Ages 5–8",
+    "es": "5 a 8 años",
+    "fr": "5 à 8 ans",
+    "ja": "5〜8歳",
+    "ko": "5~8세",
+    "zh": "5–8岁"
+   },
+   "ageMax": 8,
+   "ageMin": 5,
+   "area": "Queens",
+   "description": {
+    "en": "Kids ages 5-8 and their families are invited to join this interactive storytelling series at Woodside Library. It is part of Queens Public Library’s It’s Time for Kind 2026.",
+    "es": "Se invita a niños de 5 a 8 años y a sus familias a participar en esta serie interactiva de narración en Woodside Library. Forma parte de It’s Time for Kind 2026 de Queens Public Library.",
+    "fr": "Les enfants de 5 à 8 ans et leurs familles sont invités à cette série interactive de contes à la Woodside Library. Elle fait partie de It’s Time for Kind 2026 de la Queens Public Library.",
+    "ja": "5〜8歳の子どもとその家族を対象に、Woodside Libraryで開催される参加型ストーリーテリングシリーズです。クイーンズ公共図書館の「It's Time for Kind 2026」の一環です。",
+    "ko": "5~8세 어린이와 가족을 Woodside Library에서 열리는 이 참여형 스토리텔링 시리즈에 초대합니다. Queens Public Library의 It's Time for Kind 2026의 일부입니다.",
+    "zh": "邀请5–8岁儿童及其家人参加在 Woodside Library 举行的互动讲故事系列活动。这是皇后区公共图书馆“It's Time for Kind 2026”的一部分。"
+   },
+   "endDate": null,
+   "genre": "storytime",
+   "id": 356,
+   "lat": 40.7078,
+   "lng": -73.79455,
+   "neighborhood": "Woodside",
+   "priceAmount": null,
+   "priceText": {
+    "en": "Price unknown",
+    "es": "Precio desconocido",
+    "fr": "Prix inconnu",
+    "ja": "料金不明",
+    "ko": "가격 미상",
+    "zh": "价格未知"
+   },
+   "priceType": "unknown",
+   "sourceName": "connect.queenslibrary.org",
+   "sourceUrl": "https://connect.queenslibrary.org/17931",
+   "startDate": "2026-12-19",
+   "startTime": "3:00 PM",
+   "title": {
+    "en": "Terrific Tales from Ancient Traditions: Storytelling for Kids Ages 5-8",
+    "es": "Cuentos fantásticos de tradiciones antiguas: narración para niños de 5 a 8 años",
+    "fr": "Contes formidables des traditions anciennes : contes pour enfants de 5 à 8 ans",
+    "ja": "古代の伝統からの素敵な物語：5〜8歳の子ども向けストーリーテリング",
+    "ko": "고대 전통에서 온 멋진 이야기: 5~8세 어린이를 위한 스토리텔링",
+    "zh": "来自古老传统的精彩故事：面向5–8岁儿童的讲故事活动"
+   },
+   "venue": "Queens Public Library - Woodside"
+  },
+  {
+   "address": "78-60 73 Place",
+   "ageLabel": {
+    "en": "Ages 5–8",
+    "es": "5 a 8 años",
+    "fr": "5 à 8 ans",
+    "ja": "5〜8歳",
+    "ko": "5~8세",
+    "zh": "5–8岁"
+   },
+   "ageMax": 8,
+   "ageMin": 5,
+   "area": "Queens",
+   "description": {
+    "en": "Kids ages 5-8 and their families are invited to join this interactive storytelling series at Glendale. It is part of Queens Public Library’s It’s Time for Kind 2026.",
+    "es": "Se invita a niños de 5 a 8 años y a sus familias a participar en esta serie interactiva de narración en Glendale. Forma parte de It’s Time for Kind 2026 de Queens Public Library.",
+    "fr": "Les enfants de 5 à 8 ans et leurs familles sont invités à cette série interactive de contes à Glendale. Elle fait partie de It’s Time for Kind 2026 de la Queens Public Library.",
+    "ja": "5〜8歳の子どもとその家族を対象に、Glendaleで開催される参加型ストーリーテリングシリーズです。クイーンズ公共図書館の「It's Time for Kind 2026」の一環です。",
+    "ko": "5~8세 어린이와 가족을 Glendale에서 열리는 이 참여형 스토리텔링 시리즈에 초대합니다. Queens Public Library의 It's Time for Kind 2026의 일부입니다.",
+    "zh": "邀请5–8岁儿童及其家人参加在 Glendale 举行的互动讲故事系列活动。这是皇后区公共图书馆“It's Time for Kind 2026”的一部分。"
+   },
+   "endDate": null,
+   "genre": "storytime",
+   "id": 357,
+   "lat": 40.7078,
+   "lng": -73.79455,
+   "neighborhood": "Glendale",
+   "priceAmount": null,
+   "priceText": {
+    "en": "Price unknown",
+    "es": "Precio desconocido",
+    "fr": "Prix inconnu",
+    "ja": "料金不明",
+    "ko": "가격 미상",
+    "zh": "价格未知"
+   },
+   "priceType": "unknown",
+   "sourceName": "connect.queenslibrary.org",
+   "sourceUrl": "https://connect.queenslibrary.org/17931",
+   "startDate": "2026-12-19",
+   "startTime": "3:00 PM",
+   "title": {
+    "en": "Terrific Tales from Ancient Traditions: Storytelling for Kids Ages 5-8",
+    "es": "Cuentos fantásticos de tradiciones antiguas: narración para niños de 5 a 8 años",
+    "fr": "Contes formidables des traditions anciennes : contes pour enfants de 5 à 8 ans",
+    "ja": "古代の伝統からの素敵な物語：5〜8歳の子ども向けストーリーテリング",
+    "ko": "고대 전통에서 온 멋진 이야기: 5~8세 어린이를 위한 스토리텔링",
+    "zh": "来自古老传统的精彩故事：面向5–8岁儿童的讲故事活动"
+   },
+   "venue": "Queens Public Library - Glendale"
+  },
+  {
+   "address": null,
+   "ageLabel": {
+    "en": "Ages 0–6",
+    "es": "De 0 a 6 años",
+    "fr": "De 0 à 6 ans",
+    "ja": "0〜6歳",
+    "ko": "0~6세",
+    "zh": "0–6岁"
+   },
+   "ageMax": 6,
+   "ageMin": 0,
+   "area": "Manhattan",
+   "description": {
+    "en": "Test your weaving skills by threading tassels through each end of a paper scarf at the Children's Museum of Manhattan.",
+    "es": "Pon a prueba tus habilidades de tejido pasando borlas por cada extremo de una bufanda de papel en el Children's Museum of Manhattan.",
+    "fr": "Testez vos compétences en tissage en enfilant des pompons à chaque extrémité d'une écharpe en papier au Children's Museum of Manhattan.",
+    "ja": "Children's Museum of Manhattanで、紙のマフラーの両端に房を通して、織る技術を試してみましょう。",
+    "ko": "Children's Museum of Manhattan에서 종이 목도리의 양쪽 끝에 술을 꿰어 짜기 실력을 시험해 보세요.",
+    "zh": "在 Children's Museum of Manhattan，将流苏穿过纸围巾的两端，测试你的编织技巧。"
+   },
+   "endDate": null,
+   "genre": "arts",
+   "id": 368,
+   "lat": 40.78595,
+   "lng": -73.97721,
+   "neighborhood": null,
+   "priceAmount": null,
+   "priceText": {
+    "en": "Price not listed",
+    "es": "Precio no indicado",
+    "fr": "Prix non indiqué",
+    "ja": "料金未掲載",
+    "ko": "가격 미표시",
+    "zh": "价格未公布"
+   },
+   "priceType": "unknown",
+   "sourceName": "cmom.org",
+   "sourceUrl": "https://cmom.org/events/2026-12-19/",
+   "startDate": "2026-12-19",
+   "startTime": "11:00 AM",
+   "title": {
+    "en": "My Paper Scarf",
+    "es": "Mi bufanda de papel",
+    "fr": "Mon écharpe en papier",
+    "ja": "マイ・ペーパー・スカーフ",
+    "ko": "내 종이 목도리",
+    "zh": "我的纸围巾"
+   },
+   "venue": "Children's Museum of Manhattan"
+  },
+  {
+   "address": null,
+   "ageLabel": {
+    "en": "Ages 0–6",
+    "es": "De 0 a 6 años",
+    "fr": "De 0 à 6 ans",
+    "ja": "0〜6歳",
+    "ko": "0~6세",
+    "zh": "0–6岁"
+   },
+   "ageMax": 6,
+   "ageMin": 0,
+   "area": "Manhattan",
+   "description": {
+    "en": "Join us as CMOM transforms into a sprawling winter city entirely created by you at the Children's Museum of Manhattan.",
+    "es": "Únete a nosotros mientras CMOM se transforma en una extensa ciudad invernal creada completamente por ti en el Children's Museum of Manhattan.",
+    "fr": "Rejoignez-nous pendant que CMOM se transforme en une vaste ville hivernale entièrement créée par vous au Children's Museum of Manhattan.",
+    "ja": "Children's Museum of Manhattanが、みなさんが作る広大な冬の街へと変身します。ぜひご参加ください。",
+    "ko": "Children's Museum of Manhattan에서 CMOM이 여러분이 직접 만드는 넓은 겨울 도시로 변신합니다. 함께해 주세요.",
+    "zh": "欢迎参加，CMOM 将在 Children's Museum of Manhattan 变身为一座完全由你创造的广阔冬日城市。"
+   },
+   "endDate": null,
+   "genre": "arts",
+   "id": 369,
+   "lat": 40.78595,
+   "lng": -73.97721,
+   "neighborhood": null,
+   "priceAmount": null,
+   "priceText": {
+    "en": "Price not listed",
+    "es": "Precio no indicado",
+    "fr": "Prix non indiqué",
+    "ja": "料金未掲載",
+    "ko": "가격 미표시",
+    "zh": "价格未公布"
+   },
+   "priceType": "unknown",
+   "sourceName": "cmom.org",
+   "sourceUrl": "https://cmom.org/events/2026-12-19/",
+   "startDate": "2026-12-19",
+   "startTime": "2:00 PM",
+   "title": {
+    "en": "Winter Metropolis",
+    "es": "Metrópolis de invierno",
+    "fr": "Métropole hivernale",
+    "ja": "ウィンター・メトロポリス",
+    "ko": "윈터 메트로폴리스",
+    "zh": "冬日大都会"
+   },
+   "venue": "Children's Museum of Manhattan"
+  },
+  {
+   "address": null,
+   "ageLabel": {
+    "en": "For children and families",
+    "es": "Para niños y familias",
+    "fr": "Pour les enfants et les familles",
+    "ja": "子どもと家族向け",
+    "ko": "어린이와 가족 대상",
+    "zh": "适合儿童和家庭"
+   },
+   "ageMax": null,
+   "ageMin": null,
+   "area": "Manhattan",
+   "description": {
+    "en": "A family storytime with stories, songs and rhymes for little ones at the Stavros Niarchos Foundation Library (SNFL).",
+    "es": "Una hora de cuentos familiar con cuentos, canciones y rimas para los más pequeños en la Stavros Niarchos Foundation Library (SNFL).",
+    "fr": "Une heure du conte en famille avec des histoires, des chansons et des comptines pour les tout-petits à la Stavros Niarchos Foundation Library (SNFL).",
+    "ja": "Stavros Niarchos Foundation Library (SNFL)で、小さな子ども向けのお話、歌、童謡を楽しむファミリー・ストーリータイムです。",
+    "ko": "Stavros Niarchos Foundation Library (SNFL)에서 어린아이를 위한 이야기, 노래와 동요를 즐기는 가족 스토리타임입니다.",
+    "zh": "在 Stavros Niarchos Foundation Library (SNFL) 举办的家庭故事时间，为小朋友准备了故事、歌曲和童谣。"
+   },
+   "endDate": null,
+   "genre": "storytime",
+   "id": 370,
+   "lat": null,
+   "lng": null,
+   "neighborhood": null,
+   "priceAmount": null,
+   "priceText": {
+    "en": "Price unknown",
+    "es": "Precio desconocido",
+    "fr": "Prix inconnu",
+    "ja": "料金不明",
+    "ko": "가격 정보 없음",
+    "zh": "价格未知"
+   },
+   "priceType": "unknown",
+   "sourceName": "www.nypl.org",
+   "sourceUrl": "https://www.nypl.org/locations/snfl",
+   "startDate": "2026-12-19",
+   "startTime": "10:30 AM",
+   "title": {
+    "en": "Family Storytime: Stories, Songs and Rhymes for Little Ones",
+    "es": "Hora de cuentos familiar: cuentos, canciones y rimas para los más pequeños",
+    "fr": "Heure du conte en famille : histoires, chansons et comptines pour les tout-petits",
+    "ja": "ファミリー・ストーリータイム：小さな子ども向けのお話、歌、童謡",
+    "ko": "가족 스토리타임: 어린아이를 위한 이야기, 노래와 동요",
+    "zh": "家庭故事时间：为小朋友准备的故事、歌曲和童谣"
+   },
+   "venue": "Stavros Niarchos Foundation Library (SNFL)"
+  },
+  {
+   "address": null,
+   "ageLabel": {
+    "en": "For children and families",
+    "es": "Para niños y familias",
+    "fr": "Pour les enfants et les familles",
+    "ja": "子どもと家族向け",
+    "ko": "어린이와 가족 대상",
+    "zh": "适合儿童和家庭"
+   },
+   "ageMax": null,
+   "ageMin": null,
+   "area": "Manhattan",
+   "description": {
+    "en": "A family craft making 3D paper snowflakes at the Stavros Niarchos Foundation Library (SNFL).",
+    "es": "Una manualidad familiar para hacer copos de nieve de papel en 3D en la Stavros Niarchos Foundation Library (SNFL).",
+    "fr": "Un bricolage en famille pour créer des flocons de neige en papier 3D à la Stavros Niarchos Foundation Library (SNFL).",
+    "ja": "Stavros Niarchos Foundation Library (SNFL)で、立体的な紙の雪の結晶を作る家族向けクラフトです。",
+    "ko": "Stavros Niarchos Foundation Library (SNFL)에서 3D 종이 눈송이를 만드는 가족 공예 활동입니다.",
+    "zh": "在 Stavros Niarchos Foundation Library (SNFL) 举办的家庭手工活动，制作立体纸雪花。"
+   },
+   "endDate": null,
+   "genre": "arts",
+   "id": 371,
+   "lat": null,
+   "lng": null,
+   "neighborhood": null,
+   "priceAmount": null,
+   "priceText": {
+    "en": "Price unknown",
+    "es": "Precio desconocido",
+    "fr": "Prix inconnu",
+    "ja": "料金不明",
+    "ko": "가격 정보 없음",
+    "zh": "价格未知"
+   },
+   "priceType": "unknown",
+   "sourceName": "www.nypl.org",
+   "sourceUrl": "https://www.nypl.org/locations/snfl",
+   "startDate": "2026-12-19",
+   "startTime": "3:00 PM",
+   "title": {
+    "en": "Family Craft: 3D Paper Snowflakes",
+    "es": "Manualidad familiar: copos de nieve de papel en 3D",
+    "fr": "Bricolage en famille : flocons de neige en papier 3D",
+    "ja": "ファミリークラフト：立体的な紙の雪の結晶",
+    "ko": "가족 공예: 3D 종이 눈송이",
+    "zh": "家庭手工：立体纸雪花"
+   },
+   "venue": "Stavros Niarchos Foundation Library (SNFL)"
+  },
+  {
+   "address": "11 Davis Ave., Garden City",
+   "ageLabel": {
+    "en": "All ages",
+    "es": "Todas las edades",
+    "fr": "Tous âges",
+    "ja": "全年齢",
+    "ko": "전 연령",
+    "zh": "所有年龄"
    },
    "ageMax": null,
    "ageMin": null,
    "area": "Nassau",
    "description": {
-    "en": "A members-only hour at the Long Island Children's Museum.",
-    "es": "Una hora exclusiva para miembros en el Long Island Children's Museum.",
-    "fr": "Une heure réservée aux membres au Long Island Children's Museum.",
-    "ja": "ロングアイランド子ども博物館での会員限定の時間です。",
-    "ko": "롱아일랜드 어린이 박물관의 회원 전용 시간입니다.",
-    "zh": "长岛儿童博物馆的会员专属时段。"
+    "en": "Members Only Hour at Long Island Children’s Museum. Member Hour tickets are valid for the date of entry from 9 am to 5 pm.",
+    "es": "Hora exclusiva para miembros en el Museo de los Niños de Long Island. Los boletos de la Hora para Miembros son válidos para la fecha de entrada de 9 a. m. a 5 p. m.",
+    "fr": "Heure réservée aux membres au Long Island Children's Museum. Les billets pour l'heure des membres sont valables pour la date d'entrée de 9 h à 17 h.",
+    "ja": "ロングアイランド子ども博物館のメンバー限定アワーです。メンバーアワーのチケットは入館日の午前9時から午後5時まで有効です。",
+    "ko": "롱아일랜드 어린이 박물관의 회원 전용 시간입니다. 회원 시간 티켓은 입장일 오전 9시부터 오후 5시까지 유효합니다.",
+    "zh": "长岛儿童博物馆的会员专属时段。会员时段门票在入场当天的上午9点至下午5点有效。"
    },
    "endDate": null,
    "genre": "museum",
@@ -2886,9 +1611,9 @@
    "priceAmount": null,
    "priceText": {
     "en": "Price unknown",
-    "es": "Precio no indicado",
+    "es": "Precio desconocido",
     "fr": "Prix inconnu",
-    "ja": "料金不明",
+    "ja": "価格不明",
     "ko": "가격 미상",
     "zh": "价格未知"
    },
@@ -2901,7 +1626,7 @@
     "en": "Members Only Hour",
     "es": "Hora exclusiva para miembros",
     "fr": "Heure réservée aux membres",
-    "ja": "会員限定アワー",
+    "ja": "メンバー限定アワー",
     "ko": "회원 전용 시간",
     "zh": "会员专属时段"
    },
@@ -2959,25 +1684,25 @@
    "venue": "Queens County Farm Museum"
   },
   {
-   "address": "212 W 83rd St, New York, NY",
+   "address": "212 W 83rd St, New York, NY, US",
    "ageLabel": {
     "en": "Children",
     "es": "Para niños",
-    "fr": "Pour enfants",
+    "fr": "Enfants",
     "ja": "子ども向け",
-    "ko": "어린이 대상",
-    "zh": "适合儿童"
+    "ko": "어린이",
+    "zh": "儿童"
    },
    "ageMax": null,
    "ageMin": null,
    "area": "Manhattan",
    "description": {
-    "en": "Step into the holiday spirit at the Children's Museum of Manhattan with festive artmaking. This gingerbread house workshop with Casa Lu takes place in the PlayWorks Classroom.",
-    "es": "Sumérgete en el espíritu navideño en el Children's Museum of Manhattan con actividades artísticas festivas. Este taller de casitas de jengibre con Casa Lu se realiza en el aula PlayWorks.",
-    "fr": "Entrez dans l'esprit des fêtes au Children's Museum of Manhattan avec des créations artistiques festives. Cet atelier de maisons en pain d'épices avec Casa Lu a lieu dans la salle PlayWorks.",
-    "ja": "Children's Museum of Manhattanで、祝祭シーズンのアート制作を通じてホリデーの雰囲気を楽しみましょう。Casa Luと行うこのジンジャーブレッドハウスのワークショップは、PlayWorks Classroomで開催されます。",
-    "ko": "Children's Museum of Manhattan에서 축제 분위기의 미술 활동을 하며 연말 분위기를 느껴보세요. Casa Lu와 함께하는 이 진저브레드 하우스 워크숍은 PlayWorks Classroom에서 열립니다.",
-    "zh": "在 Children's Museum of Manhattan 通过节日艺术创作感受节日气氛。这个与 Casa Lu 一起制作姜饼屋的工作坊在 PlayWorks Classroom 举行。"
+    "en": "A gingerbread house workshop with Casa Lu in the PlayWorks Classroom at the Children's Museum of Manhattan, part of Christmas at CMOM. It runs from 10:30 AM to 11:15 AM on December 20, 2026.",
+    "es": "Un taller de casitas de jengibre con Casa Lu en el PlayWorks Classroom del Children's Museum of Manhattan, como parte de Christmas at CMOM. Se realiza de 10:30 a 11:15 el 20 de diciembre de 2026.",
+    "fr": "Un atelier de maisons en pain d'épices avec Casa Lu dans la PlayWorks Classroom du Children's Museum of Manhattan, dans le cadre de Christmas at CMOM. Il a lieu de 10 h 30 à 11 h 15 le 20 décembre 2026.",
+    "ja": "Children's Museum of ManhattanのPlayWorks Classroomで開催される、カーサ・ルーによるジンジャーブレッドハウス作りのワークショップで、Christmas at CMOMの一環です。2026年12月20日午前10時30分から11時15分まで行われます。",
+    "ko": "Children's Museum of Manhattan의 PlayWorks Classroom에서 카사 루와 함께 진행되는 진저브레드 하우스 워크숍으로, Christmas at CMOM의 일환입니다. 2026년 12월 20일 오전 10시 30분부터 11시 15분까지 열립니다.",
+    "zh": "这是 Children's Museum of Manhattan 的 PlayWorks Classroom 中与 Casa Lu 一起制作姜饼屋的工作坊，是 Christmas at CMOM 活动的一部分。活动于2026年12月20日上午10:30至11:15举行。"
    },
    "endDate": null,
    "genre": "workshop",
@@ -2987,12 +1712,12 @@
    "neighborhood": "Upper West Side",
    "priceAmount": null,
    "priceText": {
-    "en": "Price unknown",
-    "es": "Precio desconocido",
-    "fr": "Prix inconnu",
-    "ja": "料金不明",
-    "ko": "가격 미상",
-    "zh": "价格未知"
+    "en": "Price not stated",
+    "es": "Precio no indicado",
+    "fr": "Prix non indiqué",
+    "ja": "料金未記載",
+    "ko": "가격 미표시",
+    "zh": "未注明价格"
    },
    "priceType": "unknown",
    "sourceName": "cmom.org",
@@ -3000,12 +1725,12 @@
    "startDate": "2026-12-20",
    "startTime": "10:30 AM",
    "title": {
-    "en": "Workshop: Las casitas de jengibre/Gingerbread Houses with Casa Lu!",
-    "es": "Taller: Las casitas de jengibre/Gingerbread Houses con Casa Lu!",
+    "en": "Workshop: Las casitas de jengibre / Gingerbread Houses with Casa Lu!",
+    "es": "Taller: Las casitas de jengibre con Casa Lu",
     "fr": "Atelier : Las casitas de jengibre / Maisons en pain d'épices avec Casa Lu !",
-    "ja": "ワークショップ：Casa Luと作るジンジャーブレッドハウス（Las casitas de jengibre）",
-    "ko": "워크숍: Casa Lu와 함께하는 진저브레드 하우스(Las casitas de jengibre)",
-    "zh": "工作坊：与 Casa Lu 一起制作姜饼屋（Las casitas de jengibre）"
+    "ja": "ワークショップ：カーサ・ルーと作るジンジャーブレッドハウス（ラス・カシータス・デ・ヘンヒブレ）",
+    "ko": "워크숍: 카사 루와 함께하는 진저브레드 하우스(라스 카시타스 데 헨히브레)",
+    "zh": "工作坊：与 Casa Lu 一起制作姜饼屋"
    },
    "venue": "Children's Museum of Manhattan"
   },
@@ -3023,12 +1748,12 @@
    "ageMin": 0,
    "area": "Manhattan",
    "description": {
-    "en": "Families can enjoy interactive stories, action songs and fingerplays, and spend time with other toddlers in the neighborhood. This in-person event is limited to 10 children and their caregivers.",
-    "es": "Las familias pueden disfrutar de cuentos interactivos, canciones con movimientos y juegos con los dedos, y pasar tiempo con otros niños pequeños del vecindario. Este evento presencial está limitado a 10 niños y sus cuidadores.",
-    "fr": "Les familles peuvent profiter d’histoires interactives, de chansons à gestes et de jeux de doigts, et passer du temps avec d’autres tout-petits du quartier. Cet événement en personne est limité à 10 enfants et leurs accompagnateurs.",
-    "ja": "家族で、参加型のお話、動作付きの歌、手遊びを楽しみ、近所の他の幼児たちと一緒に過ごせます。この対面イベントの定員は、子ども10人とその保護者です。",
-    "ko": "가족들은 참여형 이야기, 율동 노래, 손가락 놀이를 즐기며 동네의 다른 유아들과 함께 시간을 보낼 수 있습니다. 이 대면 행사는 어린이 10명과 그 보호자로 인원이 제한됩니다.",
-    "zh": "家庭可以欣赏互动故事、动作歌曲和手指游戏，并与社区里的其他幼儿共度时光。这场线下活动限10名儿童及其照护者参加。"
+    "en": "Families can enjoy interactive stories, action songs, and fingerplays, and spend time with other toddlers in the neighborhood. The limit is 10 children and their caregivers.",
+    "es": "Las familias pueden disfrutar de cuentos interactivos, canciones con movimientos y juegos con los dedos, y pasar tiempo con otros niños pequeños del vecindario. El límite es de 10 niños y sus cuidadores.",
+    "fr": "Les familles peuvent profiter d'histoires interactives, de chansons à gestes et de jeux de doigts, et passer du temps avec d'autres tout-petits du quartier. La limite est de 10 enfants et leurs accompagnants.",
+    "ja": "家族でインタラクティブな物語やアクションソング、指遊びを楽しみ、近所の他の幼児たちと一緒に過ごせます。定員は子ども10人とその保護者です。",
+    "ko": "가족들은 상호작용 이야기, 동작 노래, 손가락 놀이를 즐기며 동네의 다른 유아들과 함께 시간을 보낼 수 있습니다. 정원은 어린이 10명과 그 보호자입니다.",
+    "zh": "家庭可以欣赏互动故事、动作歌曲和手指游戏，并与社区里的其他幼儿一起度过时光。限10名儿童及其照护者参加。"
    },
    "endDate": null,
    "genre": "storytime",
@@ -3038,12 +1763,12 @@
    "neighborhood": null,
    "priceAmount": null,
    "priceText": {
-    "en": "Price not stated",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金は記載されていません",
-    "ko": "가격이 명시되지 않음",
-    "zh": "未注明价格"
+    "en": "Price unknown",
+    "es": "Precio desconocido",
+    "fr": "Prix inconnu",
+    "ja": "料金不明",
+    "ko": "가격 정보 없음",
+    "zh": "价格未知"
    },
    "priceType": "unknown",
    "sourceName": "www.nypl.org",
@@ -3064,8 +1789,8 @@
    "address": null,
    "ageLabel": {
     "en": "Ages 0–5",
-    "es": "Edades de 0 a 5 años",
-    "fr": "De 0 à 5 ans",
+    "es": "0 a 5 años",
+    "fr": "0 à 5 ans",
     "ja": "0〜5歳",
     "ko": "0~5세",
     "zh": "0–5岁"
@@ -3074,12 +1799,12 @@
    "ageMin": 0,
    "area": "Bronx",
    "description": {
-    "en": "A family storytime at Bronx Library Center for infants, toddlers, preschoolers and families. The event takes place in person.",
-    "es": "Una hora de cuentos familiar en Bronx Library Center para bebés, niños pequeños, niños en edad preescolar y familias. El evento se realiza en persona.",
-    "fr": "Une heure du conte en famille au Bronx Library Center pour les bébés, les tout-petits, les enfants d'âge préscolaire et les familles. L'événement a lieu en personne.",
-    "ja": "Bronx Library Centerで開催される、乳児、幼児、未就学児と家族向けのストーリータイムです。イベントは対面で行われます。",
-    "ko": "Bronx Library Center에서 영아, 유아, 미취학 아동과 가족을 대상으로 열리는 가족 스토리타임입니다. 행사는 대면으로 진행됩니다.",
-    "zh": "在 Bronx Library Center 举办的家庭故事会，面向婴儿、幼儿、学龄前儿童和家庭。活动为现场参加。"
+    "en": "This in-person family storytime will take place at Bronx Library Center. It is relevant for children, infants, toddlers, preschoolers, and families.",
+    "es": "Esta hora de cuentos familiar presencial se llevará a cabo en Bronx Library Center. Está dirigida a niños, bebés, niños pequeños, niños en edad preescolar y familias.",
+    "fr": "Cette heure du conte familiale en personne aura lieu au Bronx Library Center. Elle s'adresse aux enfants, aux bébés, aux tout-petits, aux enfants d'âge préscolaire et aux familles.",
+    "ja": "この対面の家族向け読み聞かせは、Bronx Library Centerで開催されます。子ども、乳児、幼児、未就学児とその家族を対象としています。",
+    "ko": "이 대면 가족 스토리타임은 Bronx Library Center에서 열립니다. 어린이, 영아, 유아, 미취학 아동과 가족을 대상으로 합니다.",
+    "zh": "这场线下家庭故事会将在 Bronx Library Center 举行。活动适合儿童、婴儿、幼儿、学龄前儿童和家庭参加。"
    },
    "endDate": null,
    "genre": "storytime",
@@ -3089,12 +1814,12 @@
    "neighborhood": null,
    "priceAmount": null,
    "priceText": {
-    "en": "Price not listed",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金は掲載されていません",
-    "ko": "가격 미표시",
-    "zh": "未注明价格"
+    "en": "Unknown",
+    "es": "Desconocido",
+    "fr": "Inconnu",
+    "ja": "不明",
+    "ko": "알 수 없음",
+    "zh": "未知"
    },
    "priceType": "unknown",
    "sourceName": "www.nypl.org",
@@ -3104,12 +1829,63 @@
    "title": {
     "en": "Sunday Family Storytime",
     "es": "Hora de cuentos familiar del domingo",
-    "fr": "Heure du conte en famille du dimanche",
-    "ja": "日曜日のファミリー・ストーリータイム",
+    "fr": "Heure du conte familiale du dimanche",
+    "ja": "日曜日の家族向け読み聞かせ",
     "ko": "일요일 가족 스토리타임",
     "zh": "周日家庭故事会"
    },
    "venue": "Bronx Library Center"
+  },
+  {
+   "address": null,
+   "ageLabel": {
+    "en": "For children and families",
+    "es": "Para niños y familias",
+    "fr": "Pour les enfants et les familles",
+    "ja": "子どもと家族向け",
+    "ko": "어린이와 가족 대상",
+    "zh": "适合儿童和家庭"
+   },
+   "ageMax": null,
+   "ageMin": null,
+   "area": "Manhattan",
+   "description": {
+    "en": "A family storytime in Japanese at the Stavros Niarchos Foundation Library (SNFL).",
+    "es": "Una hora de cuentos familiar en japonés en la Stavros Niarchos Foundation Library (SNFL).",
+    "fr": "Une heure du conte en famille en japonais à la Stavros Niarchos Foundation Library (SNFL).",
+    "ja": "Stavros Niarchos Foundation Library (SNFL)で開催される、日本語によるファミリー・ストーリータイムです。",
+    "ko": "Stavros Niarchos Foundation Library (SNFL)에서 열리는 일본어 가족 스토리타임입니다.",
+    "zh": "在 Stavros Niarchos Foundation Library (SNFL) 举办的日语家庭故事时间。"
+   },
+   "endDate": null,
+   "genre": "storytime",
+   "id": 372,
+   "lat": null,
+   "lng": null,
+   "neighborhood": null,
+   "priceAmount": null,
+   "priceText": {
+    "en": "Price unknown",
+    "es": "Precio desconocido",
+    "fr": "Prix inconnu",
+    "ja": "料金不明",
+    "ko": "가격 정보 없음",
+    "zh": "价格未知"
+   },
+   "priceType": "unknown",
+   "sourceName": "www.nypl.org",
+   "sourceUrl": "https://www.nypl.org/locations/snfl",
+   "startDate": "2026-12-20",
+   "startTime": "11:00 AM",
+   "title": {
+    "en": "Family Storytime in Japanese",
+    "es": "Hora de cuentos familiar en japonés",
+    "fr": "Heure du conte en famille en japonais",
+    "ja": "日本語ストーリータイム",
+    "ko": "일본어 가족 스토리타임",
+    "zh": "日语家庭故事时间"
+   },
+   "venue": "Stavros Niarchos Foundation Library (SNFL)"
   },
   {
    "address": "20-12 Madison Street",
@@ -3365,6 +2141,57 @@
     "zh": "在 Hicks Nurseries 与圣诞老人合影"
    },
    "venue": "Hicks Nurseries"
+  },
+  {
+   "address": null,
+   "ageLabel": {
+    "en": "Ages 1–4 (toddlers)",
+    "es": "1 a 4 años (niños pequeños)",
+    "fr": "1 à 4 ans (tout-petits)",
+    "ja": "1〜4歳（幼児）",
+    "ko": "1~4세 (유아)",
+    "zh": "1–4岁（幼儿）"
+   },
+   "ageMax": 4,
+   "ageMin": 1,
+   "area": "Queens",
+   "description": {
+    "en": "A weekly children’s program for the youngest patrons at Woodside. This Toddler Storytime is listed by Queens Public Library.",
+    "es": "Un programa infantil semanal para los usuarios más pequeños en Woodside. Esta hora de cuentos para niños pequeños está publicada por Queens Public Library.",
+    "fr": "Un programme hebdomadaire pour enfants destiné aux plus jeunes usagers à Woodside. Cette heure du conte pour tout-petits est publiée par la Queens Public Library.",
+    "ja": "Woodsideで開催される、最も幼い利用者を対象とした週1回の子ども向けプログラムです。この幼児向けストーリータイムはクイーンズ公共図書館に掲載されています。",
+    "ko": "Woodside에서 가장 어린 이용자를 대상으로 하는 주간 어린이 프로그램입니다. 이 유아 스토리타임은 Queens Public Library에 게시되어 있습니다.",
+    "zh": "这是 Woodside 面向最小读者的每周儿童活动。该幼儿故事时间由皇后区公共图书馆发布。"
+   },
+   "endDate": null,
+   "genre": "storytime",
+   "id": 331,
+   "lat": 40.7078,
+   "lng": -73.79455,
+   "neighborhood": "Woodside",
+   "priceAmount": null,
+   "priceText": {
+    "en": "Price unknown",
+    "es": "Precio desconocido",
+    "fr": "Prix inconnu",
+    "ja": "料金不明",
+    "ko": "가격 미상",
+    "zh": "价格未知"
+   },
+   "priceType": "unknown",
+   "sourceName": "queenslibrary.org",
+   "sourceUrl": "https://queenslibrary.org/calendar?searchField=Storytime+or+Story+Hour&category=calendar&fromlink=after_cal&searchFilter=+sm_pSsnDate%3A%5B+04%2F16%2F25%2A+TO+04%2F16%2F25%2A+%5D+sm_prgmtype%3ATeen+Program%2C+General",
+   "startDate": "2026-12-23",
+   "startTime": "10:15 AM",
+   "title": {
+    "en": "Toddler Storytime",
+    "es": "Hora de cuentos para niños pequeños",
+    "fr": "Heure du conte pour tout-petits",
+    "ja": "幼児向けストーリータイム",
+    "ko": "유아 스토리타임",
+    "zh": "幼儿故事时间"
+   },
+   "venue": "Queens Public Library - Woodside"
   },
   {
    "address": "630 Old Country Rd, Garden City, NY 11530",
@@ -3624,9 +2451,9 @@
   {
    "address": "New York City Building, Flushing Meadows Corona Park, Queens, NY 11368",
    "ageLabel": {
-    "en": "Ages 5 and up",
+    "en": "Ages 5+",
     "es": "A partir de 5 años",
-    "fr": "À partir de 5 ans",
+    "fr": "Dès 5 ans",
     "ja": "5歳以上",
     "ko": "5세 이상",
     "zh": "5岁及以上"
@@ -3635,27 +2462,27 @@
    "ageMin": 5,
    "area": "Queens",
    "description": {
-    "en": "Children ages 5 and up and their adult companions are welcome to join the Winter Vacation Workshops at the Queens Museum. The December 26 session is Thank You cards.",
-    "es": "Los niños a partir de 5 años y sus acompañantes adultos pueden participar en los Talleres de vacaciones de invierno en el Queens Museum. La sesión del 26 de diciembre es de tarjetas de agradecimiento.",
-    "fr": "Les enfants à partir de 5 ans et leurs accompagnateurs adultes sont invités à participer aux Ateliers des vacances d'hiver au Queens Museum. La séance du 26 décembre est consacrée aux cartes de remerciement.",
-    "ja": "クイーンズ・ミュージアムの冬休みワークショップには、5歳以上の子どもと大人の同伴者が参加できます。12月26日の回はサンキューカード作りです。",
-    "ko": "5세 이상 어린이와 성인 동반자는 퀸스 뮤지엄의 겨울 방학 워크숍에 참여할 수 있습니다. 12월 26일 세션은 감사 카드 만들기입니다.",
-    "zh": "5岁及以上的儿童及其成人陪同者可参加皇后区博物馆的寒假工作坊。12月26日的活动是制作感谢卡。"
+    "en": "Children ages 5 and up and their adult companions can join winter vacation workshops at Queens Museum. Activities include thank-you cards on December 26, a paper snowman craft on December 27, a winter landscape on December 28, and decorating to celebrate on December 29.",
+    "es": "Los niños de 5 años en adelante y sus acompañantes adultos pueden participar en los talleres de vacaciones de invierno del Queens Museum. Las actividades incluyen tarjetas de agradecimiento el 26 de diciembre, una manualidad de muñeco de nieve de papel el 27 de diciembre, un paisaje invernal el 28 de diciembre y decoración para celebrar el 29 de diciembre.",
+    "fr": "Les enfants de 5 ans et plus et leurs accompagnateurs adultes peuvent participer aux ateliers des vacances d'hiver du Queens Museum. Les activités comprennent des cartes de remerciement le 26 décembre, un bonhomme de neige en papier le 27 décembre, un paysage hivernal le 28 décembre et de la décoration festive le 29 décembre.",
+    "ja": "5歳以上の子どもと大人の同伴者は、Queens Museumの冬休みワークショップに参加できます。活動には、12月26日のサンキューカード、12月27日の紙の雪だるま工作、12月28日の冬の風景、12月29日のお祝いのためのデコレーションが含まれます。",
+    "ko": "5세 이상 어린이와 성인 동반자는 Queens Museum의 겨울 방학 워크숍에 참여할 수 있습니다. 활동에는 12월 26일 감사 카드, 12월 27일 종이 눈사람 공예, 12월 28일 겨울 풍경, 12월 29일 축하를 위한 장식이 포함됩니다.",
+    "zh": "5岁及以上儿童及其成人陪同者可以参加 Queens Museum 的寒假工作坊。活动包括12月26日制作感谢卡、12月27日制作纸雪人、12月28日制作冬日风景，以及12月29日进行庆祝装饰。"
    },
    "endDate": null,
    "genre": "workshop",
-   "id": 320,
+   "id": 354,
    "lat": 40.74612,
    "lng": -73.85279,
    "neighborhood": null,
    "priceAmount": null,
    "priceText": {
-    "en": "Price unknown",
-    "es": "Precio desconocido",
-    "fr": "Prix inconnu",
-    "ja": "料金不明",
-    "ko": "가격 알 수 없음",
-    "zh": "价格未知"
+    "en": "Price not stated",
+    "es": "Precio no indicado",
+    "fr": "Prix non indiqué",
+    "ja": "料金未記載",
+    "ko": "가격 미표시",
+    "zh": "价格未注明"
    },
    "priceType": "unknown",
    "sourceName": "queensmuseum.org",
@@ -3663,50 +2490,50 @@
    "startDate": "2026-12-26",
    "startTime": null,
    "title": {
-    "en": "Winter Vacation Workshops: Thank You Cards",
-    "es": "Talleres de vacaciones de invierno: Tarjetas de agradecimiento",
-    "fr": "Ateliers des vacances d'hiver : Cartes de remerciement",
-    "ja": "冬休みワークショップ：サンキューカード作り",
-    "ko": "겨울 방학 워크숍: 감사 카드",
-    "zh": "寒假工作坊：感谢卡"
+    "en": "Winter Vacation Workshops",
+    "es": "Talleres de vacaciones de invierno",
+    "fr": "Ateliers des vacances d'hiver",
+    "ja": "冬休みワークショップ",
+    "ko": "겨울 방학 워크숍",
+    "zh": "寒假工作坊"
    },
    "venue": "Queens Museum"
   },
   {
-   "address": null,
+   "address": "11 Davis Ave., Garden City",
    "ageLabel": {
-    "en": "Children and families",
-    "es": "Niños y familias",
-    "fr": "Enfants et familles",
-    "ja": "子どもと家族",
-    "ko": "어린이와 가족",
-    "zh": "儿童和家庭"
+    "en": "All ages",
+    "es": "Todas las edades",
+    "fr": "Tous âges",
+    "ja": "全年齢",
+    "ko": "전 연령",
+    "zh": "所有年龄"
    },
    "ageMax": null,
    "ageMin": null,
    "area": "Nassau",
    "description": {
-    "en": "You Get a Big Time VIP Event! takes place at Long Island Children's Museum on December 27, 2026, from 9:30 AM to 12:30 PM.",
-    "es": "¡Te espera un gran evento VIP! se celebra en el Long Island Children's Museum el 27 de diciembre de 2026, de 9:30 a. m. a 12:30 p. m.",
-    "fr": "Vous avez droit à un grand événement VIP ! a lieu au Long Island Children's Museum le 27 décembre 2026, de 9 h 30 à 12 h 30.",
-    "ja": "「ビッグタイムVIPイベント」は、2026年12月27日午前9時30分から午後12時30分までロングアイランド子ども博物館で開催されます。",
-    "ko": "빅타임 VIP 이벤트는 2026년 12월 27일 오전 9시 30분부터 오후 12시 30분까지 롱아일랜드 어린이 박물관에서 열립니다.",
-    "zh": "“盛大的VIP活动”将于2026年12月27日上午9:30至下午12:30在长岛儿童博物馆举行。"
+    "en": "Be a VIP at Long Island Children’s Museum’s most Pigeon-tastic holiday event ever.",
+    "es": "Sé un VIP en el evento festivo más Pigeon-tástico del Museo de los Niños de Long Island.",
+    "fr": "Soyez VIP lors de l'événement des fêtes le plus Pigeon-tastique du Long Island Children's Museum.",
+    "ja": "ロングアイランド子ども博物館で、これまでで最もピジョンらしいホリデーイベントのVIPになりましょう。",
+    "ko": "롱아일랜드 어린이 박물관의 가장 피전다운 홀리데이 이벤트에서 VIP가 되어 보세요.",
+    "zh": "在长岛儿童博物馆最具鸽子特色的节日活动中成为VIP。"
    },
    "endDate": null,
-   "genre": "museum",
+   "genre": "holiday",
    "id": 134,
    "lat": 40.72783,
    "lng": -73.60034,
-   "neighborhood": null,
+   "neighborhood": "Garden City",
    "priceAmount": null,
    "priceText": {
-    "en": "Price not listed",
-    "es": "Precio no indicado",
-    "fr": "Prix non indiqué",
-    "ja": "料金未掲載",
-    "ko": "가격 미표시",
-    "zh": "未公布价格"
+    "en": "Price unknown",
+    "es": "Precio desconocido",
+    "fr": "Prix inconnu",
+    "ja": "価格不明",
+    "ko": "가격 미상",
+    "zh": "价格未知"
    },
    "priceType": "unknown",
    "sourceName": "www.licm.org",
@@ -3715,10 +2542,10 @@
    "startTime": "9:30 AM",
    "title": {
     "en": "You Get a Big Time VIP Event!",
-    "es": "¡Te espera un gran evento VIP!",
-    "fr": "Vous avez droit à un grand événement VIP !",
-    "ja": "ビッグタイムVIPイベントへご招待！",
-    "ko": "빅타임 VIP 이벤트에 초대합니다!",
+    "es": "¡Participa en un gran evento VIP!",
+    "fr": "Vous participez à un grand événement VIP !",
+    "ja": "ビッグタイムVIPイベントに参加しよう！",
+    "ko": "빅타임 VIP 이벤트에 참여하세요!",
     "zh": "你将参加一场盛大的VIP活动！"
    },
    "venue": "Long Island Children's Museum"
@@ -3726,9 +2553,9 @@
   {
    "address": "New York City Building, Flushing Meadows Corona Park, Queens, NY 11368",
    "ageLabel": {
-    "en": "Ages 5 and up",
+    "en": "Ages 5+",
     "es": "A partir de 5 años",
-    "fr": "À partir de 5 ans",
+    "fr": "5 ans et plus",
     "ja": "5歳以上",
     "ko": "5세 이상",
     "zh": "5岁及以上"
@@ -3737,12 +2564,12 @@
    "ageMin": 5,
    "area": "Queens",
    "description": {
-    "en": "Children ages 5 and up and their adult companions are welcome to join the Winter Vacation Workshops at the Queens Museum. The December 27 session is a Paper Snowman Craft.",
-    "es": "Los niños a partir de 5 años y sus acompañantes adultos pueden participar en los Talleres de vacaciones de invierno en el Queens Museum. La sesión del 27 de diciembre es una manualidad de muñeco de nieve de papel.",
-    "fr": "Les enfants à partir de 5 ans et leurs accompagnateurs adultes sont invités à participer aux Ateliers des vacances d'hiver au Queens Museum. La séance du 27 décembre est un bricolage de bonhomme de neige en papier.",
-    "ja": "クイーンズ・ミュージアムの冬休みワークショップには、5歳以上の子どもと大人の同伴者が参加できます。12月27日の回は紙の雪だるま工作です。",
-    "ko": "5세 이상 어린이와 성인 동반자는 퀸스 뮤지엄의 겨울 방학 워크숍에 참여할 수 있습니다. 12월 27일 세션은 종이 눈사람 공예입니다.",
-    "zh": "5岁及以上的儿童及其成人陪同者可参加皇后区博物馆的寒假工作坊。12月27日的活动是纸雪人手工。"
+    "en": "Children ages 5 and up and their adult companions are welcome to join this Winter Vacation Workshop at Queens Museum. The December 27 session is themed Paper Snowman Craft.",
+    "es": "Los niños de 5 años en adelante y sus acompañantes adultos pueden participar en este taller de vacaciones de invierno en Queens Museum. La sesión del 27 de diciembre tiene como tema la manualidad de muñeco de nieve de papel.",
+    "fr": "Les enfants de 5 ans et plus et leurs accompagnateurs adultes sont invités à participer à cet atelier des vacances d'hiver au Queens Museum. La séance du 27 décembre a pour thème le bricolage de bonhomme de neige en papier.",
+    "ja": "5歳以上の子どもとその大人の同伴者は、Queens Museumの冬休みワークショップに参加できます。12月27日の回は紙の雪だるま工作がテーマです。",
+    "ko": "5세 이상의 어린이와 성인 동반자는 Queens Museum의 겨울 방학 워크숍에 참여할 수 있습니다. 12월 27일 세션의 주제는 종이 눈사람 공예입니다.",
+    "zh": "5岁及以上的儿童及其成人陪同者可以参加Queens Museum的寒假工作坊。12月27日的活动主题是纸雪人手工。"
    },
    "endDate": null,
    "genre": "workshop",
@@ -3766,8 +2593,8 @@
    "startTime": null,
    "title": {
     "en": "Winter Vacation Workshops: Paper Snowman Craft",
-    "es": "Talleres de vacaciones de invierno: Manualidad de muñeco de nieve de papel",
-    "fr": "Ateliers des vacances d'hiver : Bricolage de bonhomme de neige en papier",
+    "es": "Talleres de vacaciones de invierno: manualidad de muñeco de nieve de papel",
+    "fr": "Ateliers des vacances d'hiver : bricolage de bonhomme de neige en papier",
     "ja": "冬休みワークショップ：紙の雪だるま工作",
     "ko": "겨울 방학 워크숍: 종이 눈사람 공예",
     "zh": "寒假工作坊：纸雪人手工"
@@ -3828,9 +2655,9 @@
   {
    "address": "New York City Building, Flushing Meadows Corona Park, Queens, NY 11368",
    "ageLabel": {
-    "en": "Ages 5 and up",
+    "en": "Ages 5+",
     "es": "A partir de 5 años",
-    "fr": "À partir de 5 ans",
+    "fr": "5 ans et plus",
     "ja": "5歳以上",
     "ko": "5세 이상",
     "zh": "5岁及以上"
@@ -3839,12 +2666,12 @@
    "ageMin": 5,
    "area": "Queens",
    "description": {
-    "en": "Children ages 5 and up and their adult companions are welcome to join the Winter Vacation Workshops at the Queens Museum. The December 28 session is Winter Landscape.",
-    "es": "Los niños a partir de 5 años y sus acompañantes adultos pueden participar en los Talleres de vacaciones de invierno en el Queens Museum. La sesión del 28 de diciembre es Paisaje invernal.",
-    "fr": "Les enfants à partir de 5 ans et leurs accompagnateurs adultes sont invités à participer aux Ateliers des vacances d'hiver au Queens Museum. La séance du 28 décembre est Paysage hivernal.",
-    "ja": "クイーンズ・ミュージアムの冬休みワークショップには、5歳以上の子どもと大人の同伴者が参加できます。12月28日の回は冬の風景です。",
-    "ko": "5세 이상 어린이와 성인 동반자는 퀸스 뮤지엄의 겨울 방학 워크숍에 참여할 수 있습니다. 12월 28일 세션은 겨울 풍경입니다.",
-    "zh": "5岁及以上的儿童及其成人陪同者可参加皇后区博物馆的寒假工作坊。12月28日的活动是冬日风景。"
+    "en": "Children ages 5 and up and their adult companions are welcome to join this Winter Vacation Workshop at Queens Museum. The December 28 session is themed Winter Landscape.",
+    "es": "Los niños de 5 años en adelante y sus acompañantes adultos pueden participar en este taller de vacaciones de invierno en Queens Museum. La sesión del 28 de diciembre tiene como tema el paisaje invernal.",
+    "fr": "Les enfants de 5 ans et plus et leurs accompagnateurs adultes sont invités à participer à cet atelier des vacances d'hiver au Queens Museum. La séance du 28 décembre a pour thème le paysage d'hiver.",
+    "ja": "5歳以上の子どもとその大人の同伴者は、Queens Museumの冬休みワークショップに参加できます。12月28日の回は冬の風景がテーマです。",
+    "ko": "5세 이상의 어린이와 성인 동반자는 Queens Museum의 겨울 방학 워크숍에 참여할 수 있습니다. 12월 28일 세션의 주제는 겨울 풍경입니다.",
+    "zh": "5岁及以上的儿童及其成人陪同者可以参加Queens Museum的寒假工作坊。12月28日的活动主题是冬季风景。"
    },
    "endDate": null,
    "genre": "workshop",
@@ -3868,11 +2695,11 @@
    "startTime": null,
    "title": {
     "en": "Winter Vacation Workshops: Winter Landscape",
-    "es": "Talleres de vacaciones de invierno: Paisaje invernal",
-    "fr": "Ateliers des vacances d'hiver : Paysage hivernal",
+    "es": "Talleres de vacaciones de invierno: paisaje invernal",
+    "fr": "Ateliers des vacances d'hiver : paysage d'hiver",
     "ja": "冬休みワークショップ：冬の風景",
     "ko": "겨울 방학 워크숍: 겨울 풍경",
-    "zh": "寒假工作坊：冬日风景"
+    "zh": "寒假工作坊：冬季风景"
    },
    "venue": "Queens Museum"
   },
@@ -3981,9 +2808,9 @@
   {
    "address": "New York City Building, Flushing Meadows Corona Park, Queens, NY 11368",
    "ageLabel": {
-    "en": "Ages 5 and up",
+    "en": "Ages 5+",
     "es": "A partir de 5 años",
-    "fr": "À partir de 5 ans",
+    "fr": "5 ans et plus",
     "ja": "5歳以上",
     "ko": "5세 이상",
     "zh": "5岁及以上"
@@ -3992,12 +2819,12 @@
    "ageMin": 5,
    "area": "Queens",
    "description": {
-    "en": "Children ages 5 and up and their adult companions are welcome to join the Winter Vacation Workshops at the Queens Museum. The December 29 session is Decorate to celebrate.",
-    "es": "Los niños a partir de 5 años y sus acompañantes adultos pueden participar en los Talleres de vacaciones de invierno en el Queens Museum. La sesión del 29 de diciembre es Decorar para celebrar.",
-    "fr": "Les enfants à partir de 5 ans et leurs accompagnateurs adultes sont invités à participer aux Ateliers des vacances d'hiver au Queens Museum. La séance du 29 décembre est Décorer pour célébrer.",
-    "ja": "クイーンズ・ミュージアムの冬休みワークショップには、5歳以上の子どもと大人の同伴者が参加できます。12月29日の回はお祝いの飾り付けです。",
-    "ko": "5세 이상 어린이와 성인 동반자는 퀸스 뮤지엄의 겨울 방학 워크숍에 참여할 수 있습니다. 12월 29일 세션은 축하를 위한 장식입니다.",
-    "zh": "5岁及以上的儿童及其成人陪同者可参加皇后区博物馆的寒假工作坊。12月29日的活动是装饰庆祝。"
+    "en": "Children ages 5 and up and their adult companions are welcome to join this Winter Vacation Workshop at Queens Museum. The December 29 session is themed Decorate to celebrate.",
+    "es": "Los niños de 5 años en adelante y sus acompañantes adultos pueden participar en este taller de vacaciones de invierno en Queens Museum. La sesión del 29 de diciembre tiene como tema decorar para celebrar.",
+    "fr": "Les enfants de 5 ans et plus et leurs accompagnateurs adultes sont invités à participer à cet atelier des vacances d'hiver au Queens Museum. La séance du 29 décembre a pour thème décorer pour célébrer.",
+    "ja": "5歳以上の子どもとその大人の同伴者は、Queens Museumの冬休みワークショップに参加できます。12月29日の回はお祝いのためのデコレーションがテーマです。",
+    "ko": "5세 이상의 어린이와 성인 동반자는 Queens Museum의 겨울 방학 워크숍에 참여할 수 있습니다. 12월 29일 세션의 주제는 축하를 위한 장식하기입니다.",
+    "zh": "5岁及以上的儿童及其成人陪同者可以参加Queens Museum的寒假工作坊。12月29日的活动主题是装饰庆祝。"
    },
    "endDate": null,
    "genre": "workshop",
@@ -4021,10 +2848,10 @@
    "startTime": null,
    "title": {
     "en": "Winter Vacation Workshops: Decorate to Celebrate",
-    "es": "Talleres de vacaciones de invierno: Decorar para celebrar",
-    "fr": "Ateliers des vacances d'hiver : Décorer pour célébrer",
-    "ja": "冬休みワークショップ：お祝いの飾り付け",
-    "ko": "겨울 방학 워크숍: 축하를 위한 장식",
+    "es": "Talleres de vacaciones de invierno: decorar para celebrar",
+    "fr": "Ateliers des vacances d'hiver : décorer pour célébrer",
+    "ja": "冬休みワークショップ：お祝いのためのデコレーション",
+    "ko": "겨울 방학 워크숍: 축하를 위한 장식하기",
     "zh": "寒假工作坊：装饰庆祝"
    },
    "venue": "Queens Museum"
@@ -4298,12 +3125,12 @@
    "ageMin": null,
    "area": "Nassau",
    "description": {
-    "en": "Join Long Island Children's Museum for Countdown to 12!, its annual “Noon” Year's Eve celebration, on December 31, 2026, from 10:00 AM to 5:00 PM.",
-    "es": "Únete al Long Island Children's Museum en ¡Cuenta atrás hasta las 12!, su celebración anual de Nochevieja al mediodía, el 31 de diciembre de 2026, de 10:00 a. m. a 5:00 p. m.",
-    "fr": "Rejoignez le Long Island Children's Museum pour Compte à rebours jusqu'à 12 h !, sa célébration annuelle du réveillon du Nouvel An à midi, le 31 décembre 2026, de 10 h à 17 h.",
-    "ja": "2026年12月31日午前10時から午後5時まで、ロングアイランド子ども博物館の恒例行事「正午の大晦日」を祝う「12時へのカウントダウン！」にご参加ください。",
-    "ko": "2026년 12월 31일 오전 10시부터 오후 5시까지 롱아일랜드 어린이 박물관의 연례 '정오의 새해 전야' 행사인 '12시까지 카운트다운!'에 참여하세요.",
-    "zh": "2026年12月31日上午10点至下午5点，参加长岛儿童博物馆一年一度的“正午跨年”庆祝活动“倒计时迎接12点！”。"
+    "en": "A New Year's Eve Countdown to 12! event at Long Island Children's Museum.",
+    "es": "Un evento de Nochevieja, ¡Cuenta atrás hasta las 12!, en Long Island Children's Museum.",
+    "fr": "Un événement du Nouvel An, Compte à rebours jusqu'à 12 !, au Long Island Children's Museum.",
+    "ja": "ロングアイランド・チルドレンズ・ミュージアムで開催される大晦日の「カウントダウン・トゥ・12！」イベントです。",
+    "ko": "롱아일랜드 어린이 박물관에서 열리는 섣달그믐 '12시 카운트다운!' 이벤트입니다.",
+    "zh": "长岛儿童博物馆举行的除夕“倒计时迎接12点！”活动。"
    },
    "endDate": null,
    "genre": "holiday",
@@ -4313,12 +3140,12 @@
    "neighborhood": null,
    "priceAmount": null,
    "priceText": {
-    "en": "Price not listed",
+    "en": "Price unknown",
     "es": "Precio no indicado",
     "fr": "Prix non indiqué",
-    "ja": "料金未掲載",
-    "ko": "가격 미표시",
-    "zh": "未公布价格"
+    "ja": "料金不明",
+    "ko": "요금 정보 없음",
+    "zh": "价格未公布"
    },
    "priceType": "unknown",
    "sourceName": "www.licm.org",
@@ -4328,12 +3155,63 @@
    "title": {
     "en": "Countdown to 12!",
     "es": "¡Cuenta atrás hasta las 12!",
-    "fr": "Compte à rebours jusqu'à 12 h !",
-    "ja": "12時へのカウントダウン！",
-    "ko": "12시까지 카운트다운!",
+    "fr": "Compte à rebours jusqu'à 12 !",
+    "ja": "カウントダウン・トゥ・12！",
+    "ko": "12시 카운트다운!",
     "zh": "倒计时迎接12点！"
    },
    "venue": "Long Island Children's Museum"
+  },
+  {
+   "address": null,
+   "ageLabel": {
+    "en": "Ages 1–4 (toddlers)",
+    "es": "1 a 4 años (niños pequeños)",
+    "fr": "1 à 4 ans (tout-petits)",
+    "ja": "1〜4歳（幼児）",
+    "ko": "1~4세 (유아)",
+    "zh": "1–4岁（幼儿）"
+   },
+   "ageMax": 4,
+   "ageMin": 1,
+   "area": "Queens",
+   "description": {
+    "en": "A Toddler Storytime for young children at the McGoldrick branch, listed by Queens Public Library.",
+    "es": "Una hora de cuentos para niños pequeños en la sucursal McGoldrick, publicada por Queens Public Library.",
+    "fr": "Une heure du conte pour tout-petits à la succursale McGoldrick, publiée par la Queens Public Library.",
+    "ja": "クイーンズ公共図書館に掲載されている、McGoldrick分館で幼い子どもを対象に開催される幼児向けストーリータイムです。",
+    "ko": "Queens Public Library에 게시된 McGoldrick 지점에서 어린아이를 대상으로 하는 유아 스토리타임입니다.",
+    "zh": "这是皇后区公共图书馆发布的、在 McGoldrick 分馆面向幼儿的故事时间活动。"
+   },
+   "endDate": null,
+   "genre": "storytime",
+   "id": 332,
+   "lat": 40.7078,
+   "lng": -73.79455,
+   "neighborhood": null,
+   "priceAmount": null,
+   "priceText": {
+    "en": "Price unknown",
+    "es": "Precio desconocido",
+    "fr": "Prix inconnu",
+    "ja": "料金不明",
+    "ko": "가격 미상",
+    "zh": "价格未知"
+   },
+   "priceType": "unknown",
+   "sourceName": "queenslibrary.org",
+   "sourceUrl": "https://queenslibrary.org/calendar?searchField=Storytime+or+Story+Hour&category=calendar&fromlink=after_cal&searchFilter=+sm_pSsnDate%3A%5B+04%2F16%2F25%2A+TO+04%2F16%2F25%2A+%5D+sm_prgmtype%3ATeen+Program%2C+General",
+   "startDate": "2027-01-06",
+   "startTime": "10:30 AM",
+   "title": {
+    "en": "Toddler Storytime",
+    "es": "Hora de cuentos para niños pequeños",
+    "fr": "Heure du conte pour tout-petits",
+    "ja": "幼児向けストーリータイム",
+    "ko": "유아 스토리타임",
+    "zh": "幼儿故事时间"
+   },
+   "venue": "Queens Public Library - McGoldrick"
   },
   {
    "address": null,
@@ -4642,7 +3520,7 @@
    "venue": "Lincoln Center"
   }
  ],
- "lastRefreshAt": "2026-12-17T04:50:44.873Z",
- "totalCount": 91,
- "uniqueCount": 91
+ "lastRefreshAt": "2026-12-18T12:10:39.277Z",
+ "totalCount": 70,
+ "uniqueCount": 69
 }
